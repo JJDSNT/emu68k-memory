@@ -29,6 +29,10 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 | Integration | Which buffers can already be shared, and where are copies or translations necessary? |
 | Evaluation | Can an alternative improve memory use without material regressions? |
 
+## Running the research with an agent
+
+The current assignment is [A1 — baseline and native address placement](docs/agent-execution-plan.md). It specifies the experimental sequence, gates, reproducibility artifacts and stop point for independent review. Follow [AGENTS.md](AGENTS.md); publish raw evidence and reports under [results/](results/README.md). A1 is planned but has not yet been executed.
+
 ## Documents
 
 - [Current architecture and evidence](docs/current-architecture.md)
