@@ -1,0 +1,23 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "037-public-related-baseline",
+  "timestamp_utc": "2026-12-31T10:07:08.837954+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/run_hosted.py",
+    "public-related-baseline-768",
+    "--memory-mib",
+    "768",
+    "--command",
+    "C:A1PublicRelated"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 210,
+  "elapsed_ns": 7459311720,
+  "exit_code": 1,
+  "stdout": "PUBLIC_RELATED rep=0 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791718000 low_before=530928192 after_root=753512432 low_after_root=497373168 after_child=791717856 low_after_child=530928192\nPUBLIC_RELATED rep=1 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192\nPUBLIC_RELATED rep=2 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192\nPUBLIC_RELATED rep=3 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192\nPUBLIC_RELATED rep=4 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192\nA1_PUBLIC_RELATED PASS\n\npublic-related-baseline-768: hosted worker exit 1; logs retained under raw/\n",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

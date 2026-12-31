@@ -1,0 +1,3192 @@
+[
+  {
+    "elapsed_ns": 106255244,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 106531243,
+    "resident_bytes": 5185536,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 128356614,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 128590555,
+    "resident_bytes": 5292032,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 149522914,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 149794360,
+    "resident_bytes": 5517312,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 171124735,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 171386880,
+    "resident_bytes": 5537792,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 192488064,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 192760401,
+    "resident_bytes": 6209536,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 214609424,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 214814172,
+    "resident_bytes": 6574080,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 236220053,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 236444197,
+    "resident_bytes": 6582272,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 257403176,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 257654633,
+    "resident_bytes": 6631424,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 278604310,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 278763932,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 300167636,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 300381785,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 321720967,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 321862380,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 343522390,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 343876567,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 365190020,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 365496696,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 386496447,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 386631824,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 407930927,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 408127857,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 429323845,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 429467633,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 450613745,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 450752289,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 471793801,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 471938974,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 492963861,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 493118931,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 514617042,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 514860384,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 536075075,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 536250135,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 557320543,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 557483827,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 578710096,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 578852301,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 599916672,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 600144280,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 621227750,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 621363424,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 643202848,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 643399382,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 664525603,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 664673647,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 685695663,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 685841431,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 707119357,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 707256812,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 728287834,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 728432117,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 749674602,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 749835196,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 770906154,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 771135022,
+    "resident_bytes": 7041024,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 792329171,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 792568529,
+    "resident_bytes": 17055744,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 813438917,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 813598621,
+    "resident_bytes": 17055744,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 834693326,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 834926351,
+    "resident_bytes": 17539072,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 855630802,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 855775960,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 876474573,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 876622205,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 897782019,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 898115278,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 918771245,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 918922636,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 939654892,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 939802326,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 960446517,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 960584947,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 981370734,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 981562101,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1002964735,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1003143041,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1023932984,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1024090808,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1044920429,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1045101704,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1066144659,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1066380355,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1087100242,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1087248863,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1107970532,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1108118163,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1128771161,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1128916715,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1149632941,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1149779781,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1170540535,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1170687671,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1191397169,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1191545197,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1212337020,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1212495239,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1233281026,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1233439740,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1254390871,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1254538898,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1275509522,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1275746109,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1296442644,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1296588494,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1317308877,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1317454826,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1338340749,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1338484819,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1359368961,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1359517879,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1380342257,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1380551533,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1401366313,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1401526214,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1422365533,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1422518408,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1443161709,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1443303008,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1464115215,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1464279173,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1485036265,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1485179642,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1505779208,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1505994916,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1526780307,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1526928632,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1547731537,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1547904797,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1568650608,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1568795964,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1590354245,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1590540764,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1611298647,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1611446774,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1632209110,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1632355752,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1653128874,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1653276605,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1674190926,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1674351322,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1695045384,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1695187673,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1715952186,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1716098630,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1736876996,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1737021461,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1758699063,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1758897731,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1780331330,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1780517465,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1802193753,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1802351300,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1823630873,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1823780858,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1845275258,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1845427004,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1866951650,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1867105572,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1888465109,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1888625556,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1910310131,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1910522990,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1931983209,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1932159400,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1953762457,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1953994271,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1975418754,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1975585209,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1997033722,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 1997196034,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2018708146,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2018861032,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2040714340,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2040952162,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2062651756,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2062823390,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2084451824,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2084619418,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2106078704,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2106257692,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2127683936,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2127838065,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2149301287,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2149458937,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2170988141,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2171215604,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2192765731,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2193048507,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2215005293,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2215235243,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2236821519,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2237421253,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2259007323,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2259159379,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2280581894,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2280760468,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2302462652,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2302614605,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2324306223,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2324503752,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2345823308,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2346083918,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2367495557,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2367660768,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2389066503,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2389229540,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2410758536,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2410924369,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2432390802,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2432546692,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2454201435,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2454359189,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2475817647,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2475974054,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2497560745,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2497715495,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2519247495,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2519401209,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2541339661,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2541579037,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2563172046,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2563337672,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2585060883,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2585478107,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2606982865,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2607153152,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2628481823,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2628660707,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2650417271,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2650583415,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2671929384,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2672078540,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2693652491,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2693820499,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2716230866,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2716798490,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2738589649,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2738746885,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2760101948,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2760256849,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2781593585,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2781745293,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2803130023,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2803281937,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2824597457,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2824770484,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2846351518,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2846506625,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2867858707,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2868014225,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2889230666,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2889376710,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2910834565,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2910988436,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2932421058,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2932584095,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2954256380,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2954409839,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2975746678,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2975999833,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2997765739,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 2998138675,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3019504352,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3019659355,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3041082193,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3041237300,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3062759010,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3062946971,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3084279485,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3084435209,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3105848366,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3106110687,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3127541353,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3127696459,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3149027634,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3149192319,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3170672729,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3170826600,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3192197942,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3192353254,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3213785155,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3214054892,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3235484734,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3235639840,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3257059897,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3257213253,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3278889864,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3279158159,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3300492012,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3300643926,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3322398811,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3322819844,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3344248243,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3344414782,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3365913113,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3366261846,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3387658832,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3387814660,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3409094441,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3409242544,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3430645196,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3430796904,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3451658742,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3451824147,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3473086935,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3473241527,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3494773227,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3494928128,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3516108213,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3516253638,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3537791209,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3538072791,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3559385735,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3559539812,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3580922792,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3581078722,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3603540857,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3603887838,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3625265359,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3625455792,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3646949489,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3647131889,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3668404357,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3668556992,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3690191994,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3690345556,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3711552625,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3711734303,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3732869380,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3733033962,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3754762344,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3754924668,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3776557658,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3776714961,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3797781558,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3797948288,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3819268210,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3819420491,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3840782018,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3840934197,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3862221121,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3862369508,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3883532639,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3883692094,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3904561832,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3904707247,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3926227922,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3926395882,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3947666717,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3947843695,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3969395011,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3969654894,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3990993671,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 3991171879,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4012218083,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4012369750,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4033760688,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4034036967,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4055569119,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4055829002,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4077061817,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4077211639,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4098531663,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4098708232,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4119795427,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4119955496,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4140758419,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4140909471,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4162633358,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4163076368,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4184922306,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4185121932,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4206452921,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4206629695,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4227904731,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4228186851,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4249786741,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4250009834,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4271367467,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4271528254,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4292667303,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4292818047,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4314083963,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4314262888,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4335730685,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4335881429,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4357322786,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4357492386,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4378937330,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4379103241,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4400383913,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4400550747,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4421733246,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4421898337,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4443341641,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4443507859,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4464666789,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4464820095,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4486303365,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4486481778,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4507418639,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4507583423,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4528437277,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4528589763,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4549989207,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4550207381,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4571544006,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4571848467,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4593175562,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4593328970,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4614418010,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4614571624,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4635767137,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4635918906,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4657114420,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4657259221,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4678498492,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4678650261,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4699801709,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4700096947,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4720894233,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4721065063,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4742727721,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4742893514,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4763997461,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4764189781,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4785466765,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4785631844,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4806862406,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4807016161,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4828026038,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4828171732,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4849536969,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4849756837,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4870996989,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4871157172,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4892545161,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4892753908,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4914223926,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4914378191,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4935391333,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4935534783,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4956676683,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4956828601,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4978279031,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 4978467678,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5000049565,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5000245055,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5021356844,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5021524275,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5042745849,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5042903180,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5064034049,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5064196379,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5086021869,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5086311737,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5107591978,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5107777878,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5129043834,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5129215347,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5150242349,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5150397027,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5171643292,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5171796848,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5193134940,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5193285332,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5214644749,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5214794835,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5236138131,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5236325969,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5257865775,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5258244205,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5279413539,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5279567809,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5300557876,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5300722655,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5322175327,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5322436729,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5343697890,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5343863893,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5365188313,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5365353092,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5386557933,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5386708734,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5408112227,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5408263334,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5430498986,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5430741104,
+    "resident_bytes": 23289856,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5451963596,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5452223365,
+    "resident_bytes": 23293952,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5473320360,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5473484628,
+    "resident_bytes": 23293952,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5495290529,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5495570704,
+    "resident_bytes": 23293952,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5516834621,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5517000522,
+    "resident_bytes": 54050816,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5538534818,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5538700617,
+    "resident_bytes": 56848384,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5559703030,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5559846791,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5581632285,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5581788596,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5603089039,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5603240554,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5625025232,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5625168585,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5646883067,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5647026215,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5668628464,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5668779774,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5690765554,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5690936863,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5713128847,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5713628182,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5735221758,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5735369090,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5756968621,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5757117823,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5778734264,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5778883466,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5800113285,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5800273869,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5821600953,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5821785728,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5843141981,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5843292301,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5864951023,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5865098090,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5886606391,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5886870746,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5908419498,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5908566769,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5930345726,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5930491574,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5952006481,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5952146942,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5973481344,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5973624549,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5995150840,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 5995300244,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6017243852,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6017413381,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6039026672,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6039166116,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6060653582,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6060796990,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6082227032,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6082436808,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6103484394,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6103634815,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6125250138,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6125400864,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6146956020,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6147101867,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6168675520,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6168830515,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6190652668,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6190795263,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6212179670,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6212324196,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6233755660,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6234008226,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6255213651,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6255373017,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6276937319,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6277099022,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6298760793,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6298905929,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6320229456,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6320372559,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6341735826,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6341876592,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6363061589,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6363222072,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6384455143,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6384606580,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6406386249,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6406533418,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6427646965,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6427798911,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6449053529,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6449200596,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6470833198,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6471013805,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6492443134,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6492587356,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6514186418,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6514436341,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6536149641,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6536325573,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6558596550,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6558737316,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6580075275,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6580225900,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6601900884,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6602230997,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6623442420,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6623590706,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6644759848,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6644910371,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6666170782,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6666326895,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6687930937,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6688076175,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6709561506,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6709721074,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6731182521,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6731322575,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6753076912,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6753225304,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6774452747,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6774596276,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6796074313,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6796542581,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6818845431,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6819061181,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6840487458,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6840632810,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6862408947,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6862557338,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6883606509,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6883746899,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6904968771,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6905119492,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6926747035,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6926890057,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6948517904,
+    "resident_bytes": 4952064,
+    "resident_scope": "whole AROSBootstrap host process"
+  },
+  {
+    "elapsed_ns": 6948707014,
+    "resident_bytes": 60039168,
+    "resident_scope": "whole AROSBootstrap host process"
+  }
+]

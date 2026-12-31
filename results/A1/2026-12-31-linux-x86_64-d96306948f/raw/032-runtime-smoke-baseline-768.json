@@ -1,0 +1,21 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "032-runtime-smoke-baseline-768",
+  "timestamp_utc": "2026-12-31T10:03:43.343665+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/run_hosted.py",
+    "smoke-baseline-768",
+    "--memory-mib",
+    "768"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 210,
+  "elapsed_ns": 7892288001,
+  "exit_code": 1,
+  "stdout": "A1_SMOKE timer_frequency=200 sizeof_ulong=4 sizeof_pointer=8\nA1_LIBRARY version=1 revision=7\nA1_B01 rep=0 before=791713376 low_before=530928192 after=791713248 low_after=530928192 ticks=13 rc=42 expected=42\nA1_B01 rep=1 before=791713248 low_before=530928192 after=791713248 low_after=530928192 ticks=7 rc=42 expected=42\nA1_B01 rep=2 before=791713248 low_before=530928192 after=791713248 low_after=530928192 ticks=8 rc=42 expected=42\nA1_B01 rep=3 before=791713248 low_before=530928192 after=791713248 low_after=530928192 ticks=8 rc=42 expected=42\nA1_B01 rep=4 before=791713248 low_before=530928192 after=791713248 low_after=530928192 ticks=7 rc=42 expected=42\nA1_SMOKE PASS\n\nsmoke-baseline-768: hosted worker exit 1; logs retained under raw/\n",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

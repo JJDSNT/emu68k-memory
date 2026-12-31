@@ -145,3 +145,37 @@ Use the same fixed fixture v2 for both arms. No numerical performance margin
 is introduced: with quantized phase timings and no isolated native-transition
 timer, definitive performance qualification remains NOT RUN, regardless of
 functional results. Five pilot repetitions are exploratory evidence only.
+
+## Amendment 4 — 2026-12-31, before additional integration fixtures
+
+After both v2 interpreter arms passed, add original independent functional
+fixtures for B05 (CreateProc child sharing an allocation and delayed child
+exit), B06 (deterministic CPU/stack and exact 256-byte DOS write verification),
+and B07 (clipboard unit 1 transaction, plus timer.device SendIO/WaitIO).
+Use five repetitions per fixture, the same observer object in both arms,
+and the 768 MiB configuration. Return 77 from failed clipboard OpenDevice
+means BLOCKED transaction, never PASS. No unit 0 clipboard access. Compare
+actual output bytes and child lifetime, not solely return codes. Record
+actual arenas through the internal-API controller. These fixtures do not
+retroactively qualify v2 or change timing thresholds.
+
+## Amendment 5 — 2026-12-31, host-test retry only
+
+The full `make -k test` completed with 39 failed targets: 34 sanitizer runs
+reported LeakSanitizer's ptrace limitation, and five recipes used relative
+`regressions/` paths in an out-of-tree invocation. Run the four built core
+executables explicitly (make skipped their final recipes after failed
+prerequisites). Retry only the 39 failed targets outside the tracing sandbox,
+with a `regressions` symlink in the owned output directory and unchanged test
+sources/options. Preserve the failed run and separate configurations. Do not
+disable leak checks or claim the initial full invocation passed.
+
+## Amendment 6 — 2026-12-31, public child-lifetime cross-check
+
+The internal related-task fixture retains its caller reference while observing
+the child. Add five public RunFile repetitions per arm, using the identical
+original related guest, to test normal root release while the child remains
+alive. Require return 42, library open count elevated after root return and
+restored after child exit; retain native counters across these phases. Actual
+arena addresses are unavailable through the public API, so this corroborates
+API/lifetime behavior, not a separately observed placement class.

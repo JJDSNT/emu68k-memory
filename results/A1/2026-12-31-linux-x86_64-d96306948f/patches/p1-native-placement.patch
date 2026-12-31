@@ -1,0 +1,11 @@
+--- a/rom/m68kemu/m68kemu_memory.c
++++ b/rom/m68kemu/m68kemu_memory.c
+@@ -43,7 +43,7 @@
+         return NULL;
+     stack_size = (stack_size + MEM_BLOCKMASK) & ~(ULONG)MEM_BLOCKMASK;
+ 
+-    mem = (UBYTE *)AllocMem(M68KEMU_MEM_SIZE, MEMF_CLEAR | MEMF_31BIT);
++    mem = (UBYTE *)AllocMem(M68KEMU_MEM_SIZE, MEMF_CLEAR);
+     if (!mem)
+         return NULL;
+ 

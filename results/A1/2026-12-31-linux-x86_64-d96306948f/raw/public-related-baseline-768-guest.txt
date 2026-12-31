@@ -1,0 +1,6 @@
+PUBLIC_RELATED rep=0 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791718000 low_before=530928192 after_root=753512432 low_after_root=497373168 after_child=791717856 low_after_child=530928192
+PUBLIC_RELATED rep=1 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192
+PUBLIC_RELATED rep=2 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192
+PUBLIC_RELATED rep=3 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192
+PUBLIC_RELATED rep=4 rc=42 expected=42 opens_before=1 opens_after_root=2 opens_final=1 before=791713760 low_before=530928192 after_root=753508336 low_after_root=497373168 after_child=791713760 low_after_child=530928192
+A1_PUBLIC_RELATED PASS

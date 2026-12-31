@@ -1,0 +1,24 @@
+{
+  "run_id": "contracts-candidate-768",
+  "arm": "candidate",
+  "command": "C:A1Contracts-candidate",
+  "pair": "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5",
+  "layers": [
+    "$HOME/emu68k-memory/.work/a1-codex/stage-clients",
+    "$HOME/emu68k-memory/.work/a1-codex/stage-candidate",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/guest"
+  ],
+  "provision_bytes": 805306368,
+  "clients_sha256": {
+    "A1Contracts-candidate": "a6a05d19a7aa098131bb8fb2d19edc23bfb3d8364f589175c25ec995b5872f6b",
+    "A1Probe-v2-baseline": "4e1f0241318676ed2eab417a6a53b6a243a16625b89b1260be1c7319db62622f",
+    "A1Contracts-baseline": "9824a464dbd99bc874d621b394b876df11e1d141a8b0480a9e49db0fc59afc9f",
+    "A1Smoke": "4da6bd12e02dc27ab11c9f2187560bb2590a0da2f01353dacb4182089d3b922d",
+    "A1Probe": "e617aa65981c95cbd614d460fe03f24c7ac034adcfdabf383f16f5ecf5cffbcc",
+    "A1Probe-v2-candidate": "ba9dde7219234ad3aa3ff5926b52bee1fad65ec1d0e5008a61a122c174bac4a0"
+  },
+  "module_sha256": "ff0b317571a9a64b02e4c364b06d81cfe53537a0d767f5dc3aa195c4e84ce987",
+  "kernel_sha256": "60668741a64318395862baf8b7ce8976b72a8dd95bfbd964d0afd6fb47c23a7b",
+  "bootstrap_sha256": "3180e461e924f841a068f9b921f83c9c7d11117a4ca6259f4918a2d25f62dcdd",
+  "runner_sha256": "04db95f646ededfe69b53152e9d2ad99457f8574a1c4c0ff837f698657cdfc2a"
+}

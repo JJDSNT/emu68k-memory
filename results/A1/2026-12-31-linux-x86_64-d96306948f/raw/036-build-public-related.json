@@ -1,0 +1,24 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "036-build-public-related",
+  "timestamp_utc": "2026-12-31T10:07:08.654830+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/bin/x86_64-aros-gcc",
+    "-O2",
+    "-fno-pic",
+    "-fno-pie",
+    "-Wa,-mrelax-relocations=no",
+    "results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/public_related.c",
+    "-o",
+    ".work/a1-codex/stage-clients/C/A1PublicRelated"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 137823716,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}
