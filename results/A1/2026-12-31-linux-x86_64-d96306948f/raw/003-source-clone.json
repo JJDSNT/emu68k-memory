@@ -1,0 +1,22 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "003-source-clone",
+  "timestamp_utc": "2026-12-31T09:34:19.256482+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "clone",
+    "--shared",
+    "--no-checkout",
+    "$HOME/aros-jst-chipset/.work/aros-source",
+    ".work/a1-codex/source"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 605046070,
+  "exit_code": 128,
+  "stdout": "",
+  "stderr": "Cloning into '.work/a1-codex/source'...\nremote: warning: lazy fetching disabled; some objects may not be available        \nremote: fatal: could not fetch 6d536b0649c3793a4dc63aa51491952f4e03c09a from promisor remote        \nerror: git upload-pack: git-pack-objects died with error.\nfatal: git upload-pack: aborting due to possible repository corruption on the remote side.\nremote: aborting due to possible repository corruption on the remote side.\nfatal: early EOF\nfatal: fetch-pack: invalid index-pack output\n",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

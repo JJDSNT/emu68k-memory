@@ -1,0 +1,24 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "015-moira-init",
+  "timestamp_utc": "2026-12-31T09:37:49.198627+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "-C",
+    ".work/a1-codex/source",
+    "submodule",
+    "update",
+    "--init",
+    "--depth=1",
+    "rom/m68kemu/Moira"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 180,
+  "elapsed_ns": 33353260820,
+  "exit_code": 0,
+  "stdout": "Submodule path 'rom/m68kemu/Moira': checked out '1efd69467ca13b27b2fb40febd5cb31dbecdea5f'\n",
+  "stderr": "Submodule 'rom/m68kemu/Moira' (https://github.com/dirkwhoffmann/Moira.git) registered for path 'rom/m68kemu/Moira'\nCloning into '$HOME/emu68k-memory/.work/a1-codex/source/rom/m68kemu/Moira'...\nFrom https://github.com/dirkwhoffmann/Moira\n * branch            1efd69467ca13b27b2fb40febd5cb31dbecdea5f -> FETCH_HEAD\n",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

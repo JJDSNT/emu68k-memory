@@ -1,0 +1,24 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "011-source-restore",
+  "timestamp_utc": "2026-12-31T09:35:23.560801+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "-C",
+    ".work/a1-codex/source",
+    "restore",
+    "--source=HEAD",
+    "--staged",
+    "--worktree",
+    "."
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 300,
+  "elapsed_ns": 75931297609,
+  "exit_code": 143,
+  "stdout": "",
+  "stderr": "Auto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\nAuto packing the repository in background for optimum performance.\nSee \"git help gc\" for manual housekeeping.\n[rtk] git: process terminated by signal 15\n",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

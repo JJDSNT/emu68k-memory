@@ -1,0 +1,20 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "009-storage",
+  "timestamp_utc": "2026-12-31T09:34:58.856684+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "bash",
+    "$HOME/aros-sdk/tools/disk-check.sh",
+    "$HOME/emu68k-memory/.work/a1-codex",
+    "10"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 65322190,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

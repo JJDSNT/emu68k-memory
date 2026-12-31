@@ -77,3 +77,17 @@ Publish blockers and unaffected evidence even if runtime qualification stops.
 Commit this plan and environment before qualification, then publish final
 artifacts and verify the remote commit. Stop and request owner review before
 any R2 implementation.
+
+## Amendment 1 — 2026-12-31, before builds or runtime qualification
+
+The complete selected source and its pinned Moira submodule are now available.
+Build the standalone module directly with the qualified SDK wrappers and the
+selected revision's `genmodule` and module file list. This avoids rebuilding
+unrelated OS components. No AROS configure invocation or new OS image is claimed:
+the test configuration is explicitly **d96306948f module on d02e9b6ff6 hosted OS**.
+Record source/image compatibility limitations; a successful build alone does
+not establish ABI compatibility. The baseline module has no source changes.
+Build/test existing host fixtures separately in an owned output directory.
+Only Moira is needed among source submodules; unrelated binary fixture and
+catalog submodules are excluded. Fetch failures and an interrupted inefficient
+partial checkout are retained as setup evidence, outside workload samples.

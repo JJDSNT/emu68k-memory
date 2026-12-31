@@ -1,0 +1,25 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "001-source-clone",
+  "timestamp_utc": "2026-12-31T09:34:08.614386+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "--timeout",
+    "120",
+    "--",
+    "git",
+    "clone",
+    "--shared",
+    "--no-checkout",
+    "$HOME/aros-jst-chipset/.work/aros-source",
+    ".work/a1-codex/source"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 87009093,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "rtk: Failed to execute command: --timeout: No such file or directory (os error 2)\n",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

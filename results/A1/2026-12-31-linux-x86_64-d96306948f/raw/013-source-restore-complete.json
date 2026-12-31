@@ -1,0 +1,26 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "013-source-restore-complete",
+  "timestamp_utc": "2026-12-31T09:37:15.244228+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "-c",
+    "gc.auto=0",
+    "-C",
+    ".work/a1-codex/source",
+    "restore",
+    "--source=HEAD",
+    "--staged",
+    "--worktree",
+    "."
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 4066931558,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

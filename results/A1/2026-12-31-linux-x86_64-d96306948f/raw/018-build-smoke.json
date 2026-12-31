@@ -1,0 +1,24 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "018-build-smoke",
+  "timestamp_utc": "2026-12-31T09:41:54.465303+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/bin/x86_64-aros-gcc",
+    "-O2",
+    "-fno-pic",
+    "-fno-pie",
+    "-Wa,-mrelax-relocations=no",
+    "results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/smoke.c",
+    "-o",
+    ".work/a1-codex/stage-clients/C/A1Smoke"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 60,
+  "elapsed_ns": 343530288,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

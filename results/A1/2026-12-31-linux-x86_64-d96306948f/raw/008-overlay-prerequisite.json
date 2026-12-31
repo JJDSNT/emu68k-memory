@@ -1,0 +1,19 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "008-overlay-prerequisite",
+  "timestamp_utc": "2026-12-31T09:34:58.802484+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "unshare",
+    "-rm",
+    "true"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 9523089,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "007-source-fetch",
+  "timestamp_utc": "2026-12-31T09:34:58.647973+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "-C",
+    ".work/a1-codex/source",
+    "fetch",
+    "--refetch",
+    "--depth=1",
+    "--filter=blob:none",
+    "origin",
+    "d96306948f915be86de7628784408d8e57e6074c"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 180,
+  "elapsed_ns": 19970321,
+  "exit_code": 128,
+  "stdout": "",
+  "stderr": "fatal: unable to access 'https://github.com/aros-development-team/AROS.git/': Could not resolve host: github.com\n",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}
