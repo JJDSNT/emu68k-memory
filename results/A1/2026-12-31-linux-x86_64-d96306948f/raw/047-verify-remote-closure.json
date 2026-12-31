@@ -1,0 +1,20 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "047-verify-remote-closure",
+  "timestamp_utc": "2026-12-31T10:23:02.445239+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "ls-remote",
+    "origin",
+    "refs/heads/main"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 60,
+  "elapsed_ns": 1698009408,
+  "exit_code": 0,
+  "stdout": "7af5d709f2611acd3be535707a1ea800c3c5db32\trefs/heads/main\n",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

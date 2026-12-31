@@ -42,3 +42,5 @@ run_id,timestamp_utc,exit_code,command_elapsed_ns,evidence_path
 043-reconstruct-current-controller,2026-12-31T10:19:57.168103+00:00,0,3514882666,raw/043-reconstruct-current-controller.json
 044-final-state,2026-12-31T10:20:47.117659+00:00,0,430951285,raw/044-final-state.json
 045-evidence-verification,2026-12-31T10:22:00.985766+00:00,0,759945435,raw/045-evidence-verification.json
+046-push-research-closure,2026-12-31T10:22:56.479684+00:00,0,5897682263,raw/046-push-research-closure.json
+047-verify-remote-closure,2026-12-31T10:23:02.445239+00:00,0,1698009408,raw/047-verify-remote-closure.json
