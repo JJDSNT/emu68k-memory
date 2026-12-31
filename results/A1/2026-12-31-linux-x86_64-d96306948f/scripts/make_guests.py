@@ -23,7 +23,7 @@ def make(size, flags):
     def pause(phase):
         query()
         word(0x23fc); long(phase); target(0)
-        imm(0, 1 << 16); jsr(318)
+        word(0x2039); target(8); jsr(318)    # Wait(native allocated signal mask)
     word(0x2c78); word(4)                    # MOVEA.L 4.W,A6
     pause(1)
     imm(0, size); imm(1, flags); jsr(198)     # AllocMem

@@ -1,0 +1,18 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "022-build-probe-v2",
+  "timestamp_utc": "2026-12-31T09:49:41.938165+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/build_probe.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "elapsed_ns": 2524548596,
+  "exit_code": 0,
+  "stdout": "COMMAND bash $HOME/aros-sdk/tools/disk-check.sh $HOME/emu68k-memory/.work/a1-codex 10\nCOMMAND /usr/bin/python3 $HOME/emu68k-memory/results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/make_guests.py\nphases-4096-2: 792 bytes; guest data offset=564; relocations=34\nphases-4096-4: 792 bytes; guest data offset=564; relocations=34\nphases-262144-2: 792 bytes; guest data offset=564; relocations=34\nphases-262144-4: 792 bytes; guest data offset=564; relocations=34\nphases-1048576-2: 792 bytes; guest data offset=564; relocations=34\nphases-4194304-4: 792 bytes; guest data offset=564; relocations=34\nCOMMAND $HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/bin/x86_64-aros-gcc -O2 -fno-pic -fno-pie -Wa,-mrelax-relocations=no -DNO_INLINE_STDARG -I $HOME/emu68k-memory/.work/a1-codex/source/rom/m68kemu -I $HOME/emu68k-memory/.work/a1-codex/build/module/include -I $HOME/emu68k-memory/.work/a1-codex/build/module/generated -c $HOME/emu68k-memory/results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/probe.c -o $HOME/emu68k-memory/.work/a1-codex/build/module/probe.o\nCOMMAND $HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/bin/x86_64-aros-g++ $HOME/emu68k-memory/.work/a1-codex/build/module/probe.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/Moira_Moira_Moira.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/Moira_Moira_MoiraDebugger.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_boopsi.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_chipset.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_devices.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_engine.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_icon.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_m68klib.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_math.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_memory.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_moira.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_rexx.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_runtime.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_shadow.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_socket.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_stubs.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_tags.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_tasks.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_thunks.o $HOME/emu68k-memory/.work/a1-codex/build/module/objects/m68kemu_thunks_gen.o -static -Wl,--start-group -lstdc++ -lposixc -lstdcio -lstdc -lautoinit -larossupport -Wl,--end-group -o $HOME/emu68k-memory/.work/a1-codex/stage-clients/C/A1Probe-v2-baseline\nprobe_sha256=4e1f0241318676ed2eab417a6a53b6a243a16625b89b1260be1c7319db62622f\n",
+  "stderr": "du: cannot read directory '$HOME/emu68k-memory/.work/a1-codex/runs/probe-baseline/overlay-work/work': Permission denied\n",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

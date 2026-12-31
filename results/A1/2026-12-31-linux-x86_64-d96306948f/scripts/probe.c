@@ -72,7 +72,7 @@ static int simple(int rep, int count) {
 struct Observe {
     struct M68KEmuContext *ctx;
     struct Task *main_task;
-    ULONG state, size;
+    ULONG state, size, signal_mask;
     unsigned id;
     int rep, failed;
     volatile int done;
@@ -91,7 +91,7 @@ static LONG observer(void) {
         if (phase != (ULONG)expected) {
             printf("FAIL B02 phase=%lu expected=%d id=%u\n", (unsigned long)phase, expected, o->id);
             o->failed = 1;
-            Signal(o->main_task, 1UL << 16);
+            Signal(o->main_task, o->signal_mask);
             break;
         }
         ULONG address = m68k_read32(o->ctx, o->state + 4);
@@ -116,7 +116,7 @@ static LONG observer(void) {
             o->id, expected, (unsigned long)address, (unsigned long)o->size, counters_ok, touch_ok,
             address ? host_to_m68k(o->ctx, m68k_to_host(o->ctx, address)) == address : 1);
         if (!counters_ok || !touch_ok) o->failed = 1;
-        Signal(o->main_task, 1UL << 16);
+        Signal(o->main_task, o->signal_mask);
     }
     o->done = 1;
     return 0;
@@ -138,15 +138,18 @@ static int phases(int rep, ULONG size, ULONG flags, ULONG data_offset) {
     if (!entry) { printf("FAIL hunk loader\n"); m68k_context_release(ctx); return 1; }
     struct Observe o = {.ctx=ctx, .main_task=FindTask(NULL), .state=entry+data_offset,
         .size=size, .id=id, .rep=rep};
-    if (AllocSignal(16) != 16) { printf("FAIL signal unavailable\n"); m68k_context_release(ctx); return 1; }
+    BYTE signal_bit = AllocSignal(-1);
+    if (signal_bit < 0) { printf("FAIL signal unavailable\n"); m68k_context_release(ctx); return 1; }
+    o.signal_mask = 1UL << signal_bit;
+    m68k_write32(ctx, o.state + 8, o.signal_mask);
     struct Process *watch = CreateNewProcTags(NP_Entry, (IPTR)observer, NP_Name, (IPTR)"A1Observer",
         NP_UserData, (IPTR)&o, NP_StackSize, 131072, NP_Output, (IPTR)Output(), NP_CloseOutput, FALSE,
         NP_Error, (IPTR)Output(), NP_CloseError, FALSE, TAG_DONE);
-    if (!watch) { FreeSignal(16); m68k_context_release(ctx); return 1; }
+    if (!watch) { FreeSignal(signal_bit); m68k_context_release(ctx); return 1; }
     LONG result = setup_and_execute(ctx, entry, "", 0, 0, "A1 phases", BNULL, base);
     for (int n = 0; n < 500 && (!o.done || FindTask("A1Observer")); ++n) Delay(1);
     if (!o.done || FindTask("A1Observer")) { printf("FAIL observer lifecycle\n"); return 1; }
-    FreeSignal(16);
+    FreeSignal(signal_bit);
     row("B02", rep, 1, id, "after_execution", ctx, 0, 0);
     printf("RESULT B02 rep=%d id=%u size=%lu flags=%lu rc=%ld expected=42 alive=%lu observer_failed=%d\n",
         rep, id, (unsigned long)size, (unsigned long)flags, (long)result, (unsigned long)ctx->alive, o.failed);
@@ -155,6 +158,7 @@ static int phases(int rep, ULONG size, ULONG flags, ULONG data_offset) {
     return result != 42 || o.failed;
 }
 int main(void) {
+    setvbuf(stdout, NULL, _IONBF, 0);
     struct MsgPort *port = CreateMsgPort();
     struct timerequest *timer = port ? (struct timerequest *)CreateIORequest(port, sizeof(*timer)) : NULL;
     if (!timer || OpenDevice("timer.device", UNIT_VBLANK, (struct IORequest *)timer, 0)) return 20;

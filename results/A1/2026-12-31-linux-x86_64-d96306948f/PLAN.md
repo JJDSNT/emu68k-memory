@@ -120,3 +120,28 @@ unconstrained policies both produce low arenas, classify only that span class;
 high placement and H5 remain untested. Do not force host mappings or increase
 provision to manufacture a high-placement result. The 30-pair performance
 target remains conditional on a meaningful comparator and suitable timer.
+
+## Amendment 3 — 2026-12-31, before any candidate build/run
+
+The initial observer requested native signal bit 16, which was already in use.
+This is a fixture failure, not an emulator failure; preserve run 021 and fixture
+version in commit `c103297`. Version 2 allocates a free native signal and passes
+its mask through guest data. No emulator change. The initial 512 MiB pilot
+already observed distinct 1/2/5 contexts and the 10-context safety skip.
+
+Source inspection identifies a supported high-memory route: the hosted
+bootstrap has `LOWMEMSIZE = 512 MiB` and provisions additional configured RAM
+as a separate native pool; the Unix kernel registers it as Fast RAM at higher
+priority without MEMF_31BIT. Add a **768 MiB configuration**, within the
+original 1 GiB bound, and repeat baseline before candidate. This amends the
+earlier conservative decision to stop at the all-low 512 MiB configuration:
+the route is a documented bootstrap/native allocator path, not a forced host
+mapping or accounting bypass. Keep 512/768 results separate. Both comparison
+arms use identical 768 MiB provision. No source, target or memory design change.
+Actual placement still decides the class; allocator exhaustion is a result.
+
+P1's sole emulator delta remains removal of MEMF_31BIT from the main arena.
+Use the same fixed fixture v2 for both arms. No numerical performance margin
+is introduced: with quantized phase timings and no isolated native-transition
+timer, definitive performance qualification remains NOT RUN, regardless of
+functional results. Five pilot repetitions are exploratory evidence only.

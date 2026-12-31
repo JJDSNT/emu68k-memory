@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Link a native observer to unchanged emulator objects (private test entry)."""
 from pathlib import Path
+import hashlib
 import subprocess
 import sys
 
@@ -21,6 +22,8 @@ run(pair / "bin/x86_64-aros-gcc", "-O2", "-fno-pic", "-fno-pie", "-Wa,-mrelax-re
     "-c", scripts / "probe.c", "-o", obj)
 objects = [path for path in sorted((build / "objects").glob("*.o"))
            if path.stem not in ("m68kemu_init", "m68kemu_run")]
+output = work / "stage-clients/C/A1Probe-v2-baseline"
 run(pair / "bin/x86_64-aros-g++", obj, *objects, "-static", "-Wl,--start-group",
     "-lstdc++", "-lposixc", "-lstdcio", "-lstdc", "-lautoinit", "-larossupport",
-    "-Wl,--end-group", "-o", work / "stage-clients/C/A1Probe")
+    "-Wl,--end-group", "-o", output)
+print("probe_sha256=" + hashlib.sha256(output.read_bytes()).hexdigest())
