@@ -33,6 +33,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 - [Current architecture and evidence](docs/current-architecture.md)
 - [R0 source-level baseline audit](docs/r0-source-audit.md)
+- [R0.5 guest address-space independence](docs/r0-address-space-independence.md)
 - [Research hypotheses and alternative designs](docs/research-hypotheses.md)
 - [Host memory capabilities and integration](docs/host-memory-capabilities.md)
 - [Evaluation plan and acceptance principles](docs/evaluation-criteria.md)
