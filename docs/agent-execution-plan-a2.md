@@ -1,6 +1,8 @@
 # Independent review of A1 and agent work order — A2
 
-Date: 2026-12-31. Owner: Jaime Dias. Status: authorized research continuation; no A2 results yet. Read [AGENTS.md](../AGENTS.md) and the central SDK rules before working.
+Date: 2026-12-31. Owner: Jaime Dias. Status: original authorized work order; A2 hosted partial results have since been published. Read [AGENTS.md](../AGENTS.md) and the central SDK rules before working.
+
+**Current priority amendment:** read [A2 — native AROS as architectural reference](a2-native-reference-amendment.md) before resuming. Its target priorities supersede the earlier optional-coverage language; do not retroactively change the frozen hosted experiment.
 
 ## Independent review of A1
 
