@@ -7,6 +7,8 @@
 - H3: Capacity can be governed by a common native resource budget and compatible guest address ranges, rather than a fixed 32 MiB cap.
 - H4: Systematic accounting and reuse of eligible native/guest buffers can reduce redundant data movement without changing guest-visible behaviour.
 
+- H5: Guest address identity and native arena placement can be decoupled on 64-bit hosts without losing existing direct access or compatibility. Test placement alone before altering guest capacity or backing lifetime; see [R0.5](r0-address-space-independence.md).
+
 Each hypothesis can be rejected independently. Memory elasticity and host–guest transparency are related but separate goals. A small application should cost only what it needs plus justified overhead; a demanding one should not fail solely because of an arbitrary arena limit.
 
 ## Compare alternatives
