@@ -1,0 +1,79 @@
+# A1 preregistration
+
+Frozen 2026-12-31, before experimental qualification. Campaign ID:
+`2026-12-31-linux-x86_64-d96306948f`. Owner: Jaime Dias; executing agent: Codex.
+
+## Baseline and identity
+
+Research repository starts at `cfb30be` on `main`, initially clean. Selected
+upstream AROS revision: `d96306948f915be86de7628784408d8e57e6074c`.
+Use an isolated local source checkout, build and writable image layer under
+`.work/a1-codex`; existing user worktrees are read-only discovery inputs.
+The selected commit is present in a local AROS object database. No source
+fallback has been selected. Configure for `linux-x86_64`, Moira, JIT disabled,
+no external chipset. Resolve the central qualified hosted pair once:
+`2026-12-22-d02e9b6ff6-gcc10.5` (image source
+`d02e9b6ff6995d89244e7621ce4c677b41a05307`). Source/image compatibility must
+be established for an overlay; existence of this SDK is not a runtime pass.
+
+## Intended evidence and sequence
+
+1. A1.0: capture exact host, toolchain, sources and configuration; locate and
+   run existing host tests, labelled separately; build only necessary targets;
+   establish genuine guest execution in an isolated hosted AROS image.
+2. A1.1: warm no-guest control and B01–B07 from the execution plan, measuring
+   before/create/allocate untouched/touch/free/teardown where feasible. Start
+   with five pilot repetitions. Contexts must have distinct verified identities;
+   related tasks must be labelled as sharing a context. Sizes initially 4,096,
+   262,144 and 4,194,304 bytes, subject to actual guest availability. Scaling
+   1, 2, 5, 10 only while the safety limits below hold.
+3. Freeze a definitive design after the baseline pilot. Aim for 30 independent
+   paired repetitions for feasible priority contracts. Before candidate timing
+   observations, preregister numeric materiality margins and uncertainty method
+   in a dated amendment. Without that amendment, no definitive performance pass.
+4. A1.2: only after usable baseline evidence, remove only the arena's native
+   low-address placement constraint. Keep 33,554,432 bytes, clearing, allocator,
+   guest layout, engine and workloads unchanged. Save the exact delta against
+   the selected SHA. Record actual half-open base/end per context and classify
+   whole spans below 2 GiB, 2–4 GiB, above 4 GiB and straddling separately.
+   Accounted allocation only; a low result in the unconstrained arm cannot pass
+   high placement. Compare output bytes, loading/relocation, stack, pointer
+   round-trips, handles/shadows, native buffers and supported async completion.
+5. A1.3: JIT/chipset only if interpreter evidence is meaningful and the pinned
+   matching configuration exists. Inventory reserve/map/unmap/accounting APIs
+   from exact source; do not replace AROS evidence with Linux analogues.
+
+## Measurement contract and gates
+
+Use the execution plan's run schema; unavailable numeric values are empty,
+never zero. Record commands, UTC times, exit status, failures and skips.
+Native general and low counters may overlap: never sum them. RSS is host
+process scope, not per-context physical memory. Native requested bytes are
+neither RSS nor a complete overhead measurement. Times require named phases
+and a documented clock; build/setup duration is never guest execution time.
+All supplementary host tests are outside the AROS runtime workload sample.
+
+A1.0 blocks runtime claims if a genuine runtime cannot be obtained. A1.1
+qualifies only measured, stable contracts. A1.2 requires equivalent tested
+outputs, no unexplained new failure, correct accounting/lifetime and no new
+payload copy. Verdicts: PASS, FAIL, INCONCLUSIVE, BLOCKED, NOT RUN. Services
+unavailable at baseline are not passes. Preserve inherited failures rather
+than silently repairing them. No exclusions from definitive samples without
+recorded reasons and retained raw data.
+
+## Resource bounds and exclusions
+
+Run the central disk check before every build/test, without lowering floors.
+Maximum campaign build footprint 10 GiB; two compiler jobs; one hosted VM at a
+time, initially 512 MiB provision, at most 1 GiB; max 10 arenas (335,544,320
+requested bytes). Do not scale above 50% of observed native free memory or
+below 1 GiB host MemAvailable. Bound individual commands/runs with timeouts.
+Do not alter shared networking, fixed ports, user trees, reference images or
+central pairs. No external proprietary guest binaries. No upstream PRs or
+source publication outside this research repository. No elastic/segmented
+backing, guest capacity, clipboard, chipset, ABI or address-namespace changes.
+
+Publish blockers and unaffected evidence even if runtime qualification stops.
+Commit this plan and environment before qualification, then publish final
+artifacts and verify the remote commit. Stop and request owner review before
+any R2 implementation.
