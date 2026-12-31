@@ -1,0 +1,787 @@
+META clock=hostlib_libc_CLOCK_MONOTONIC host_abi=Linux_x86_64_timespec_i64_i64 eclock_hz=200 pointer_bytes=8 host_pagesize=4096
+CALIBRATION reads=20000 available=1 zero=16318 backward=0 min_positive_ns=98 max_increment_ns=99 total_ns=361942 declared_res_ns=1 clock_error=0
+CALIBRATION_AROS reads=20000 zero=19994 min_positive_us=4996
+PAGE_STATS available=0 page_bytes=NA free=NA total=NA sentinel_unchanged=1
+NATIVE id=warm rep=0 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=0 t_ns=5497544065734
+NATIVE id=alloc-4096-flags-0 rep=0 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497547888931
+NATIVE id=alloc-4096-flags-0 rep=0 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=688 t_ns=5497551975769
+NATIVE id=alloc-4096-flags-0 rep=0 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497556088067
+CHECK id=alloc-4096-flags-0 rep=0 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=1 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497562786648
+NATIVE id=alloc-4096-flags-0 rep=1 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=983 t_ns=5497567265312
+NATIVE id=alloc-4096-flags-0 rep=1 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497573163434
+CHECK id=alloc-4096-flags-0 rep=1 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=2 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497580132439
+NATIVE id=alloc-4096-flags-0 rep=2 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=688 t_ns=5497584138180
+NATIVE id=alloc-4096-flags-0 rep=2 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497589021939
+CHECK id=alloc-4096-flags-0 rep=2 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=3 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497596088852
+NATIVE id=alloc-4096-flags-0 rep=3 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=1180 t_ns=5497601187202
+NATIVE id=alloc-4096-flags-0 rep=3 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497606075680
+CHECK id=alloc-4096-flags-0 rep=3 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=4 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497612927315
+NATIVE id=alloc-4096-flags-0 rep=4 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=394 t_ns=5497616971982
+NATIVE id=alloc-4096-flags-0 rep=4 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5497621135102
+CHECK id=alloc-4096-flags-0 rep=4 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=5 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497627774113
+NATIVE id=alloc-4096-flags-0 rep=5 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=393 t_ns=5497631734242
+NATIVE id=alloc-4096-flags-0 rep=5 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497636074892
+CHECK id=alloc-4096-flags-0 rep=5 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=6 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497643580618
+NATIVE id=alloc-4096-flags-0 rep=6 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=491 t_ns=5497648365291
+NATIVE id=alloc-4096-flags-0 rep=6 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497653994167
+CHECK id=alloc-4096-flags-0 rep=6 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=7 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497661644493
+NATIVE id=alloc-4096-flags-0 rep=7 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=1180 t_ns=5497666277488
+NATIVE id=alloc-4096-flags-0 rep=7 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497671544128
+CHECK id=alloc-4096-flags-0 rep=7 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=8 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497679238099
+NATIVE id=alloc-4096-flags-0 rep=8 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=884 t_ns=5497683398466
+NATIVE id=alloc-4096-flags-0 rep=8 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5497689071086
+CHECK id=alloc-4096-flags-0 rep=8 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=9 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497695980719
+NATIVE id=alloc-4096-flags-0 rep=9 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=689 t_ns=5497700156322
+NATIVE id=alloc-4096-flags-0 rep=9 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497705424633
+CHECK id=alloc-4096-flags-0 rep=9 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=10 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497713129024
+NATIVE id=alloc-4096-flags-0 rep=10 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=786 t_ns=5497717121101
+NATIVE id=alloc-4096-flags-0 rep=10 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497721321771
+CHECK id=alloc-4096-flags-0 rep=10 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=11 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497729035795
+NATIVE id=alloc-4096-flags-0 rep=11 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=491 t_ns=5497733053922
+NATIVE id=alloc-4096-flags-0 rep=11 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497737121493
+CHECK id=alloc-4096-flags-0 rep=11 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=12 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497745150275
+NATIVE id=alloc-4096-flags-0 rep=12 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=492 t_ns=5497749265228
+NATIVE id=alloc-4096-flags-0 rep=12 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497753769744
+CHECK id=alloc-4096-flags-0 rep=12 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=13 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497760964939
+NATIVE id=alloc-4096-flags-0 rep=13 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=590 t_ns=5497764859699
+NATIVE id=alloc-4096-flags-0 rep=13 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497768991854
+CHECK id=alloc-4096-flags-0 rep=13 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=14 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497778441863
+NATIVE id=alloc-4096-flags-0 rep=14 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=688 t_ns=5497782946478
+NATIVE id=alloc-4096-flags-0 rep=14 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5497788637382
+CHECK id=alloc-4096-flags-0 rep=14 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=15 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497795638433
+NATIVE id=alloc-4096-flags-0 rep=15 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=491 t_ns=5497800366289
+NATIVE id=alloc-4096-flags-0 rep=15 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497805010392
+CHECK id=alloc-4096-flags-0 rep=15 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=16 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497813296819
+NATIVE id=alloc-4096-flags-0 rep=16 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=885 t_ns=5497817570134
+NATIVE id=alloc-4096-flags-0 rep=16 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497821667294
+CHECK id=alloc-4096-flags-0 rep=16 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=17 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497828478625
+NATIVE id=alloc-4096-flags-0 rep=17 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=393 t_ns=5497832499898
+NATIVE id=alloc-4096-flags-0 rep=17 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497836715804
+CHECK id=alloc-4096-flags-0 rep=17 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=18 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497845461393
+NATIVE id=alloc-4096-flags-0 rep=18 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=1475 t_ns=5497851332383
+NATIVE id=alloc-4096-flags-0 rep=18 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497855734864
+CHECK id=alloc-4096-flags-0 rep=18 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=19 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497862635944
+NATIVE id=alloc-4096-flags-0 rep=19 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=1277 t_ns=5497868134376
+NATIVE id=alloc-4096-flags-0 rep=19 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5497872302804
+CHECK id=alloc-4096-flags-0 rep=19 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=20 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497880155530
+NATIVE id=alloc-4096-flags-0 rep=20 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=1278 t_ns=5497884902751
+NATIVE id=alloc-4096-flags-0 rep=20 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497889571429
+CHECK id=alloc-4096-flags-0 rep=20 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=21 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497897020435
+NATIVE id=alloc-4096-flags-0 rep=21 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=492 t_ns=5497901140008
+NATIVE id=alloc-4096-flags-0 rep=21 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=787 t_ns=5497905523418
+CHECK id=alloc-4096-flags-0 rep=21 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=22 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497913398066
+NATIVE id=alloc-4096-flags-0 rep=22 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=786 t_ns=5497917260681
+NATIVE id=alloc-4096-flags-0 rep=22 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497921287753
+CHECK id=alloc-4096-flags-0 rep=22 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=23 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497928909080
+NATIVE id=alloc-4096-flags-0 rep=23 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=787 t_ns=5497933061091
+NATIVE id=alloc-4096-flags-0 rep=23 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=99 t_ns=5497937102613
+CHECK id=alloc-4096-flags-0 rep=23 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=24 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497944177095
+NATIVE id=alloc-4096-flags-0 rep=24 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=688 t_ns=5497949990482
+NATIVE id=alloc-4096-flags-0 rep=24 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5497954252393
+CHECK id=alloc-4096-flags-0 rep=24 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=25 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497961783578
+NATIVE id=alloc-4096-flags-0 rep=25 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=884 t_ns=5497966423946
+NATIVE id=alloc-4096-flags-0 rep=25 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497970541848
+CHECK id=alloc-4096-flags-0 rep=25 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=26 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497978614079
+NATIVE id=alloc-4096-flags-0 rep=26 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=688 t_ns=5497983833829
+NATIVE id=alloc-4096-flags-0 rep=26 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5497988417969
+CHECK id=alloc-4096-flags-0 rep=26 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=27 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5497996041459
+NATIVE id=alloc-4096-flags-0 rep=27 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=590 t_ns=5498000294916
+NATIVE id=alloc-4096-flags-0 rep=27 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498004524978
+CHECK id=alloc-4096-flags-0 rep=27 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=28 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498012183266
+NATIVE id=alloc-4096-flags-0 rep=28 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=688 t_ns=5498016804072
+NATIVE id=alloc-4096-flags-0 rep=28 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498021128110
+CHECK id=alloc-4096-flags-0 rep=28 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-0 rep=29 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498028508699
+NATIVE id=alloc-4096-flags-0 rep=29 phase=allocated base=00007633d452e2a0 end=00007633d452f2a0 requested=4096 free=801944224 low_free=536822928 elapsed_ns=492 t_ns=5498032376917
+NATIVE id=alloc-4096-flags-0 rep=29 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5498036483514
+CHECK id=alloc-4096-flags-0 rep=29 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=0 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498043227707
+NATIVE id=alloc-65536-flags-0 rep=0 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5603 t_ns=5498047185772
+NATIVE id=alloc-65536-flags-0 rep=0 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=394 t_ns=5498052828509
+CHECK id=alloc-65536-flags-0 rep=0 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=1 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498060074426
+NATIVE id=alloc-65536-flags-0 rep=1 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4915 t_ns=5498064015879
+NATIVE id=alloc-65536-flags-0 rep=1 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498068325466
+CHECK id=alloc-65536-flags-0 rep=1 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=2 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498075074180
+NATIVE id=alloc-65536-flags-0 rep=2 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4719 t_ns=5498078978671
+NATIVE id=alloc-65536-flags-0 rep=2 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5498083518675
+CHECK id=alloc-65536-flags-0 rep=2 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=3 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498091512757
+NATIVE id=alloc-65536-flags-0 rep=3 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5407 t_ns=5498095674402
+NATIVE id=alloc-65536-flags-0 rep=3 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498100230133
+CHECK id=alloc-65536-flags-0 rep=3 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=4 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498107100052
+NATIVE id=alloc-65536-flags-0 rep=4 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4915 t_ns=5498111336012
+NATIVE id=alloc-65536-flags-0 rep=4 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498115750289
+CHECK id=alloc-65536-flags-0 rep=4 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=5 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498123332099
+NATIVE id=alloc-65536-flags-0 rep=5 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4817 t_ns=5498127193437
+NATIVE id=alloc-65536-flags-0 rep=5 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5498131546276
+CHECK id=alloc-65536-flags-0 rep=5 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=6 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498138378742
+NATIVE id=alloc-65536-flags-0 rep=6 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4718 t_ns=5498142262492
+NATIVE id=alloc-65536-flags-0 rep=6 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=688 t_ns=5498150751812
+CHECK id=alloc-65536-flags-0 rep=6 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=7 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498166416862
+NATIVE id=alloc-65536-flags-0 rep=7 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=6488 t_ns=5498173374465
+NATIVE id=alloc-65536-flags-0 rep=7 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5498179495237
+CHECK id=alloc-65536-flags-0 rep=7 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=8 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498190668452
+NATIVE id=alloc-65536-flags-0 rep=8 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=6979 t_ns=5498195702709
+NATIVE id=alloc-65536-flags-0 rep=8 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5498201845500
+CHECK id=alloc-65536-flags-0 rep=8 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=9 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498210940940
+NATIVE id=alloc-65536-flags-0 rep=9 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=6193 t_ns=5498215183584
+NATIVE id=alloc-65536-flags-0 rep=9 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498219511357
+CHECK id=alloc-65536-flags-0 rep=9 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=10 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498227391705
+NATIVE id=alloc-65536-flags-0 rep=10 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=9338 t_ns=5498231341218
+NATIVE id=alloc-65536-flags-0 rep=10 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=491 t_ns=5498236494222
+CHECK id=alloc-65536-flags-0 rep=10 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=11 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498243393631
+NATIVE id=alloc-65536-flags-0 rep=11 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4915 t_ns=5498247353859
+NATIVE id=alloc-65536-flags-0 rep=11 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5498251520616
+CHECK id=alloc-65536-flags-0 rep=11 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=12 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498260183533
+NATIVE id=alloc-65536-flags-0 rep=12 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5996 t_ns=5498264311560
+NATIVE id=alloc-65536-flags-0 rep=12 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=394 t_ns=5498268864637
+CHECK id=alloc-65536-flags-0 rep=12 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=13 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498278685730
+NATIVE id=alloc-65536-flags-0 rep=13 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5604 t_ns=5498282720273
+NATIVE id=alloc-65536-flags-0 rep=13 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498287145068
+CHECK id=alloc-65536-flags-0 rep=13 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=14 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498295007919
+NATIVE id=alloc-65536-flags-0 rep=14 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4817 t_ns=5498298965984
+NATIVE id=alloc-65536-flags-0 rep=14 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498303525844
+CHECK id=alloc-65536-flags-0 rep=14 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=15 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498311370509
+NATIVE id=alloc-65536-flags-0 rep=15 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5112 t_ns=5498315580321
+NATIVE id=alloc-65536-flags-0 rep=15 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498320650065
+CHECK id=alloc-65536-flags-0 rep=15 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=16 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498327853124
+NATIVE id=alloc-65536-flags-0 rep=16 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5013 t_ns=5498331830161
+NATIVE id=alloc-65536-flags-0 rep=16 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=491 t_ns=5498336316394
+CHECK id=alloc-65536-flags-0 rep=16 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=17 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498344652660
+NATIVE id=alloc-65536-flags-0 rep=17 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5898 t_ns=5498348918405
+NATIVE id=alloc-65536-flags-0 rep=17 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498353137654
+CHECK id=alloc-65536-flags-0 rep=17 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=18 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498360251063
+NATIVE id=alloc-65536-flags-0 rep=18 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=7373 t_ns=5498364588862
+NATIVE id=alloc-65536-flags-0 rep=18 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498369755923
+CHECK id=alloc-65536-flags-0 rep=18 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=19 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498378599026
+NATIVE id=alloc-65536-flags-0 rep=19 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5603 t_ns=5498382740323
+NATIVE id=alloc-65536-flags-0 rep=19 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498386970483
+CHECK id=alloc-65536-flags-0 rep=19 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=20 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498394877176
+NATIVE id=alloc-65536-flags-0 rep=20 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5604 t_ns=5498399008446
+NATIVE id=alloc-65536-flags-0 rep=20 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498403415646
+CHECK id=alloc-65536-flags-0 rep=20 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=21 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498412388701
+NATIVE id=alloc-65536-flags-0 rep=21 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5996 t_ns=5498416390510
+NATIVE id=alloc-65536-flags-0 rep=21 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498420899352
+CHECK id=alloc-65536-flags-0 rep=21 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=22 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498427977569
+NATIVE id=alloc-65536-flags-0 rep=22 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4521 t_ns=5498431892087
+NATIVE id=alloc-65536-flags-0 rep=22 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498436116448
+CHECK id=alloc-65536-flags-0 rep=22 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=23 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498444602130
+NATIVE id=alloc-65536-flags-0 rep=23 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=6192 t_ns=5498449082661
+NATIVE id=alloc-65536-flags-0 rep=23 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498453513453
+CHECK id=alloc-65536-flags-0 rep=23 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=24 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498461569236
+NATIVE id=alloc-65536-flags-0 rep=24 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5311 t_ns=5498465526506
+NATIVE id=alloc-65536-flags-0 rep=24 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5498470095961
+CHECK id=alloc-65536-flags-0 rep=24 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=25 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498479158151
+NATIVE id=alloc-65536-flags-0 rep=25 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=5410 t_ns=5498483716000
+NATIVE id=alloc-65536-flags-0 rep=25 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498489236290
+CHECK id=alloc-65536-flags-0 rep=25 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=26 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498496083735
+NATIVE id=alloc-65536-flags-0 rep=26 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=9443 t_ns=5498500008153
+NATIVE id=alloc-65536-flags-0 rep=26 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5498504516134
+CHECK id=alloc-65536-flags-0 rep=26 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=27 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498512548999
+NATIVE id=alloc-65536-flags-0 rep=27 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=6098 t_ns=5498516821411
+NATIVE id=alloc-65536-flags-0 rep=27 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498521511650
+CHECK id=alloc-65536-flags-0 rep=27 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=28 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498528558174
+NATIVE id=alloc-65536-flags-0 rep=28 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4525 t_ns=5498532458002
+NATIVE id=alloc-65536-flags-0 rep=28 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5498536813232
+CHECK id=alloc-65536-flags-0 rep=28 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-0 rep=29 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498543776150
+NATIVE id=alloc-65536-flags-0 rep=29 phase=allocated base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801882784 low_free=536822928 elapsed_ns=4819 t_ns=5498548830317
+NATIVE id=alloc-65536-flags-0 rep=29 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498553350986
+CHECK id=alloc-65536-flags-0 rep=29 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=0 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498560518097
+NATIVE id=alloc-1048576-flags-0 rep=0 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=982211 t_ns=5498565422661
+NATIVE id=alloc-1048576-flags-0 rep=0 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=689 t_ns=5498571681429
+CHECK id=alloc-1048576-flags-0 rep=0 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=1 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498578673068
+NATIVE id=alloc-1048576-flags-0 rep=1 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=124817 t_ns=5498583921198
+NATIVE id=alloc-1048576-flags-0 rep=1 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5498589942725
+CHECK id=alloc-1048576-flags-0 rep=1 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=2 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498596830497
+NATIVE id=alloc-1048576-flags-0 rep=2 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=104457 t_ns=5498601253200
+NATIVE id=alloc-1048576-flags-0 rep=2 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498606248746
+CHECK id=alloc-1048576-flags-0 rep=2 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=3 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498613406710
+NATIVE id=alloc-1048576-flags-0 rep=3 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=99637 t_ns=5498618425763
+NATIVE id=alloc-1048576-flags-0 rep=3 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5498623482586
+CHECK id=alloc-1048576-flags-0 rep=3 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=4 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498630603665
+NATIVE id=alloc-1048576-flags-0 rep=4 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=85179 t_ns=5498634741227
+NATIVE id=alloc-1048576-flags-0 rep=4 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5498639490777
+CHECK id=alloc-1048576-flags-0 rep=4 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=5 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498646759001
+NATIVE id=alloc-1048576-flags-0 rep=5 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=123834 t_ns=5498653027506
+NATIVE id=alloc-1048576-flags-0 rep=5 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498658032887
+CHECK id=alloc-1048576-flags-0 rep=5 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=6 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498665541008
+NATIVE id=alloc-1048576-flags-0 rep=6 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=132981 t_ns=5498670384589
+NATIVE id=alloc-1048576-flags-0 rep=6 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5498675650130
+CHECK id=alloc-1048576-flags-0 rep=6 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=7 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498685670433
+NATIVE id=alloc-1048576-flags-0 rep=7 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=125604 t_ns=5498690040908
+NATIVE id=alloc-1048576-flags-0 rep=7 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5498695209467
+CHECK id=alloc-1048576-flags-0 rep=7 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=8 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498702245171
+NATIVE id=alloc-1048576-flags-0 rep=8 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=84294 t_ns=5498706405552
+NATIVE id=alloc-1048576-flags-0 rep=8 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498711498079
+CHECK id=alloc-1048576-flags-0 rep=8 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=9 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498719367964
+NATIVE id=alloc-1048576-flags-0 rep=9 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=111637 t_ns=5498723660735
+NATIVE id=alloc-1048576-flags-0 rep=9 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498728864113
+CHECK id=alloc-1048576-flags-0 rep=9 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=10 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498736014897
+NATIVE id=alloc-1048576-flags-0 rep=10 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=80851 t_ns=5498740140557
+NATIVE id=alloc-1048576-flags-0 rep=10 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498744989351
+CHECK id=alloc-1048576-flags-0 rep=10 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=11 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498752468751
+NATIVE id=alloc-1048576-flags-0 rep=11 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=93638 t_ns=5498757483378
+NATIVE id=alloc-1048576-flags-0 rep=11 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=491 t_ns=5498762610725
+CHECK id=alloc-1048576-flags-0 rep=11 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=12 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498769573544
+NATIVE id=alloc-1048576-flags-0 rep=12 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=108686 t_ns=5498773827760
+NATIVE id=alloc-1048576-flags-0 rep=12 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5498778852714
+CHECK id=alloc-1048576-flags-0 rep=12 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=13 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498785974777
+NATIVE id=alloc-1048576-flags-0 rep=13 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=118129 t_ns=5498791037207
+NATIVE id=alloc-1048576-flags-0 rep=13 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=689 t_ns=5498797270499
+CHECK id=alloc-1048576-flags-0 rep=13 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=14 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498804883176
+NATIVE id=alloc-1048576-flags-0 rep=14 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=92654 t_ns=5498809029688
+NATIVE id=alloc-1048576-flags-0 rep=14 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498813857532
+CHECK id=alloc-1048576-flags-0 rep=14 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=15 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498821231295
+NATIVE id=alloc-1048576-flags-0 rep=15 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=129932 t_ns=5498826181103
+NATIVE id=alloc-1048576-flags-0 rep=15 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5498831389891
+CHECK id=alloc-1048576-flags-0 rep=15 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=16 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498838414480
+NATIVE id=alloc-1048576-flags-0 rep=16 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=127178 t_ns=5498842504632
+NATIVE id=alloc-1048576-flags-0 rep=16 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498847813451
+CHECK id=alloc-1048576-flags-0 rep=16 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=17 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498856774922
+NATIVE id=alloc-1048576-flags-0 rep=17 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=124227 t_ns=5498861603060
+NATIVE id=alloc-1048576-flags-0 rep=17 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498867861533
+CHECK id=alloc-1048576-flags-0 rep=17 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=18 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498874802911
+NATIVE id=alloc-1048576-flags-0 rep=18 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=110654 t_ns=5498879092535
+NATIVE id=alloc-1048576-flags-0 rep=18 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5498885509463
+CHECK id=alloc-1048576-flags-0 rep=18 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=19 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498894997154
+NATIVE id=alloc-1048576-flags-0 rep=19 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=128948 t_ns=5498899676181
+NATIVE id=alloc-1048576-flags-0 rep=19 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498904816314
+CHECK id=alloc-1048576-flags-0 rep=19 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=20 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498911873066
+NATIVE id=alloc-1048576-flags-0 rep=20 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=102686 t_ns=5498916662943
+NATIVE id=alloc-1048576-flags-0 rep=20 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=591 t_ns=5498921604096
+CHECK id=alloc-1048576-flags-0 rep=20 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=21 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498929823548
+NATIVE id=alloc-1048576-flags-0 rep=21 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=112228 t_ns=5498934029174
+NATIVE id=alloc-1048576-flags-0 rep=21 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5498938885247
+CHECK id=alloc-1048576-flags-0 rep=21 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=22 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498946058260
+NATIVE id=alloc-1048576-flags-0 rep=22 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=78195 t_ns=5498950090872
+NATIVE id=alloc-1048576-flags-0 rep=22 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=591 t_ns=5498954920093
+CHECK id=alloc-1048576-flags-0 rep=22 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=23 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498963614520
+NATIVE id=alloc-1048576-flags-0 rep=23 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=123342 t_ns=5498968610459
+NATIVE id=alloc-1048576-flags-0 rep=23 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5498973481187
+CHECK id=alloc-1048576-flags-0 rep=23 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=24 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5498982583802
+NATIVE id=alloc-1048576-flags-0 rep=24 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=93048 t_ns=5498986924672
+NATIVE id=alloc-1048576-flags-0 rep=24 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5498992334898
+CHECK id=alloc-1048576-flags-0 rep=24 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=25 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499001205879
+NATIVE id=alloc-1048576-flags-0 rep=25 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=122654 t_ns=5499005450160
+NATIVE id=alloc-1048576-flags-0 rep=25 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=984 t_ns=5499011390638
+CHECK id=alloc-1048576-flags-0 rep=25 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=26 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499018630535
+NATIVE id=alloc-1048576-flags-0 rep=26 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=101408 t_ns=5499022841767
+NATIVE id=alloc-1048576-flags-0 rep=26 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=688 t_ns=5499028306189
+CHECK id=alloc-1048576-flags-0 rep=26 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=27 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499036098567
+NATIVE id=alloc-1048576-flags-0 rep=27 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=115768 t_ns=5499040436682
+NATIVE id=alloc-1048576-flags-0 rep=27 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499045343213
+CHECK id=alloc-1048576-flags-0 rep=27 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=28 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499052385113
+NATIVE id=alloc-1048576-flags-0 rep=28 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=94719 t_ns=5499056944634
+NATIVE id=alloc-1048576-flags-0 rep=28 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=688 t_ns=5499063296252
+CHECK id=alloc-1048576-flags-0 rep=28 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-0 rep=29 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499071923500
+NATIVE id=alloc-1048576-flags-0 rep=29 phase=allocated base=00007633d452e2a0 end=00007633d462e2a0 requested=1048576 free=800899744 low_free=536822928 elapsed_ns=97867 t_ns=5499075967522
+NATIVE id=alloc-1048576-flags-0 rep=29 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5499082061047
+CHECK id=alloc-1048576-flags-0 rep=29 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=0 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499089282452
+NATIVE id=alloc-4096-flags-4096 rep=0 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=17901 t_ns=5499093416178
+NATIVE id=alloc-4096-flags-4096 rep=0 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=885 t_ns=5499098658014
+CHECK id=alloc-4096-flags-4096 rep=0 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=1 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499106001286
+NATIVE id=alloc-4096-flags-4096 rep=1 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=1476 t_ns=5499110112585
+NATIVE id=alloc-4096-flags-4096 rep=1 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499114386964
+CHECK id=alloc-4096-flags-4096 rep=1 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=2 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499121404176
+NATIVE id=alloc-4096-flags-4096 rep=2 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=393 t_ns=5499125398626
+NATIVE id=alloc-4096-flags-4096 rep=2 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499129547794
+CHECK id=alloc-4096-flags-4096 rep=2 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=3 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499138188320
+NATIVE id=alloc-4096-flags-4096 rep=3 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=590 t_ns=5499142274932
+NATIVE id=alloc-4096-flags-4096 rep=3 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=296 t_ns=5499146498951
+CHECK id=alloc-4096-flags-4096 rep=3 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=4 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499153398526
+NATIVE id=alloc-4096-flags-4096 rep=4 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=393 t_ns=5499157426909
+NATIVE id=alloc-4096-flags-4096 rep=4 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499161774368
+CHECK id=alloc-4096-flags-4096 rep=4 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=5 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499171121111
+NATIVE id=alloc-4096-flags-4096 rep=5 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=1082 t_ns=5499175428243
+NATIVE id=alloc-4096-flags-4096 rep=5 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499180455755
+CHECK id=alloc-4096-flags-4096 rep=5 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=6 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499187731159
+NATIVE id=alloc-4096-flags-4096 rep=6 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=491 t_ns=5499191840885
+NATIVE id=alloc-4096-flags-4096 rep=6 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499196169361
+CHECK id=alloc-4096-flags-4096 rep=6 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=7 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499204300585
+NATIVE id=alloc-4096-flags-4096 rep=7 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=393 t_ns=5499208670372
+NATIVE id=alloc-4096-flags-4096 rep=7 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=99 t_ns=5499212882293
+CHECK id=alloc-4096-flags-4096 rep=7 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=8 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499219757475
+NATIVE id=alloc-4096-flags-4096 rep=8 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499223753302
+NATIVE id=alloc-4096-flags-4096 rep=8 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499227917420
+CHECK id=alloc-4096-flags-4096 rep=8 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=9 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499235458983
+NATIVE id=alloc-4096-flags-4096 rep=9 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499239908539
+NATIVE id=alloc-4096-flags-4096 rep=9 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499244389865
+CHECK id=alloc-4096-flags-4096 rep=9 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=10 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499251298685
+NATIVE id=alloc-4096-flags-4096 rep=10 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=688 t_ns=5499256541308
+NATIVE id=alloc-4096-flags-4096 rep=10 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499260789032
+CHECK id=alloc-4096-flags-4096 rep=10 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=11 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499267731393
+NATIVE id=alloc-4096-flags-4096 rep=11 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=885 t_ns=5499275059911
+NATIVE id=alloc-4096-flags-4096 rep=11 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=99 t_ns=5499279319044
+CHECK id=alloc-4096-flags-4096 rep=11 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=12 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499286603202
+NATIVE id=alloc-4096-flags-4096 rep=12 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=1278 t_ns=5499291628157
+NATIVE id=alloc-4096-flags-4096 rep=12 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499295852372
+CHECK id=alloc-4096-flags-4096 rep=12 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=13 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499303088335
+NATIVE id=alloc-4096-flags-4096 rep=13 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=393 t_ns=5499307917949
+NATIVE id=alloc-4096-flags-4096 rep=13 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499312352357
+CHECK id=alloc-4096-flags-4096 rep=13 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=14 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499319687760
+NATIVE id=alloc-4096-flags-4096 rep=14 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=590 t_ns=5499323701783
+NATIVE id=alloc-4096-flags-4096 rep=14 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499327833935
+CHECK id=alloc-4096-flags-4096 rep=14 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=15 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499334993276
+NATIVE id=alloc-4096-flags-4096 rep=15 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=984 t_ns=5499340237079
+NATIVE id=alloc-4096-flags-4096 rep=15 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499344616898
+CHECK id=alloc-4096-flags-4096 rep=15 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=16 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499352228395
+NATIVE id=alloc-4096-flags-4096 rep=16 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=787 t_ns=5499356544969
+NATIVE id=alloc-4096-flags-4096 rep=16 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499360908658
+CHECK id=alloc-4096-flags-4096 rep=16 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=17 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499368068490
+NATIVE id=alloc-4096-flags-4096 rep=17 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=688 t_ns=5499373032168
+NATIVE id=alloc-4096-flags-4096 rep=17 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5499378452230
+CHECK id=alloc-4096-flags-4096 rep=17 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=18 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499386262706
+NATIVE id=alloc-4096-flags-4096 rep=18 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=984 t_ns=5499392288855
+NATIVE id=alloc-4096-flags-4096 rep=18 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499396563725
+CHECK id=alloc-4096-flags-4096 rep=18 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=19 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499403494775
+NATIVE id=alloc-4096-flags-4096 rep=19 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=688 t_ns=5499409370435
+NATIVE id=alloc-4096-flags-4096 rep=19 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=99 t_ns=5499413925923
+CHECK id=alloc-4096-flags-4096 rep=19 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=20 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499421108477
+NATIVE id=alloc-4096-flags-4096 rep=20 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499425102631
+NATIVE id=alloc-4096-flags-4096 rep=20 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499429410255
+CHECK id=alloc-4096-flags-4096 rep=20 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=21 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499436520220
+NATIVE id=alloc-4096-flags-4096 rep=21 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499441014726
+NATIVE id=alloc-4096-flags-4096 rep=21 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499446197054
+CHECK id=alloc-4096-flags-4096 rep=21 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=22 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499453455246
+NATIVE id=alloc-4096-flags-4096 rep=22 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499457464941
+NATIVE id=alloc-4096-flags-4096 rep=22 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499461804433
+CHECK id=alloc-4096-flags-4096 rep=22 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=23 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499468835514
+NATIVE id=alloc-4096-flags-4096 rep=23 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499472795440
+NATIVE id=alloc-4096-flags-4096 rep=23 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499477969703
+CHECK id=alloc-4096-flags-4096 rep=23 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=24 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499485197895
+NATIVE id=alloc-4096-flags-4096 rep=24 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499489358374
+NATIVE id=alloc-4096-flags-4096 rep=24 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499494448639
+CHECK id=alloc-4096-flags-4096 rep=24 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=25 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499501852303
+NATIVE id=alloc-4096-flags-4096 rep=25 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=491 t_ns=5499505897309
+NATIVE id=alloc-4096-flags-4096 rep=25 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=98 t_ns=5499510772168
+CHECK id=alloc-4096-flags-4096 rep=25 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=26 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499517898559
+NATIVE id=alloc-4096-flags-4096 rep=26 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=492 t_ns=5499522245428
+NATIVE id=alloc-4096-flags-4096 rep=26 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499526392039
+CHECK id=alloc-4096-flags-4096 rep=26 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=27 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499533301056
+NATIVE id=alloc-4096-flags-4096 rep=27 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=689 t_ns=5499537603664
+NATIVE id=alloc-4096-flags-4096 rep=27 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499541766700
+CHECK id=alloc-4096-flags-4096 rep=27 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=28 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499550187985
+NATIVE id=alloc-4096-flags-4096 rep=28 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=591 t_ns=5499554450462
+NATIVE id=alloc-4096-flags-4096 rep=28 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499558713825
+CHECK id=alloc-4096-flags-4096 rep=28 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-4096-flags-4096 rep=29 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499565859887
+NATIVE id=alloc-4096-flags-4096 rep=29 phase=allocated base=0000000042bde9b0 end=0000000042bdf9b0 requested=4096 free=801944224 low_free=536818832 elapsed_ns=1082 t_ns=5499570947201
+NATIVE id=alloc-4096-flags-4096 rep=29 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499575248530
+CHECK id=alloc-4096-flags-4096 rep=29 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=0 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499583019859
+NATIVE id=alloc-65536-flags-4096 rep=0 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=100621 t_ns=5499588546051
+NATIVE id=alloc-65536-flags-4096 rep=0 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499592829183
+CHECK id=alloc-65536-flags-4096 rep=0 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=1 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499600380287
+NATIVE id=alloc-65536-flags-4096 rep=1 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4820 t_ns=5499604553258
+NATIVE id=alloc-65536-flags-4096 rep=1 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499608897471
+CHECK id=alloc-65536-flags-4096 rep=1 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=2 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499617139447
+NATIVE id=alloc-65536-flags-4096 rep=2 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5410 t_ns=5499621160946
+NATIVE id=alloc-65536-flags-4096 rep=2 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499625397555
+CHECK id=alloc-65536-flags-4096 rep=2 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=3 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499632550600
+NATIVE id=alloc-65536-flags-4096 rep=3 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4525 t_ns=5499636563640
+NATIVE id=alloc-65536-flags-4096 rep=3 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499640767298
+CHECK id=alloc-65536-flags-4096 rep=3 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=4 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499650396724
+NATIVE id=alloc-65536-flags-4096 rep=4 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6688 t_ns=5499655119619
+NATIVE id=alloc-65536-flags-4096 rep=4 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5499659447996
+CHECK id=alloc-65536-flags-4096 rep=4 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=5 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499667012969
+NATIVE id=alloc-65536-flags-4096 rep=5 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6688 t_ns=5499671695537
+NATIVE id=alloc-65536-flags-4096 rep=5 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499675888966
+CHECK id=alloc-65536-flags-4096 rep=5 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=6 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499685794485
+NATIVE id=alloc-65536-flags-4096 rep=6 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5902 t_ns=5499690103781
+NATIVE id=alloc-65536-flags-4096 rep=6 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5499694620319
+CHECK id=alloc-65536-flags-4096 rep=6 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=7 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499701933394
+NATIVE id=alloc-65536-flags-4096 rep=7 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5213 t_ns=5499706031514
+NATIVE id=alloc-65536-flags-4096 rep=7 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499710519725
+CHECK id=alloc-65536-flags-4096 rep=7 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=8 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499718317316
+NATIVE id=alloc-65536-flags-4096 rep=8 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5213 t_ns=5499722460779
+NATIVE id=alloc-65536-flags-4096 rep=8 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499726951645
+CHECK id=alloc-65536-flags-4096 rep=8 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=9 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499733943875
+NATIVE id=alloc-65536-flags-4096 rep=9 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4721 t_ns=5499737884424
+NATIVE id=alloc-65536-flags-4096 rep=9 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499742170999
+CHECK id=alloc-65536-flags-4096 rep=9 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=10 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499749541024
+NATIVE id=alloc-65536-flags-4096 rep=10 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6000 t_ns=5499754852006
+NATIVE id=alloc-65536-flags-4096 rep=10 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499759519623
+CHECK id=alloc-65536-flags-4096 rep=10 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=11 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499766800339
+NATIVE id=alloc-65536-flags-4096 rep=11 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4623 t_ns=5499771151142
+NATIVE id=alloc-65536-flags-4096 rep=11 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499775429849
+CHECK id=alloc-65536-flags-4096 rep=11 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=12 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499782512568
+NATIVE id=alloc-65536-flags-4096 rep=12 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5410 t_ns=5499787105629
+NATIVE id=alloc-65536-flags-4096 rep=12 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499791754067
+CHECK id=alloc-65536-flags-4096 rep=12 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=13 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499798866097
+NATIVE id=alloc-65536-flags-4096 rep=13 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=20655 t_ns=5499803211392
+NATIVE id=alloc-65536-flags-4096 rep=13 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499807698914
+CHECK id=alloc-65536-flags-4096 rep=13 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=14 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499814812813
+NATIVE id=alloc-65536-flags-4096 rep=14 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4524 t_ns=5499819002210
+NATIVE id=alloc-65536-flags-4096 rep=14 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=394 t_ns=5499824154343
+CHECK id=alloc-65536-flags-4096 rep=14 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=15 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499831217390
+NATIVE id=alloc-65536-flags-4096 rep=15 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4622 t_ns=5499835458917
+NATIVE id=alloc-65536-flags-4096 rep=15 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499839699854
+CHECK id=alloc-65536-flags-4096 rep=15 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=16 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499846999258
+NATIVE id=alloc-65536-flags-4096 rep=16 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=7082 t_ns=5499852791903
+NATIVE id=alloc-65536-flags-4096 rep=16 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499858588384
+CHECK id=alloc-65536-flags-4096 rep=16 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=17 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499867486413
+NATIVE id=alloc-65536-flags-4096 rep=17 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6787 t_ns=5499871621516
+NATIVE id=alloc-65536-flags-4096 rep=17 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499875944189
+CHECK id=alloc-65536-flags-4096 rep=17 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=18 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499883860401
+NATIVE id=alloc-65536-flags-4096 rep=18 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5606 t_ns=5499888012716
+NATIVE id=alloc-65536-flags-4096 rep=18 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499893113210
+CHECK id=alloc-65536-flags-4096 rep=18 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=19 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499900563890
+NATIVE id=alloc-65536-flags-4096 rep=19 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5705 t_ns=5499904857940
+NATIVE id=alloc-65536-flags-4096 rep=19 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499909452084
+CHECK id=alloc-65536-flags-4096 rep=19 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=20 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499917284100
+NATIVE id=alloc-65536-flags-4096 rep=20 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5017 t_ns=5499921273042
+NATIVE id=alloc-65536-flags-4096 rep=20 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499926079640
+CHECK id=alloc-65536-flags-4096 rep=20 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=21 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499933577925
+NATIVE id=alloc-65536-flags-4096 rep=21 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4721 t_ns=5499937564801
+NATIVE id=alloc-65536-flags-4096 rep=21 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5499941782820
+CHECK id=alloc-65536-flags-4096 rep=21 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=22 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499949060388
+NATIVE id=alloc-65536-flags-4096 rep=22 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4918 t_ns=5499953043625
+NATIVE id=alloc-65536-flags-4096 rep=22 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499957559376
+CHECK id=alloc-65536-flags-4096 rep=22 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=23 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499967596499
+NATIVE id=alloc-65536-flags-4096 rep=23 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6885 t_ns=5499971663832
+NATIVE id=alloc-65536-flags-4096 rep=23 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5499976277745
+CHECK id=alloc-65536-flags-4096 rep=23 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=24 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5499984073173
+NATIVE id=alloc-65536-flags-4096 rep=24 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5803 t_ns=5499988210636
+NATIVE id=alloc-65536-flags-4096 rep=24 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5499993038381
+CHECK id=alloc-65536-flags-4096 rep=24 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=25 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500001102623
+NATIVE id=alloc-65536-flags-4096 rep=25 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6491 t_ns=5500005522376
+NATIVE id=alloc-65536-flags-4096 rep=25 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=491 t_ns=5500010277237
+CHECK id=alloc-65536-flags-4096 rep=25 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=26 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500017476807
+NATIVE id=alloc-65536-flags-4096 rep=26 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=4722 t_ns=5500021651351
+NATIVE id=alloc-65536-flags-4096 rep=26 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500025886387
+CHECK id=alloc-65536-flags-4096 rep=26 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=27 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500033908531
+NATIVE id=alloc-65536-flags-4096 rep=27 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5803 t_ns=5500039887664
+NATIVE id=alloc-65536-flags-4096 rep=27 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500044172076
+CHECK id=alloc-65536-flags-4096 rep=27 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=28 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500051488791
+NATIVE id=alloc-65536-flags-4096 rep=28 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=5016 t_ns=5500055428159
+NATIVE id=alloc-65536-flags-4096 rep=28 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=196 t_ns=5500060463835
+CHECK id=alloc-65536-flags-4096 rep=28 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-65536-flags-4096 rep=29 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500069675629
+NATIVE id=alloc-65536-flags-4096 rep=29 phase=allocated base=0000000042bde9b0 end=0000000042bee9b0 requested=65536 free=801882784 low_free=536757392 elapsed_ns=6885 t_ns=5500073815650
+NATIVE id=alloc-65536-flags-4096 rep=29 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500079216237
+CHECK id=alloc-65536-flags-4096 rep=29 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=0 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500086534525
+NATIVE id=alloc-1048576-flags-4096 rep=0 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=990965 t_ns=5500091598627
+NATIVE id=alloc-1048576-flags-4096 rep=0 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=787 t_ns=5500097488254
+CHECK id=alloc-1048576-flags-4096 rep=0 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=1 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500105492693
+NATIVE id=alloc-1048576-flags-4096 rep=1 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=141046 t_ns=5500110214506
+NATIVE id=alloc-1048576-flags-4096 rep=1 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=591 t_ns=5500115458506
+CHECK id=alloc-1048576-flags-4096 rep=1 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=2 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500122582143
+NATIVE id=alloc-1048576-flags-4096 rep=2 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=78982 t_ns=5500126694426
+NATIVE id=alloc-1048576-flags-4096 rep=2 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=689 t_ns=5500132474875
+CHECK id=alloc-1048576-flags-4096 rep=2 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=3 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500140359907
+NATIVE id=alloc-1048576-flags-4096 rep=3 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=85277 t_ns=5500144651695
+NATIVE id=alloc-1048576-flags-4096 rep=3 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500149532357
+CHECK id=alloc-1048576-flags-4096 rep=3 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=4 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500156573766
+NATIVE id=alloc-1048576-flags-4096 rep=4 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=105736 t_ns=5500161452166
+NATIVE id=alloc-1048576-flags-4096 rep=4 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5500167881980
+CHECK id=alloc-1048576-flags-4096 rep=4 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=5 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500176571488
+NATIVE id=alloc-1048576-flags-4096 rep=5 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=90687 t_ns=5500182232628
+NATIVE id=alloc-1048576-flags-4096 rep=5 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500187194535
+CHECK id=alloc-1048576-flags-4096 rep=5 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=6 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500195275301
+NATIVE id=alloc-1048576-flags-4096 rep=6 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=109473 t_ns=5500199467943
+NATIVE id=alloc-1048576-flags-4096 rep=6 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=591 t_ns=5500205340554
+CHECK id=alloc-1048576-flags-4096 rep=6 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=7 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500213943605
+NATIVE id=alloc-1048576-flags-4096 rep=7 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=100818 t_ns=5500218535585
+NATIVE id=alloc-1048576-flags-4096 rep=7 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5500223563785
+CHECK id=alloc-1048576-flags-4096 rep=7 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=8 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500230714175
+NATIVE id=alloc-1048576-flags-4096 rep=8 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=77704 t_ns=5500234768034
+NATIVE id=alloc-1048576-flags-4096 rep=8 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5500240949295
+CHECK id=alloc-1048576-flags-4096 rep=8 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=9 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500248171487
+NATIVE id=alloc-1048576-flags-4096 rep=9 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=83900 t_ns=5500252239213
+NATIVE id=alloc-1048576-flags-4096 rep=9 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5500257380625
+CHECK id=alloc-1048576-flags-4096 rep=9 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=10 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500264887763
+NATIVE id=alloc-1048576-flags-4096 rep=10 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=225045 t_ns=5500269255189
+NATIVE id=alloc-1048576-flags-4096 rep=10 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5500278275773
+CHECK id=alloc-1048576-flags-4096 rep=10 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=11 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500286104544
+NATIVE id=alloc-1048576-flags-4096 rep=11 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=149603 t_ns=5500290819373
+NATIVE id=alloc-1048576-flags-4096 rep=11 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=394 t_ns=5500296176781
+CHECK id=alloc-1048576-flags-4096 rep=11 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=12 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500303425235
+NATIVE id=alloc-1048576-flags-4096 rep=12 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=103867 t_ns=5500308642874
+NATIVE id=alloc-1048576-flags-4096 rep=12 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500314149984
+CHECK id=alloc-1048576-flags-4096 rep=12 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=13 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500321681318
+NATIVE id=alloc-1048576-flags-4096 rep=13 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=82523 t_ns=5500325839141
+NATIVE id=alloc-1048576-flags-4096 rep=13 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=296 t_ns=5500330786393
+CHECK id=alloc-1048576-flags-4096 rep=13 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=14 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500338193794
+NATIVE id=alloc-1048576-flags-4096 rep=14 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=84097 t_ns=5500343280223
+NATIVE id=alloc-1048576-flags-4096 rep=14 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=787 t_ns=5500349091852
+CHECK id=alloc-1048576-flags-4096 rep=14 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=15 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500356263291
+NATIVE id=alloc-1048576-flags-4096 rep=15 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=101605 t_ns=5500360602586
+NATIVE id=alloc-1048576-flags-4096 rep=15 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500365978387
+CHECK id=alloc-1048576-flags-4096 rep=15 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=16 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500373282413
+NATIVE id=alloc-1048576-flags-4096 rep=16 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=87736 t_ns=5500378257795
+NATIVE id=alloc-1048576-flags-4096 rep=16 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=394 t_ns=5500383957295
+CHECK id=alloc-1048576-flags-4096 rep=16 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=17 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500392076027
+NATIVE id=alloc-1048576-flags-4096 rep=17 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=106621 t_ns=5500396575156
+NATIVE id=alloc-1048576-flags-4096 rep=17 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500401449228
+CHECK id=alloc-1048576-flags-4096 rep=17 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=18 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500410355716
+NATIVE id=alloc-1048576-flags-4096 rep=18 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=118424 t_ns=5500414997662
+NATIVE id=alloc-1048576-flags-4096 rep=18 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5500419976388
+CHECK id=alloc-1048576-flags-4096 rep=18 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=19 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500427323496
+NATIVE id=alloc-1048576-flags-4096 rep=19 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=78097 t_ns=5500431455156
+NATIVE id=alloc-1048576-flags-4096 rep=19 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500436338080
+CHECK id=alloc-1048576-flags-4096 rep=19 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=20 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500444751496
+NATIVE id=alloc-1048576-flags-4096 rep=20 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=83900 t_ns=5500449202724
+NATIVE id=alloc-1048576-flags-4096 rep=20 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500454227088
+CHECK id=alloc-1048576-flags-4096 rep=20 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=21 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500461641670
+NATIVE id=alloc-1048576-flags-4096 rep=21 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=79966 t_ns=5500466073620
+NATIVE id=alloc-1048576-flags-4096 rep=21 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500470981233
+CHECK id=alloc-1048576-flags-4096 rep=21 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=22 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500480201092
+NATIVE id=alloc-1048576-flags-4096 rep=22 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=112916 t_ns=5500484432980
+NATIVE id=alloc-1048576-flags-4096 rep=22 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5500490786467
+CHECK id=alloc-1048576-flags-4096 rep=22 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=23 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500498384291
+NATIVE id=alloc-1048576-flags-4096 rep=23 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=109768 t_ns=5500502617753
+NATIVE id=alloc-1048576-flags-4096 rep=23 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500507596479
+CHECK id=alloc-1048576-flags-4096 rep=23 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=24 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500515704195
+NATIVE id=alloc-1048576-flags-4096 rep=24 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=105343 t_ns=5500520580038
+NATIVE id=alloc-1048576-flags-4096 rep=24 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=197 t_ns=5500525677778
+CHECK id=alloc-1048576-flags-4096 rep=24 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=25 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500532776038
+NATIVE id=alloc-1048576-flags-4096 rep=25 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=82916 t_ns=5500537228643
+NATIVE id=alloc-1048576-flags-4096 rep=25 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=295 t_ns=5500542071240
+CHECK id=alloc-1048576-flags-4096 rep=25 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=26 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500550857338
+NATIVE id=alloc-1048576-flags-4096 rep=26 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=132883 t_ns=5500556111272
+NATIVE id=alloc-1048576-flags-4096 rep=26 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=393 t_ns=5500561157964
+CHECK id=alloc-1048576-flags-4096 rep=26 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=27 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500569154830
+NATIVE id=alloc-1048576-flags-4096 rep=27 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=122359 t_ns=5500573855299
+NATIVE id=alloc-1048576-flags-4096 rep=27 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=492 t_ns=5500579139035
+CHECK id=alloc-1048576-flags-4096 rep=27 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=28 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500588658201
+NATIVE id=alloc-1048576-flags-4096 rep=28 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=109277 t_ns=5500592837171
+NATIVE id=alloc-1048576-flags-4096 rep=28 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=590 t_ns=5500598045664
+CHECK id=alloc-1048576-flags-4096 rep=28 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=alloc-1048576-flags-4096 rep=29 phase=before base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=0 t_ns=5500606058267
+NATIVE id=alloc-1048576-flags-4096 rep=29 phase=allocated base=0000000042bde9b0 end=0000000042cde9b0 requested=1048576 free=800899744 low_free=535774352 elapsed_ns=98162 t_ns=5500610261237
+NATIVE id=alloc-1048576-flags-4096 rep=29 phase=freed base=0000000000000000 end=0000000000000000 requested=0 free=801948320 low_free=536822928 elapsed_ns=787 t_ns=5500616428531
+CHECK id=alloc-1048576-flags-4096 rep=29 clear=1 markers=1 stable_owned_view=1 accounting=1 native_delta=0 low_delta=0 verdict=PASS
+NATIVE id=independent rep=0 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500624096092
+CHECK id=independent rep=0 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=1 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500629944703
+CHECK id=independent rep=1 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=2 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500635680792
+CHECK id=independent rep=2 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=3 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500641348718
+CHECK id=independent rep=3 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=4 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500647990397
+CHECK id=independent rep=4 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=5 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500654582404
+CHECK id=independent rep=5 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=6 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500660563013
+CHECK id=independent rep=6 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=7 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500666260644
+CHECK id=independent rep=7 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=8 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500672114763
+CHECK id=independent rep=8 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=9 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500677880163
+CHECK id=independent rep=9 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=10 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500684294632
+CHECK id=independent rep=10 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=11 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500690144916
+CHECK id=independent rep=11 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=12 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500696035428
+CHECK id=independent rep=12 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=13 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500701728141
+CHECK id=independent rep=13 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=14 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500707415837
+CHECK id=independent rep=14 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=15 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500713646277
+CHECK id=independent rep=15 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=16 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500720424674
+CHECK id=independent rep=16 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=17 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500726339285
+CHECK id=independent rep=17 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=18 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500732323828
+CHECK id=independent rep=18 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=19 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500738000016
+CHECK id=independent rep=19 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=20 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500744847461
+CHECK id=independent rep=20 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=21 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500751401207
+CHECK id=independent rep=21 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=22 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500758615137
+CHECK id=independent rep=22 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=23 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500764601942
+CHECK id=independent rep=23 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=24 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500772246782
+CHECK id=independent rep=24 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=25 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500778221588
+CHECK id=independent rep=25 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=26 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500784824120
+CHECK id=independent rep=26 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=27 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500791346194
+CHECK id=independent rep=27 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=28 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500797272804
+CHECK id=independent rep=28 remaining_live_marker=1 accounting=1 verdict=PASS
+NATIVE id=independent rep=29 phase=both_live base=00007633d452e2a0 end=00007633d453e2a0 requested=65536 free=801817248 low_free=536822928 elapsed_ns=0 t_ns=5500804656403
+CHECK id=independent rep=29 remaining_live_marker=1 accounting=1 verdict=PASS
+CAPABILITY reserve=UNAVAILABLE incremental_common_view=UNAVAILABLE reason=no_supported_reservation_accounting_contract no_mapping_calls=1
+A2_CAPABILITY verdict=PASS repeats=30 clock_error=0

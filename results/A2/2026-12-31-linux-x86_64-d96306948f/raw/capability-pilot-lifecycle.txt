@@ -1,0 +1,11 @@
+{
+  "bootstrap_exit_code": 1,
+  "normal_shutdown": true,
+  "transport_complete": true,
+  "pruned_unchanged_input_copyups": [
+    {
+      "path": "C/A2capability",
+      "sha256": "732fdafaea2e0e91af724fe7119cad0212c3272638321a4299f48ccb0c04920c"
+    }
+  ]
+}

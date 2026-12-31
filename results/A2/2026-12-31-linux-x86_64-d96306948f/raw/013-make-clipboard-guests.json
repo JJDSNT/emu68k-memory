@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "013-make-clipboard-guests",
+  "timestamp_utc": "2026-12-31T11:07:30.112506+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/make_clipboard_guests.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "exit_code": 0,
+  "elapsed_ns": 45098638,
+  "stdout": "{\n  \"payload_hex\": \"464f524d000000204654585443485253000000144132206e617469766520636c6970626f6172640a\",\n  \"cases\": [\n    [\n      \"sync\",\n      812,\n      828,\n      770\n    ],\n    [\n      \"async\",\n      836,\n      852,\n      794\n    ]\n  ]\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

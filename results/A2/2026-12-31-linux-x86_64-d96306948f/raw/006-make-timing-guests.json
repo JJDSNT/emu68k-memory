@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "006-make-timing-guests",
+  "timestamp_utc": "2026-12-31T11:01:56.434144+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/make_timing_guests.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "exit_code": 0,
+  "elapsed_ns": 47850079,
+  "stdout": "{\n  \"service\": \"d2c3d4e9d5cf8ff976961468660110df0dc368b7ac92ba4c877341b36f438bf0\",\n  \"cpu\": \"ca6a6b0aa1a0e12f70c301f866937ea626ee30bf3e5daf0624e0f6c8ae7efcb3\",\n  \"minimal\": \"4fead93cdc475416cf129a0654dee0091e79126ab76a80909bb6183757cfe324\"\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

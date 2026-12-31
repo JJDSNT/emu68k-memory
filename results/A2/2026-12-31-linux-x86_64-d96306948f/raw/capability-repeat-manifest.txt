@@ -1,0 +1,27 @@
+{
+  "schema": "a2-runtime-v1",
+  "run_id": "capability-repeat",
+  "timestamp_utc": "2026-12-31T11:00:16.992063+00:00",
+  "source_revision": "d96306948f915be86de7628784408d8e57e6074c",
+  "image_revision": "d02e9b6ff6995d89244e7621ce4c677b41a05307",
+  "arm": "baseline",
+  "command": "C:A2capability 30",
+  "pair": "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5",
+  "layers": [
+    "$HOME/emu68k-memory/.work/a2-codex/stages/2e66904c2cec0655fe447ddd302656b0fb8e61105e3a408320b53714c3d161bd",
+    "$HOME/emu68k-memory/.work/a1-codex/stage-baseline",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/guest"
+  ],
+  "stage_key": "2e66904c2cec0655fe447ddd302656b0fb8e61105e3a408320b53714c3d161bd",
+  "stage_files": {
+    "C/A2capability": "732fdafaea2e0e91af724fe7119cad0212c3272638321a4299f48ccb0c04920c"
+  },
+  "provision_bytes": 805306368,
+  "backend": "native",
+  "chipset": "no-external-chipset",
+  "module_sha256": "2dd4d39ba332f097c0f552932e64ec19d72e7302b85f2352b480c649760c3a0a",
+  "kernel_sha256": "60668741a64318395862baf8b7ce8976b72a8dd95bfbd964d0afd6fb47c23a7b",
+  "bootstrap_sha256": "3180e461e924f841a068f9b921f83c9c7d11117a4ca6259f4918a2d25f62dcdd",
+  "runner_sha256": "b5fa7feabe1b9adc4f03fa6aa979bc3227d0babdf45b0d024d8f07dca9413331",
+  "rss_enabled": true
+}

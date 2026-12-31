@@ -1,0 +1,16 @@
+[Bootstrap] RAM memory block allocated: 0x7d3acb800000 - 0x7d3adb800000 (268435456 bytes)
+[Bootstrap] RAM memory block allocated: 0x41f43000 - 0x61f43000 (536870912 bytes)
+[Bootstrap] Entering kernel at 0x41752000...
+[KRN] Protecting host process stack (0x00007ffcc44abe80 - 0x00007ffcc44b5e80)
+[HW] HW__HW__AddDriver: Failed to instantiate Driver Object
+Display driver(s) failed to initialize. Entering emergency shell.
+EndCLI will quit AROS.
+[m68kemu] minimal runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] minimal runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] minimal runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] cpu runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] cpu runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] cpu runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] service runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] service runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] service runs on the interpreter (M68KEMU_CPU is interpreter)

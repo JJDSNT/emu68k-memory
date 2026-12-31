@@ -1,0 +1,27 @@
+{
+  "bootstrap_exit_code": 1,
+  "normal_shutdown": true,
+  "transport_complete": true,
+  "pruned_unchanged_input_copyups": [
+    {
+      "path": "C/A2timing-baseline",
+      "sha256": "5178136409613c28eb078ea0a7b5bddfd434ecd9ff7ad05df3ad7c570bf53a04"
+    },
+    {
+      "path": "Fixtures/cpu",
+      "sha256": "ca6a6b0aa1a0e12f70c301f866937ea626ee30bf3e5daf0624e0f6c8ae7efcb3"
+    },
+    {
+      "path": "Fixtures/minimal",
+      "sha256": "4fead93cdc475416cf129a0654dee0091e79126ab76a80909bb6183757cfe324"
+    },
+    {
+      "path": "Fixtures/service",
+      "sha256": "d2c3d4e9d5cf8ff976961468660110df0dc368b7ac92ba4c877341b36f438bf0"
+    },
+    {
+      "path": "Libs/m68kemu.library",
+      "sha256": "2dd4d39ba332f097c0f552932e64ec19d72e7302b85f2352b480c649760c3a0a"
+    }
+  ]
+}
