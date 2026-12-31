@@ -31,7 +31,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The current work order is [A1 — baseline and native address placement](docs/agent-execution-plan.md). Its bounded experiments and evidence delivery have reached the review stop point; see [results](results/README.md) for measured outcomes, failures and remaining gates. Follow [AGENTS.md](AGENTS.md). Owner review is required before any R2 elastic-memory implementation.
+The current work order is [A2 — native memory capabilities and placement qualification](docs/agent-execution-plan-a2.md), informed by independent review of [A1](docs/agent-execution-plan.md). Its primary question is whether stable virtual addresses can coexist with incremental, natively accounted backing. A2 is planned, not yet executed. See [results](results/README.md) for measured A1 outcomes and subsequent evidence; follow [AGENTS.md](AGENTS.md). Owner review is required before any R2 elastic-memory implementation.
 
 ## Documents
 
