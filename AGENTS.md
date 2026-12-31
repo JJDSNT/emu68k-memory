@@ -8,3 +8,7 @@
 - No assumption of 4 GiB usable guest RAM merely because the address space is 32-bit. Preserve compatibility and reserved ranges.
 - Do not modify other repositories or create, update, or submit upstream PRs without the owner's explicit agreement. Research commits in this repository are separate from such authorization.
 - Before experiments, record the exact baseline, intended evidence, acceptance gates and exclusions. Use original minimal test programs or appropriately licensed workloads. Keep research reproducible. Do not introduce proprietary assets.
+
+## Active research assignment
+
+When the owner asks an agent to continue this project, use [campaign A1 execution plan](docs/agent-execution-plan.md) as the current work order. Follow its staged gates, evidence format and stop point. Maintain [results index](results/README.md). Publish research findings, including blockers and negative results, before asking for review. Do not proceed to elastic-memory implementation until the owner has reviewed the A1 evidence and agreed to the next campaign.
