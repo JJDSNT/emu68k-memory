@@ -1,6 +1,6 @@
 # Host memory capabilities and integration
 
-Date: 2026-12-31. Status: initial inventory. Target-specific behaviour needs qualification.
+Date: 2026-12-31. Status: initial inventory. Target-specific behaviour needs qualification. See the [native MMU source review and A2 priority amendment](a2-native-reference-amendment.md) for pinned standalone x86_64 and AArch64 evidence, limitations of virtual reservation, and native-first experimental gates.
 
 ## AROS memory API evidence
 
