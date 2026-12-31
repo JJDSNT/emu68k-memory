@@ -1,0 +1,16 @@
+{
+  "run_id": "smoke-baseline",
+  "arm": "baseline",
+  "command": "C:A1Smoke",
+  "pair": "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5",
+  "layers": [
+    "$HOME/emu68k-memory/.work/a1-codex/stage-clients",
+    "$HOME/emu68k-memory/.work/a1-codex/stage-baseline",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/guest"
+  ],
+  "provision_bytes": 536870912,
+  "module_sha256": "2dd4d39ba332f097c0f552932e64ec19d72e7302b85f2352b480c649760c3a0a",
+  "kernel_sha256": "60668741a64318395862baf8b7ce8976b72a8dd95bfbd964d0afd6fb47c23a7b",
+  "bootstrap_sha256": "3180e461e924f841a068f9b921f83c9c7d11117a4ca6259f4918a2d25f62dcdd",
+  "runner_sha256": "6663badc9a8eb255c0bdde0bca347ece9f0153c8c389d13f1fc6ae7b13c75706"
+}

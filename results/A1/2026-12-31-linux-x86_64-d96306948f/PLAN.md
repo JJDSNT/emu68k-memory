@@ -91,3 +91,32 @@ Build/test existing host fixtures separately in an owned output directory.
 Only Moira is needed among source submodules; unrelated binary fixture and
 catalog submodules are excluded. Fetch failures and an interrupted inefficient
 partial checkout are retained as setup evidence, outside workload samples.
+
+## Amendment 2 — 2026-12-31, after initial B01 pilot, before internal probes/P1
+
+RunFile returned 42 in 5/5 runs. The hosted display failed to initialize and
+the bootstrap exited 1; preserve this baseline issue. Continue with the real
+AROS emergency-shell runtime, qualifying only unaffected contracts. EClock
+reports 200 Hz (5 ms ticks); no sub-tick timing or definitive performance
+noninferiority claim will be made. No candidate timings have been observed.
+
+To observe actual identities and lifecycle phases without altering the
+emulator, build an original native test executable linking the same module
+objects and including the pinned `m68kemu_run.c` to call its unchanged common
+setup function. Its contexts use the real opened library base. This is an
+internal-API runtime fixture, distinct from RunFile API evidence. Record the
+build and private entry path; do not imply full loader/API equivalence.
+An original relocatable guest will allocate, touch and free, pausing with
+Exec Wait between phases while the native controller samples allocator and
+guest counters. Keep the same harness and object flags in both arms. Explicit
+pauses and observer costs exclude these timings from execution benchmarks.
+Use five pilot repetitions for feasible lifecycle workloads, then account for
+remaining contracts individually. Native internal heap-only probes, if used,
+must be labelled rather than counted as guest execution. Preserve B05/B07
+as unqualified unless genuine related guest tasks/services can be exercised.
+
+The selected image may expose only low native RAM. If the unchanged and
+unconstrained policies both produce low arenas, classify only that span class;
+high placement and H5 remain untested. Do not force host mappings or increase
+provision to manufacture a high-placement result. The 30-pair performance
+target remains conditional on a meaningful comparator and suitable timer.
