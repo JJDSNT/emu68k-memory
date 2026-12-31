@@ -1,5 +1,12 @@
 # Research operating rules
 
+AROS toolchains, SDKs and working rules live in `~/aros-sdk` (its own git
+repository). Follow `~/aros-sdk/POLICY.md` and `~/aros-sdk/WORKFLOW.md`; read and
+update the local `~/aros-sdk/WORKSPACES.md` registry under its lock before
+creating, switching, building in, testing with or deleting AROS workspaces or
+shared resources. Work only in agent-owned directories; qualified pairs and
+reference images are read-only.
+
 - Owner: Jaime Dias. This is an independent investigation, not an upstream implementation commitment.
 - Preserve the existing AROS, m68kemu, m68kjit and Rigel designs until evidence supports a change. Attribute upstream work to its documented authors.
 - Separate observed source facts, reported results, hypotheses, experimental results and proposals. Pin source revisions, record dates, platform, configuration and test commands. Never present an estimate as a measurement.

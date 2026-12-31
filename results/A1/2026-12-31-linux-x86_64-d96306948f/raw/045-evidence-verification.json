@@ -1,0 +1,18 @@
+{
+  "schema": "a1-command-v1",
+  "run_id": "045-evidence-verification",
+  "timestamp_utc": "2026-12-31T10:22:00.985766+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A1/2026-12-31-linux-x86_64-d96306948f/scripts/verify.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 60,
+  "elapsed_ns": 759945435,
+  "exit_code": 0,
+  "stdout": "PASS: 17884 derived observations, 54 verdicts, 125 artifact digests; bounded cross-arm equality and release verified\n",
+  "stderr": "",
+  "redactions": "Literal home-directory prefix replaced with $HOME; otherwise stdout/stderr preserved. elapsed_ns is whole command duration."
+}

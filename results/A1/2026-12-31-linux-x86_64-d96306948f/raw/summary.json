@@ -800,6 +800,88 @@
       782386368
     ]
   },
+  "public-related-baseline-768": {
+    "placements": {},
+    "created_contexts": 0,
+    "result_counts": {},
+    "contracts": {},
+    "native_create_charge_bytes": {},
+    "native_low_create_charge_bytes": {},
+    "guest_lifecycle": [],
+    "rss_samples": 638,
+    "rss_peak_bytes": 60039168,
+    "warm_native_free": []
+  },
+  "public-related-candidate-768": {
+    "placements": {},
+    "created_contexts": 0,
+    "result_counts": {},
+    "contracts": {},
+    "native_create_charge_bytes": {},
+    "native_low_create_charge_bytes": {},
+    "guest_lifecycle": [],
+    "rss_samples": 594,
+    "rss_peak_bytes": 60047360,
+    "warm_native_free": []
+  },
+  "reuse-baseline-768": {
+    "placements": {
+      "below-2GiB": 5
+    },
+    "created_contexts": 5,
+    "result_counts": {
+      "PASS": 5
+    },
+    "contracts": {
+      "heap-reuse:PASS": 5
+    },
+    "native_create_charge_bytes": {
+      "33931408": 1,
+      "33931264": 4
+    },
+    "native_low_create_charge_bytes": {
+      "33554432": 5
+    },
+    "guest_lifecycle": [],
+    "rss_samples": 946,
+    "rss_peak_bytes": 68161536,
+    "warm_native_free": []
+  },
+  "reuse-candidate-768": {
+    "placements": {
+      "above-4GiB": 5
+    },
+    "created_contexts": 5,
+    "result_counts": {
+      "PASS": 5
+    },
+    "contracts": {
+      "heap-reuse:PASS": 5
+    },
+    "native_create_charge_bytes": {
+      "33931408": 1,
+      "33931264": 4
+    },
+    "native_low_create_charge_bytes": {
+      "0": 5
+    },
+    "guest_lifecycle": [],
+    "rss_samples": 920,
+    "rss_peak_bytes": 66494464,
+    "warm_native_free": []
+  },
+  "smoke-baseline-768": {
+    "placements": {},
+    "created_contexts": 0,
+    "result_counts": {},
+    "contracts": {},
+    "native_create_charge_bytes": {},
+    "native_low_create_charge_bytes": {},
+    "guest_lifecycle": [],
+    "rss_samples": 665,
+    "rss_peak_bytes": 56864768,
+    "warm_native_free": []
+  },
   "smoke-baseline": {
     "placements": {},
     "created_contexts": 0,
@@ -810,6 +892,18 @@
     "guest_lifecycle": [],
     "rss_samples": 0,
     "rss_peak_bytes": null,
+    "warm_native_free": []
+  },
+  "smoke-candidate-768": {
+    "placements": {},
+    "created_contexts": 0,
+    "result_counts": {},
+    "contracts": {},
+    "native_create_charge_bytes": {},
+    "native_low_create_charge_bytes": {},
+    "guest_lifecycle": [],
+    "rss_samples": 622,
+    "rss_peak_bytes": 56868864,
     "warm_native_free": []
   }
 }

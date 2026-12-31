@@ -23,9 +23,9 @@ for path in sorted(raw.glob("[0-9]*.json")):
 def write_csv(path, rows, fields=None):
     if fields is None: fields=list(rows[0])
     with path.open("w",newline="") as f:
-        writer=csv.DictWriter(f,fieldnames=fields); writer.writeheader(); writer.writerows(rows)
+        writer=csv.DictWriter(f,fieldnames=fields,lineterminator="\n"); writer.writeheader(); writer.writerows(rows)
 write_csv(raw/"attempts.csv",attempts)
-fields="run_id timestamp_utc source_revision build_identifier target backend chipset arm workload_id context_count phase actual_arena_base actual_arena_end arena_requested_bytes native_free_bytes native_low_free_bytes guest_mem_type guest_free_bytes guest_largest_bytes guest_total_bytes live_requested_bytes resident_bytes resident_scope elapsed_ns outcome evidence_path context_id planned_context_count arena_live placement_class provision_bytes sample_offset_ns".split()
+fields="run_id timestamp_utc source_revision build_identifier target backend chipset arm workload_id context_count phase actual_arena_base actual_arena_end arena_requested_bytes native_free_bytes native_low_free_bytes guest_mem_type guest_free_bytes guest_largest_bytes guest_total_bytes live_requested_bytes resident_bytes resident_scope elapsed_ns outcome evidence_path context_id planned_context_count arena_live placement_class provision_bytes sample_offset_ns payload_requested_bytes request_flags library_open_count".split()
 rows=[]; summaries={}
 def placement(base,end):
     if end<=2**31: return "below-2GiB"
@@ -47,11 +47,12 @@ for manifest_path in sorted(raw.glob("*-manifest.txt")):
         evidence_path="raw/"+guest.name,provision_bytes=m["provision_bytes"])
     def record(**values):
         row={f:"" for f in fields}; row.update(defaults); row.update(values); rows.append(row)
-    identities={}; active=set(); context_results={}; placements=Counter(); results=Counter()
+    identities={}; active=set(); context_results={}; context_inputs={}; placements=Counter(); results=Counter()
     for line in lines:
         if line.startswith("RESULT "):
             d=dict(re.findall(r"(\w+)=([^ ]+)",line))
             context_results[int(d["id"])]=("PASS" if d["rc"]==d["expected"] and d.get("observer_failed","0")=="0" else "FAIL")
+            context_inputs[int(d["id"])]=(d.get("size",""),d.get("flags",""))
         if line.startswith("CONTRACT "):
             d=dict(re.findall(r"(\w+)=([^ ]+)",line)); context_results[int(d["id"])]=d["verdict"]
             results[d["name"]+":"+d["verdict"]]+=1
@@ -83,6 +84,8 @@ for manifest_path in sorted(raw.glob("*-manifest.txt")):
                     guest_largest_bytes=counts[i*3+1] if i is not None else "",
                     guest_total_bytes=counts[i*3+2] if i is not None else "",elapsed_ns=elapsed,
                     placement_class=placement(*historical[:2]) if historical else "",
+                    payload_requested_bytes=context_inputs.get(cid,("",""))[0],
+                    request_flags=context_inputs.get(cid,("",""))[1],
                     outcome=context_results.get(cid,"OBSERVED"))
             native.append(dict(work=work,rep=int(rep),planned=planned,cid=cid,phase=phase,
                                base=base,end=end,free=free,low=low,live=live,counts=counts))
@@ -95,6 +98,15 @@ for manifest_path in sorted(raw.glob("*-manifest.txt")):
                     native_low_free_bytes=int(d["low_before" if before else "low_after"]),
                     elapsed_ns=int(d["ticks"])*1_000_000_000//hz if not before else "",
                     outcome="PASS" if d["rc"]==d["expected"] else "FAIL")
+        elif line.startswith("PUBLIC_RELATED "):
+            d=dict(re.findall(r"(\w+)=([^ ]+)",line))
+            passed=d["rc"]==d["expected"] and int(d["opens_after_root"])>int(d["opens_before"]) and d["opens_final"]==d["opens_before"]
+            for phase,counter,opens in (("before_runfile","before","opens_before"),
+                 ("after_root_return","after_root","opens_after_root"),
+                 ("after_child_exit","after_child","opens_final")):
+                record(run_id=run+"/B05/r"+d["rep"],workload_id="B05-public",planned_context_count=1,
+                    phase=phase,native_free_bytes=d[counter],native_low_free_bytes=d["low_"+counter],
+                    library_open_count=d[opens],outcome="PASS" if passed else "FAIL")
         elif line.startswith("SKIP "):
             d=dict(re.findall(r"(\w+)=([^ ]+)",line))
             record(run_id=f"{run}/B04/r{d['rep']}/n{d['count']}",workload_id="B04",phase="safety_skip",
@@ -116,7 +128,7 @@ for manifest_path in sorted(raw.glob("*-manifest.txt")):
     rss_path=raw/(run+"-rss.txt"); rss=json.loads(rss_path.read_text()) if rss_path.exists() else []
     for sample in rss:
         record(run_id=run+"/process",workload_id="PROCESS",phase="resident_sample",
-               resident_bytes=sample["resident_bytes"],resident_scope=sample["resident_scope"],
+               resident_bytes=sample["resident_bytes"],resident_scope=sample["resident_scope"]+"; parent/child PID not recorded",
                sample_offset_ns=sample["elapsed_ns"],outcome="OBSERVED",evidence_path="raw/"+rss_path.name)
     summaries[run]=dict(placements=dict(placements),created_contexts=len(identities),
         result_counts=dict(Counter(context_results.values())),contracts=dict(results),

@@ -179,3 +179,12 @@ alive. Require return 42, library open count elevated after root return and
 restored after child exit; retain native counters across these phases. Actual
 arena addresses are unavailable through the public API, so this corroborates
 API/lifetime behavior, not a separately observed placement class.
+
+## Amendment 7 — 2026-12-31, within-context B02 reuse
+
+Add an original guest performing 16 allocate/free cycles in one context,
+checking successful allocation, exact pointer reuse and restoration of Fast
+free bytes. Five repetitions per arm, RAM 768 MiB, identical controller v2;
+select only `heap-reuse`, preserving earlier integration binaries/evidence.
+The initial B02 phase program did one allocation per context and therefore
+did not establish repeated reuse inside one guest lifetime.

@@ -15,7 +15,7 @@ static int check_file(const char *name, const UBYTE *expected, ULONG length) {
     printf("\n"); DeleteFile(name);
     return ok;
 }
-int main(void) {
+int main(int argc, char **argv) {
     setvbuf(stdout, NULL, _IONBF, 0);
     struct MsgPort *port = CreateMsgPort();
     struct timerequest *timer = port ? (struct timerequest *)CreateIORequest(port, sizeof(*timer)) : NULL;
@@ -26,9 +26,10 @@ int main(void) {
     if (!base) return 20;
     printf("META frequency=%lu context_size=%lu arena_size=%lu internal_fixture=contracts-v1\n",
         (unsigned long)frequency, (unsigned long)sizeof(struct M68KEmuContext), (unsigned long)M68KEMU_MEM_SIZE);
-    const char *names[]={"related","cpu-stack","file-io","clipboard","async-timer"};
+    const char *names[]={"related","cpu-stack","file-io","clipboard","async-timer","heap-reuse"};
     int failed=0;
-    for (int rep=0; rep<5; ++rep) for (int i=0; i<5; ++i) {
+    for (int rep=0; rep<5; ++rep) for (int i=0; i<6; ++i) {
+        if (argc>1 && strcmp(argv[1],names[i])) continue;
         UBYTE image[4096]; char path[100];
         snprintf(path,sizeof(path),"SYS:Fixtures/%s",names[i]);
         BPTR file=Open(path,MODE_OLDFILE);

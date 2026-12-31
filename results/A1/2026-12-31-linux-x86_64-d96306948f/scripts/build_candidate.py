@@ -8,8 +8,6 @@ import subprocess
 
 scripts = Path(__file__).resolve().parent
 campaign = scripts.parent
-root = scripts.parents[4]
-# scripts.parents[3] is repository root (Path(__file__).parents[4]).
 root = Path(__file__).resolve().parents[4]
 work = root / ".work/a1-codex"
 module = work / "source/rom/m68kemu"

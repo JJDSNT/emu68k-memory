@@ -2,7 +2,7 @@
 
 An independent research project on memory efficiency and integration between the native AROS environment and emulated Amiga 68k applications.
 
-**Status: research only — 31 December 2026.** No implementation has been selected, no benchmark results are claimed, and no upstream changes are proposed.
+**Status: research only — 31 December 2026.** [Campaign A1 evidence](results/A1/2026-12-31-linux-x86_64-d96306948f/RESULTS.md) is available for independent review. Fixed native cost and selected interpreter contracts at native addresses above 4 GiB were measured. Clipboard failed in both arms; performance and broader compatibility remain unqualified. No elastic-memory implementation has been selected and no upstream changes are proposed.
 
 ## Motivation
 
@@ -31,7 +31,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The current assignment is [A1 — baseline and native address placement](docs/agent-execution-plan.md). It specifies the experimental sequence, gates, reproducibility artifacts and stop point for independent review. Follow [AGENTS.md](AGENTS.md); publish raw evidence and reports under [results/](results/README.md). A1 is planned but has not yet been executed.
+The current work order is [A1 — baseline and native address placement](docs/agent-execution-plan.md). Its bounded experiments and evidence delivery have reached the review stop point; see [results](results/README.md) for measured outcomes, failures and remaining gates. Follow [AGENTS.md](AGENTS.md). Owner review is required before any R2 elastic-memory implementation.
 
 ## Documents
 

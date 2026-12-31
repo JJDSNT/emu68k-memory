@@ -1,0 +1,12 @@
+[Bootstrap] RAM memory block allocated: 0x7d5ba3e00000 - 0x7d5bb3e00000 (268435456 bytes)
+[Bootstrap] RAM memory block allocated: 0x41c89000 - 0x61c89000 (536870912 bytes)
+[Bootstrap] Entering kernel at 0x41893000...
+[KRN] Protecting host process stack (0x00007ffc4210ac30 - 0x00007ffc42114c30)
+[HW] HW__HW__AddDriver: Failed to instantiate Driver Object
+Display driver(s) failed to initialize. Entering emergency shell.
+EndCLI will quit AROS.
+[m68kemu] heap-reuse runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] heap-reuse runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] heap-reuse runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] heap-reuse runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] heap-reuse runs on the interpreter (M68KEMU_CPU is interpreter)
