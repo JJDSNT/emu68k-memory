@@ -1,0 +1,278 @@
+Building ilbmtoicon...
+Compiling ilbmtoicon...
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking Building MetaMake in... $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/tools/MetaMake
+checking MetaMake source in... $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/gen/tools/MetaMake
+checking where to build objfiles... $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/gen/host/tools/MetaMake
+checking for gcc... /usr/bin/gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... Building infoinfo...
+Compiling infoinfo...
+o
+checking whether the compiler supports GNU C... yes
+checking whether /usr/bin/gcc accepts -g... yes
+checking for /usr/bin/gcc option to enable C11 features... none needed
+checking for a BSD-compatible install... /usr/bin/install -c
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for dirent.h that defines DIR... yes
+checking for library containing opendir... none required
+checking for stdio.h... yes
+checking for stdlib.h... Building collect-aros...
+yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for stdio.h... (cached) yes
+checking for stdarg.h... yes
+checking for string.h... (cached) yes
+checking for unistd.h... (cached) yes
+checking for sys/stat.h... (cached) yes
+checking for sys/types.h... (cached) yes
+checking for netinet/in.h... yes
+checking for an ANSI C-conforming const... yes
+checking for size_t... yes
+checking for vprintf... yes
+checking for getcwd... yes
+checking for strdup... Building afslib...
+yes
+checking for strndup... yes
+checking for strerror... yes
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+Building fd2inline...
+Compiling fd2inline...
+Building fd2pragma...
+Compiling fd2pragma...
+Building sfdc...
+Building setrev...
+Building parseoffsets...
+Querying target compiler features...
+checking for x86_64-pc-linux-gnu-gcc... $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc 
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... yes
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -g... yes
+checking for $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  option to enable C11 features... none needed
+checking target config location... $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/gen/config
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=c89... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=gnu89... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=c99... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=gnu99... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=c11... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=gnu11... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=c17... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -std=gnu17... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -mstrict-align... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -mno-outline-atomics... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  supports -fno-jump-tables... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fexceptions... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ffast-math... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fassociative-math... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-math-errno... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-trapping-math... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ffloat-store... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ftree-vectorize... yes
+checking for an option to disable vectorization... -fno-tree-vectorize
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-tree-loop-distribute-patterns... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -flto... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fwhole-program... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -floop-block... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -floop-interchange... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -floop-strip-mine... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fpeel-loops... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -funroll-loops... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fstrict-aliasing... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -finline-small-functions... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fipa-cp... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fomit-frame-pointer... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fprofile-arcs... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ftest-coverage... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -finstrument-functions... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -faligned-new... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fcommon... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-delete-null-pointer-checks... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fbuiltin... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-floor... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-vsnprintf... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-ffs... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-ffsll... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-bswap32... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-bswap64... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-clz... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-clzll... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-ctz... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-expect... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-popcount... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-popcountll... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fno-builtin-unreachable... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ffreestanding... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -funwind-tables... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fasynchronous-unwind-tables... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ffunction-sections... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fdata-sections... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fmerge-constants... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fmerge-all-constants... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -fvisibility=hidden... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -ffile-prefix-map... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++98... checking whether the compiler supports GNU C++... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  accepts -g... yes
+checking for $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  option to enable C++11 features... unsupported
+checking for $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  option to enable C++98 features... none needed
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++98... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++03... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++03... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++11... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++11... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++14... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++14... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++17... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  has the C++17 standard library... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++17... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++20... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++20... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=c++23... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -std=gnu++23... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  supports -flifetime-dse=1... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  accepts -fpermissive... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  accepts -frtti... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -no-integrated-as... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -iquote... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -isystem... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -mred-zone... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -mms-bitfields... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -mgeneral-regs-only... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Werror... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wall... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wrestrict... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-command-line-argument... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunknown-warning-option... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-but-set-variable... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wstrict-aliasing... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Warray-bounds... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wenum-compare... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wstrict-prototypes... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wstrict-overflow... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wformat-security... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wmisleading-indentation... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wnonnull-compare... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-label... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-value... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-variable... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-function... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-parameter... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wuninitialized... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wmaybe-uninitialized... yes
+Compiling  mmake.c
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wimplicit-function-declaration... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wformat... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wparentheses... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wchar-subscripts... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wendif-labels... Compiling  mem.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wformat-contains-nul... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wimplicit-int... Compiling  list.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Waggressive-loop-optimizations... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wcpp... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wswitch... Compiling  var.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wdiscarded-qualifiers... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wsequence-point... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunknown-pragmas... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wdiscarded-array-qualifiers... Compiling  dirnode.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wint-conversion... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wint-to-pointer-cast... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wpointer-to-int-cast... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-const-variable... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wwrite-strings... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wcomment... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wincompatible-pointer-types... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wincompatible-function-pointer-types... no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wno-error=int-conversion... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wno-error=incompatible-pointer-types... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wbool-compare... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wlogical-not-parentheses... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wpointer-sign... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wshift-overflow... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wframe-address... Compiling  dep.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wdeprecated-declarations... Compiling  project.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wsign-compare... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wattributes... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Woverflow... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wunused-local-typedefs... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wmissing-braces... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wnarrowing... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wvolatile-register-var... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wsizeof-pointer-memaccess... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wreturn-type... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wformat-zero-length... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wlto-type-mismatch... Compiling  cache.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wtautological-compare... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wempty-body... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wformat-overflow... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wstringop-overflow... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wformat-truncation... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wstringop-truncation... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wshift-negative-value... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wmissing-field-initializers... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wimplicit-fallthrough... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wmissing-prototypes... Compiling  io.c
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wclass-memaccess... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wint-in-bool-context... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wignored-optimization-argument... Linking  mmake
+no
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wbuiltin-declaration-mismatch... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc  accepts -Wold-style-definition... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  accepts -Wconversion-null... yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  accepts -Wregister... cp $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/gen/host/tools/MetaMake/mmake $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/tools
+Building copytoafs...
+yes
+checking whether $HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-g++  accepts -nostdlib++... no
+checking if we need to use --sysroot... yes
+features: creating features.status
+features.status: creating $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/gen/config/compiler.cfg
+make[1]: Nothing to be done for 'all'.
+cp $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/gen/host/tools/MetaMake/mmake $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/tools
+Building copytoafs...
+[MMAKE] Read vars...
+
+[MMAKE] Scanning dirs...
+...........................[MMAKE] Read vars...
+
+[MMAKE] Scanning dirs...
+...........................................................................................................................................................................................................................................................................................................................Regenerating 1351 files
+Regenerating 1351 files
+..Traceback (most recent call last):
+  File "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/tools/genmf.py", line 474, in <module>
+    os.rename(files[1]+"tmp", files[1])
+FileNotFoundError: [Errno 2] No such file or directory: '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/arch/aarch64-all/m68kjit/mmakefiletmp' -> '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/arch/aarch64-all/m68kjit/mmakefile'
+[MMAKE] Error: Error regenerating makefile: No such file or directory
+
+[MMAKE] /usr/bin/python3 $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/tools/genmf.py $HOME/emu68k-memory/.work/a1-codex/source/config/make.tmpl --usetmp --listfile /tmp/genmfoE0iio  failed: 256
+make: *** [Makefile:380: kernel-bootstrap-pc-compress] Error 10
+make: *** Waiting for unfinished jobs....
+.................................................................
+
+
+[MMAKE] Scanning makefiles...
+.[MMAKE] Error: Could not stat mmakefile: No such file or directory
+make: *** [Makefile:356: kernel] Error 20

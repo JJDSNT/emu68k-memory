@@ -1,0 +1,21 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "004-native-kernel",
+  "timestamp_utc": "2027-01-01T21:23:05.042137+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-pc-x86_64-d96306948f/scripts/build.py",
+    "004-native-kernel",
+    "kernel",
+    "kernel-bootstrap-pc-compress"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 3630,
+  "exit_code": 2,
+  "elapsed_ns": 3230177161,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a1-codex/source\", \"diff\", \"--exit-code\"]\nBUILD_COMMAND [\"rtk\", \"proxy\", \"make\", \"-j2\", \"kernel\", \"kernel-bootstrap-pc-compress\"]\nBUILD_PROGRESS 004-native-kernel bytes 0\nCOMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a1-codex/source\", \"diff\", \"--exit-code\"]\nBuilding MetaMake...\nBuilding archtool...\naclocal: warning: autoconf input should be named 'configure.ac', not 'configure.in'\nBuilding flexcat...\nCompiling flexcat/src/main.o...\nCompiling flexcat/src/asprintf.o...\nCompiling flexcat/src/strptime.o...\nCompiling flexcat/src/createcat.o...\nBuilding createdtdesc...\nCompiling flexcat/src/createcatsrc.o...\nBuilding libc_iff.a...\nCompiling flexcat/src/createct.o...\nCompiling flexcat/src/globals.o...\nCompiling flexcat/src/readprefs.o...\nCompiling flexcat/src/scancd.o...\nCompiling flexcat/src/scanct.o...\nCompiling flexcat/src/scanpo.o...\nCompiling flexcat/src/showfuncs.o...\nCompiling flexcat/src/swapfuncs.o...\nCompiling flexcat/src/utils.o...\nBuilding genctbl...\nCompiling genctbl...\nCompiling flexcat/src/translators.o...\nCompiling flexcat/src/locale_other.o...\nLinking flexcat...\nBuilding ilbmtoc...\nFetching unicode data...\n  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: www.unicode.org\nmake[1]: *** [Makefile:30: $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/UnicodeData.txt] Error 6\nmake: *** [Makefile:226: $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/tools/genctbl] Error 2\nmake: *** Waiting for unfinished jobs....\n\nBUILD_FINAL 004-native-kernel exit 2 elapsed_wall_since_first_build 3.100142240524292 log_sha256 5e853b5ae77d29097dcc86582d5b54a3360305ad7f57fdf6a61d717c289eb98f\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

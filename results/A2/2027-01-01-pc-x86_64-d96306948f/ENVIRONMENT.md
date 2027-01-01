@@ -22,3 +22,24 @@ cache, with new build/generated outputs exclusively in the owned workspace.
 No native result is claimed by this freeze. Source presence is not proof that
 generic page allocation is initialized or works with the selected TLSF native
 allocator; hardware mapping and budgeted backing are distinct prerequisites.
+
+## Appended preparation evidence
+
+001 records compiler/source hashes, target defaults, central registry and tool
+versions. 002 failed because source configure tries to generate x86_64-aros-uname
+inside the selected toolchain prefix, which was protected read-only. The pair
+was not modified. 003 configures successfully using an owned prefix containing
+links to the identical immutable compiler/lib/include inputs, with only the
+build-generated uname local. Native configuration selects pc-x86_64 SMP,
+USE_MMU=yes, GCC10.5.0/binutils2.32 and serial debug port1. This is configuration
+evidence, not a standalone boot or memory measurement.
+
+004 initially lacked the shared UnicodeData input; 005 records its existing
+read-only cache identity. 006 exposed concurrent MetaMake makefile-generation
+collision when two top-level targets ran together. Subsequent top-level targets
+are sequential, with at most two internal compiler jobs. 007 needed an archive
+in a cache subdirectory rather than the initially linked flat archive set; 008
+records the complete existing archive input links. All generated files/downloads
+remain in the owned workspace; no compiler rebuild or reference promotion.
+Original failures and full persistent build logs are retained. No runtime
+qualification follows from resolving a preparation failure.

@@ -1,0 +1,2 @@
+# Preserve exact emitted log whitespace as research data.
+raw/*.txt -whitespace

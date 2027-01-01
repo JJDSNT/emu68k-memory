@@ -1,0 +1,19 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "005-unicode-input",
+  "timestamp_utc": "2027-01-01T21:23:47.570084+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-pc-x86_64-d96306948f/scripts/cache_input.py",
+    "UnicodeData.txt"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 30,
+  "exit_code": 0,
+  "elapsed_ns": 62122850,
+  "stdout": "{\"name\": \"UnicodeData.txt\", \"source\": \"$HOME/aros-sdk/ports-sources/UnicodeData.txt\", \"size\": 2243593, \"sha256\": \"0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950\", \"use\": \"read-only existing shared build input\"}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}
