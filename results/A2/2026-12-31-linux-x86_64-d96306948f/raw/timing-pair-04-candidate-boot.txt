@@ -1,0 +1,14 @@
+[Bootstrap] RAM memory block allocated: 0x7c42e2400000 - 0x7c42f2400000 (268435456 bytes)
+[Bootstrap] RAM memory block allocated: 0x419a6000 - 0x619a6000 (536870912 bytes)
+[Bootstrap] Entering kernel at 0x4127a000...
+[KRN] Protecting host process stack (0x00007ffe8a607740 - 0x00007ffe8a611740)
+Xlib:  extension "XFree86-VidModeExtension" missing on display ":99".
+[m68kemu] minimal runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] minimal runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] minimal runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] cpu runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] cpu runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] cpu runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] service runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] service runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] service runs on the interpreter (M68KEMU_CPU is interpreter)

@@ -1,0 +1,43 @@
+{
+  "schema": "a2-runtime-v1",
+  "run_id": "timing-pair-02-candidate",
+  "timestamp_utc": "2026-12-31T11:16:36.003253+00:00",
+  "source_revision": "d96306948f915be86de7628784408d8e57e6074c",
+  "image_revision": "d02e9b6ff6995d89244e7621ce4c677b41a05307",
+  "arm": "candidate",
+  "command": "C:A2timing-candidate",
+  "pair": "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5",
+  "layers": [
+    "$HOME/emu68k-memory/.work/a2-codex/stages/853c237876d70cddc42779ed7a43918bb58c3e12431aa6053d992ebfbe7ea066",
+    "$HOME/emu68k-memory/.work/a1-codex/stage-candidate",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/guest"
+  ],
+  "stage_key": "853c237876d70cddc42779ed7a43918bb58c3e12431aa6053d992ebfbe7ea066",
+  "stage_files": {
+    "C/A2capability": "732fdafaea2e0e91af724fe7119cad0212c3272638321a4299f48ccb0c04920c",
+    "C/A2clipboard-baseline": "3464069e8d644d6a36b34d53515c4b458ca3e4c5d7f361437b91e778248ff84f",
+    "C/A2clipboard-candidate": "c738f9794ef38146a5a4cee781136a54a7d62c2868207c03064cddc11c117d95",
+    "C/A2demand-baseline": "0424a7747833aa339c18688babe0feea5968c4ecb9dcd6139dde3ff035077921",
+    "C/A2demand-candidate": "96e55a9ea408e9bdac0dea823d2008926141bf89c321ec866d1f1d662764d0bc",
+    "C/A2timing-baseline": "5178136409613c28eb078ea0a7b5bddfd434ecd9ff7ad05df3ad7c570bf53a04",
+    "C/A2timing-candidate": "47545a1e22ff3be6a15ca270b9cd9dcdfb7cec4dd273588e3669ff88893c8cc3",
+    "Fixtures/clip-async": "c83f46e1fcdc738647693ae1160340782481f4c30e9572ba2ca9de4b6e7af38d",
+    "Fixtures/clip-sync": "5b7e4f7270eaefe8cbbd649642fc6455dd301ff28c2a0305c612f836ffea75f1",
+    "Fixtures/cpu": "ca6a6b0aa1a0e12f70c301f866937ea626ee30bf3e5daf0624e0f6c8ae7efcb3",
+    "Fixtures/demand-fragment8m": "27a7b4eca62a98cfe78c8a1af728012aa17c2c4e33ee00ebd465eb9466d33216",
+    "Fixtures/demand-index.json": "94e650de84e54d212d13be0d20635aa756a0ff6a47cec5c46df2a9f5dc1bbf4c",
+    "Fixtures/demand-transform256k": "932fbb5a0348011c7b56a89ea72a593d89d50a7a0c007bc9ef07c4605c608779",
+    "Fixtures/demand-transform4m": "7afda4e02d58d8ab653046fc3f1a76d7a1b436a37d128ba8a696ecb93b27ee52",
+    "Fixtures/demand-utility": "85420846bd110a5b445fe05cf9d2d5797dc90fc0bfbbe8518fe881dea147623f",
+    "Fixtures/minimal": "4fead93cdc475416cf129a0654dee0091e79126ab76a80909bb6183757cfe324",
+    "Fixtures/service": "d2c3d4e9d5cf8ff976961468660110df0dc368b7ac92ba4c877341b36f438bf0"
+  },
+  "provision_bytes": 805306368,
+  "backend": "Moira",
+  "chipset": "no-external-chipset",
+  "module_sha256": "ff0b317571a9a64b02e4c364b06d81cfe53537a0d767f5dc3aa195c4e84ce987",
+  "kernel_sha256": "60668741a64318395862baf8b7ce8976b72a8dd95bfbd964d0afd6fb47c23a7b",
+  "bootstrap_sha256": "3180e461e924f841a068f9b921f83c9c7d11117a4ca6259f4918a2d25f62dcdd",
+  "runner_sha256": "a9a3d6b0218b1b70efd63db74c1f152e327651cfd125adf8e7fb3857bd9ba195",
+  "rss_enabled": false
+}

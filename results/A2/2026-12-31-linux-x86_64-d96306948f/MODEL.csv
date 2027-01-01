@@ -1,0 +1,5 @@
+workload,measured_payload_highwater,measured_guest_free_at_peak_conservative,conditional_reference_charge_M0,conditional_reference_saving_M0,unknown_additional_cost_M,achieved_sparse_charge,physical_residency
+utility,4096,32855424,1075840,32855424,NA,NA,NA
+transform256k,262144,32597608,1333656,32597608,NA,NA,NA
+transform4m,4194304,28665448,5265816,28665448,NA,NA,NA
+fragment8m,8388608,24470640,9460624,24470640,NA,NA,NA

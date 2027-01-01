@@ -1,0 +1,5 @@
+[Bootstrap] RAM memory block allocated: 0x76ef0c1a7000 - 0x76ef1c1a7000 (268435456 bytes)
+[Bootstrap] RAM memory block allocated: 0x41651000 - 0x61651000 (536870912 bytes)
+[Bootstrap] Entering kernel at 0x406fe000...
+[KRN] Protecting host process stack (0x00007ffc84753350 - 0x00007ffc8475d350)
+Xlib:  extension "XFree86-VidModeExtension" missing on display ":99".

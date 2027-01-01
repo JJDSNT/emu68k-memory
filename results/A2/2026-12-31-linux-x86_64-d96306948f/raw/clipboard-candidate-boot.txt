@@ -1,0 +1,15 @@
+[Bootstrap] RAM memory block allocated: 0x70c0b0200000 - 0x70c0c0200000 (268435456 bytes)
+[Bootstrap] RAM memory block allocated: 0x418a6000 - 0x618a6000 (536870912 bytes)
+[Bootstrap] Entering kernel at 0x618a6000...
+[KRN] Protecting host process stack (0x00007ffcb5b45660 - 0x00007ffcb5b4f660)
+Xlib:  extension "XFree86-VidModeExtension" missing on display ":99".
+[m68kemu] clip-sync runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-sync runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-sync runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-sync runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-sync runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-async runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-async runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-async runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-async runs on the interpreter (M68KEMU_CPU is interpreter)
+[m68kemu] clip-async runs on the interpreter (M68KEMU_CPU is interpreter)

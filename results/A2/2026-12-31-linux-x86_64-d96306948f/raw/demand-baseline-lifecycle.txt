@@ -1,0 +1,31 @@
+{
+  "bootstrap_exit_code": 0,
+  "normal_shutdown": true,
+  "transport_complete": true,
+  "pruned_unchanged_input_copyups": [
+    {
+      "path": "C/A2demand-baseline",
+      "sha256": "0424a7747833aa339c18688babe0feea5968c4ecb9dcd6139dde3ff035077921"
+    },
+    {
+      "path": "Fixtures/demand-fragment8m",
+      "sha256": "27a7b4eca62a98cfe78c8a1af728012aa17c2c4e33ee00ebd465eb9466d33216"
+    },
+    {
+      "path": "Fixtures/demand-transform256k",
+      "sha256": "932fbb5a0348011c7b56a89ea72a593d89d50a7a0c007bc9ef07c4605c608779"
+    },
+    {
+      "path": "Fixtures/demand-transform4m",
+      "sha256": "7afda4e02d58d8ab653046fc3f1a76d7a1b436a37d128ba8a696ecb93b27ee52"
+    },
+    {
+      "path": "Fixtures/demand-utility",
+      "sha256": "85420846bd110a5b445fe05cf9d2d5797dc90fc0bfbbe8518fe881dea147623f"
+    },
+    {
+      "path": "Libs/m68kemu.library",
+      "sha256": "2dd4d39ba332f097c0f552932e64ec19d72e7302b85f2352b480c649760c3a0a"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+target,contract,n,independence_unit,verdict,availability,evidence,limitation
+hosted-x86_64,alloc-1048576-flags-0,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,alloc-1048576-flags-4096,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,alloc-4096-flags-0,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,alloc-4096-flags-4096,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,alloc-65536-flags-0,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,alloc-65536-flags-4096,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,independent,30,see evidence,PASS,AVAILABLE,raw/capability-repeat-guest.txt,Repeated cycles in one boot; ordinary allocation only
+hosted-x86_64,separate_stable_reservation,0,see evidence,NOT RUN,UNAVAILABLE,CAPABILITIES.md,No supported combined ownership/accounting contract established in selected path
+hosted-x86_64,incremental_accounted_common_view,0,see evidence,NOT RUN,UNAVAILABLE,CAPABILITIES.md,No supported combined ownership/accounting contract established in selected path
+hosted-x86_64,selective_common_view_reclaim,0,see evidence,NOT RUN,UNAVAILABLE,CAPABILITIES.md,No supported combined ownership/accounting contract established in selected path
+hosted-x86_64,reserved_address_reestablish,0,see evidence,NOT RUN,UNAVAILABLE,CAPABILITIES.md,No supported combined ownership/accounting contract established in selected path
+hosted-x86_64,distinct_page_statistics,1,see evidence,NOT RUN,UNAVAILABLE,raw/capability-repeat-guest.txt,Query returned FALSE with untouched sentinels; counters NA
+hosted-aarch64,reservation_backing_view_reclaim_accounting,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,CAPABILITIES.md,No suitable qualified runtime; source inspection is not runtime evidence
+native-x86_64,reservation_backing_view_reclaim_accounting,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,CAPABILITIES.md,No suitable qualified runtime; source inspection is not runtime evidence
+native-aarch64,reservation_backing_view_reclaim_accounting,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,CAPABILITIES.md,No suitable qualified runtime; source inspection is not runtime evidence
+hosted-x86_64,timing_minimal_create,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_minimal_load,30,see evidence,INCONCLUSIVE,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_minimal_setup,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.1; interpreter microfixtures only"
+hosted-x86_64,timing_minimal_execute,30,see evidence,INCONCLUSIVE,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.1; interpreter microfixtures only"
+hosted-x86_64,timing_minimal_teardown,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_cpu_create,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_cpu_load,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_cpu_setup,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.1; interpreter microfixtures only"
+hosted-x86_64,timing_cpu_execute,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.1; interpreter microfixtures only"
+hosted-x86_64,timing_cpu_teardown,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_service_create,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_service_load,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,timing_service_setup,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.1; interpreter microfixtures only"
+hosted-x86_64,timing_service_execute,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.1; interpreter microfixtures only"
+hosted-x86_64,timing_service_teardown,30,see evidence,PASS,AVAILABLE,timing-summary.csv,"Pointwise paired-bootstrap gate, margin=0.2; interpreter microfixtures only"
+hosted-x86_64,demand_baseline_utility,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_baseline_transform256k,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_baseline_transform4m,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_baseline_fragment8m,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_candidate_utility,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_candidate_transform256k,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_candidate_transform4m,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,demand_candidate_fragment8m,5,see evidence,PASS,AVAILABLE,demand-summary.csv,Synthetic class; observer overhead; candidate boot cleanup failed after completed guest PASS
+hosted-x86_64,clipboard_baseline_native-sync,5,see evidence,PASS,AVAILABLE,INTEGRATION.md,Guest byte equality not performed on failed read; unit1 only
+hosted-x86_64,clipboard_baseline_clip-sync,5,see evidence,FAIL,AVAILABLE,INTEGRATION.md,Guest byte equality not performed on failed read; unit1 only
+hosted-x86_64,clipboard_baseline_clip-async,5,see evidence,FAIL,AVAILABLE,INTEGRATION.md,Guest byte equality not performed on failed read; unit1 only
+hosted-x86_64,clipboard_candidate_native-sync,5,see evidence,PASS,AVAILABLE,INTEGRATION.md,Guest byte equality not performed on failed read; unit1 only
+hosted-x86_64,clipboard_candidate_clip-sync,5,see evidence,FAIL,AVAILABLE,INTEGRATION.md,Guest byte equality not performed on failed read; unit1 only
+hosted-x86_64,clipboard_candidate_clip-async,5,see evidence,FAIL,AVAILABLE,INTEGRATION.md,Guest byte equality not performed on failed read; unit1 only
+selected/unavailable environments,standalone_active_JIT,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,RESULTS.md,Prerequisite missing; no new infrastructure or external proprietary workload
+selected/unavailable environments,matching_Kaffeine_chipset,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,RESULTS.md,Prerequisite missing; no new infrastructure or external proprietary workload
+selected/unavailable environments,graphics_integration,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,RESULTS.md,Prerequisite missing; no new infrastructure or external proprietary workload
+selected/unavailable environments,AArch64_runtime,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,RESULTS.md,Prerequisite missing; no new infrastructure or external proprietary workload
+selected/unavailable environments,big_endian_runtime,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,RESULTS.md,Prerequisite missing; no new infrastructure or external proprietary workload
+selected/unavailable environments,representative_real_app_demand,0,see evidence,BLOCKED,ENVIRONMENT BLOCKED,RESULTS.md,Prerequisite missing; no new infrastructure or external proprietary workload
+hosted-x86_64,P1_overall,30,see evidence,INCONCLUSIVE,AVAILABLE,RESULTS.md,Scoped interpreter evidence; clipboard and unqualified integration/target coverage remain; no elasticity result

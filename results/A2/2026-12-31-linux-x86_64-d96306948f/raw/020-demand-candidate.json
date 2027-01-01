@@ -1,0 +1,23 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "020-demand-candidate",
+  "timestamp_utc": "2026-12-31T11:14:27.701039+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/run_hosted.py",
+    "demand-candidate",
+    "--arm",
+    "candidate",
+    "--command",
+    "C:A2demand-candidate"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 220,
+  "exit_code": 1,
+  "elapsed_ns": 19615664789,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-codex\", \"2\"]\nCOMMAND [\"mount\", \"-t\", \"overlay\", \"overlay\", \"-o\", \"userxattr,lowerdir=$HOME/emu68k-memory/.work/a2-codex/stages/853c237876d70cddc42779ed7a43918bb58c3e12431aa6053d992ebfbe7ea066:$HOME/emu68k-memory/.work/a1-codex/stage-candidate:$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/guest,upperdir=$HOME/emu68k-memory/.work/a2-codex/runs/demand-candidate/upper,workdir=$HOME/emu68k-memory/.work/a2-codex/runs/demand-candidate/overlay-work\", \"$HOME/emu68k-memory/.work/a2-codex/runs/demand-candidate/guest\"]\nCOMMAND [\"umount\", \"$HOME/emu68k-memory/.work/a2-codex/runs/demand-candidate/guest\"]\ndemand-candidate transport_exit 1 (scientific verdicts remain in guest log)\n",
+  "stderr": "umount: $HOME/emu68k-memory/.work/a2-codex/runs/demand-candidate/guest: target is busy.\nTraceback (most recent call last):\n  File \"$HOME/emu68k-memory/results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/run_hosted.py\", line 89, in <module>\n    run(\"umount\",guest)\n  File \"$HOME/emu68k-memory/results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/common.py\", line 21, in run\n    return subprocess.run([\"rtk\",\"proxy\",*args],check=True,**kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['rtk', 'proxy', 'umount', '$HOME/emu68k-memory/.work/a2-codex/runs/demand-candidate/guest']' returned non-zero exit status 32.\n",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

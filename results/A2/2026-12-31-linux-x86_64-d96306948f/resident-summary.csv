@@ -1,0 +1,5 @@
+arm,scope,n,min_bytes,max_bytes
+baseline,aros-vm-child,356,5283840,69898240
+baseline,bootstrap-parent,357,4952064,4952064
+candidate,aros-vm-child,363,5316608,68120576
+candidate,bootstrap-parent,363,4956160,4956160

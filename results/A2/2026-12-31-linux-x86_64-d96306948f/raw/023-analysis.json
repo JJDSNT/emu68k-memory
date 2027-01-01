@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "023-analysis",
+  "timestamp_utc": "2026-12-31T11:28:14.283664+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/analyze.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 90,
+  "exit_code": 0,
+  "elapsed_ns": 7289982656,
+  "stdout": "{\n  \"timing_gates\": {\n    \"PASS\": 13,\n    \"INCONCLUSIVE\": 2\n  },\n  \"placement\": [\n    {\n      \"arm\": \"baseline\",\n      \"n\": 270,\n      \"below2g\": 270,\n      \"above4g\": 0,\n      \"other\": 0\n    },\n    {\n      \"arm\": \"candidate\",\n      \"n\": 270,\n      \"below2g\": 0,\n      \"above4g\": 270,\n      \"other\": 0\n    }\n  ],\n  \"demand_lifetimes\": 40,\n  \"clipboard_cases\": 30\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

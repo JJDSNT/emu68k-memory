@@ -1,0 +1,108 @@
+META clock=hostlib_libc_CLOCK_MONOTONIC host_abi=Linux_x86_64_timespec_i64_i64 eclock_hz=200 pointer_bytes=8 host_pagesize=4096
+CLIP_ABI native_std_bytes=96 native_clip_bytes=96 guest_clip_bytes=52 unit=1
+CLIP_NATIVE rep=0 op=open status=0 error=0 actual=0 offset=0 clipid=0
+CLIP_NATIVE rep=0 op=write status=0 error=0 actual=40 offset=40 clipid=1
+CLIP_NATIVE rep=0 op=update status=0 error=0 actual=40 offset=40 clipid=-1
+CLIP_NATIVE rep=0 op=read status=0 error=0 actual=40 offset=40 clipid=1
+CLIP_NATIVE rep=0 op=drain status=0 error=0 actual=0 offset=40 clipid=-1
+CLIP_NATIVE_DATA rep=0 bytes_checked=40 equivalent=1 hex=464f524d000000204654585443485253000000144132206e617469766520636c6970626f6172640a
+CLIP_NATIVE_FINAL rep=0 native_delta=20992 verdict=PASS
+CLIP_NATIVE rep=1 op=open status=0 error=0 actual=0 offset=0 clipid=0
+CLIP_NATIVE rep=1 op=write status=0 error=0 actual=40 offset=40 clipid=2
+CLIP_NATIVE rep=1 op=update status=0 error=0 actual=40 offset=40 clipid=-1
+CLIP_NATIVE rep=1 op=read status=0 error=0 actual=40 offset=40 clipid=1
+CLIP_NATIVE rep=1 op=drain status=0 error=0 actual=0 offset=40 clipid=-1
+CLIP_NATIVE_DATA rep=1 bytes_checked=40 equivalent=1 hex=464f524d000000204654585443485253000000144132206e617469766520636c6970626f6172640a
+CLIP_NATIVE_FINAL rep=1 native_delta=0 verdict=PASS
+CLIP_NATIVE rep=2 op=open status=0 error=0 actual=0 offset=0 clipid=0
+CLIP_NATIVE rep=2 op=write status=0 error=0 actual=40 offset=40 clipid=2
+CLIP_NATIVE rep=2 op=update status=0 error=0 actual=40 offset=40 clipid=-1
+CLIP_NATIVE rep=2 op=read status=0 error=0 actual=40 offset=40 clipid=1
+CLIP_NATIVE rep=2 op=drain status=0 error=0 actual=0 offset=40 clipid=-1
+CLIP_NATIVE_DATA rep=2 bytes_checked=40 equivalent=1 hex=464f524d000000204654585443485253000000144132206e617469766520636c6970626f6172640a
+CLIP_NATIVE_FINAL rep=2 native_delta=0 verdict=PASS
+CLIP_NATIVE rep=3 op=open status=0 error=0 actual=0 offset=0 clipid=0
+CLIP_NATIVE rep=3 op=write status=0 error=0 actual=40 offset=40 clipid=2
+CLIP_NATIVE rep=3 op=update status=0 error=0 actual=40 offset=40 clipid=-1
+CLIP_NATIVE rep=3 op=read status=0 error=0 actual=40 offset=40 clipid=1
+CLIP_NATIVE rep=3 op=drain status=0 error=0 actual=0 offset=40 clipid=-1
+CLIP_NATIVE_DATA rep=3 bytes_checked=40 equivalent=1 hex=464f524d000000204654585443485253000000144132206e617469766520636c6970626f6172640a
+CLIP_NATIVE_FINAL rep=3 native_delta=0 verdict=PASS
+CLIP_NATIVE rep=4 op=open status=0 error=0 actual=0 offset=0 clipid=0
+CLIP_NATIVE rep=4 op=write status=0 error=0 actual=40 offset=40 clipid=2
+CLIP_NATIVE rep=4 op=update status=0 error=0 actual=40 offset=40 clipid=-1
+CLIP_NATIVE rep=4 op=read status=0 error=0 actual=40 offset=40 clipid=1
+CLIP_NATIVE rep=4 op=drain status=0 error=0 actual=0 offset=40 clipid=-1
+CLIP_NATIVE_DATA rep=4 bytes_checked=40 equivalent=1 hex=464f524d000000204654585443485253000000144132206e617469766520636c6970626f6172640a
+CLIP_NATIVE_FINAL rep=4 native_delta=0 verdict=PASS
+CLIP_GUEST rep=0 mode=clip-sync base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=0 mode=clip-sync op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=0 mode=clip-sync op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=0 mode=clip-sync op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=0 mode=clip-sync op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=0 mode=clip-sync bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=0 mode=clip-sync native_delta=0 verdict=FAIL
+CLIP_GUEST rep=1 mode=clip-sync base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=1 mode=clip-sync op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=1 mode=clip-sync op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=1 mode=clip-sync op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=1 mode=clip-sync op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=1 mode=clip-sync bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=1 mode=clip-sync native_delta=0 verdict=FAIL
+CLIP_GUEST rep=2 mode=clip-sync base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=2 mode=clip-sync op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=2 mode=clip-sync op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=2 mode=clip-sync op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=2 mode=clip-sync op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=2 mode=clip-sync bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=2 mode=clip-sync native_delta=0 verdict=FAIL
+CLIP_GUEST rep=3 mode=clip-sync base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=3 mode=clip-sync op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=3 mode=clip-sync op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=3 mode=clip-sync op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=3 mode=clip-sync op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=3 mode=clip-sync bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=3 mode=clip-sync native_delta=0 verdict=FAIL
+CLIP_GUEST rep=4 mode=clip-sync base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=4 mode=clip-sync op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=4 mode=clip-sync op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=4 mode=clip-sync op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=4 mode=clip-sync op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=4 mode=clip-sync bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=4 mode=clip-sync native_delta=0 verdict=FAIL
+CLIP_GUEST rep=0 mode=clip-async base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=0 mode=clip-async op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=0 mode=clip-async op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=0 mode=clip-async op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=0 mode=clip-async op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=0 mode=clip-async bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=0 mode=clip-async native_delta=0 verdict=FAIL
+CLIP_GUEST rep=1 mode=clip-async base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=1 mode=clip-async op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=1 mode=clip-async op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=1 mode=clip-async op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=1 mode=clip-async op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=1 mode=clip-async bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=1 mode=clip-async native_delta=0 verdict=FAIL
+CLIP_GUEST rep=2 mode=clip-async base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=2 mode=clip-async op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=2 mode=clip-async op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=2 mode=clip-async op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=2 mode=clip-async op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=2 mode=clip-async bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=2 mode=clip-async native_delta=0 verdict=FAIL
+CLIP_GUEST rep=3 mode=clip-async base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=3 mode=clip-async op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=3 mode=clip-async op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=3 mode=clip-async op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=3 mode=clip-async op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=3 mode=clip-async bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=3 mode=clip-async native_delta=0 verdict=FAIL
+CLIP_GUEST rep=4 mode=clip-async base=000070c0b11097c0 end=000070c0b31097c0 rc=20 stage=4
+CLIP_GUEST_OP rep=4 mode=clip-async op=open status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_OP rep=4 mode=clip-async op=write status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=4 mode=clip-async op=update status=0 error_byte=0 actual=40 offset=0 clipid=0
+CLIP_GUEST_OP rep=4 mode=clip-async op=read status=0 error_byte=0 actual=0 offset=0 clipid=0
+CLIP_GUEST_DATA rep=4 mode=clip-async bytes_checked=0 equivalent=0
+CLIP_GUEST_FINAL rep=4 mode=clip-async native_delta=0 verdict=FAIL
+A2_CLIPBOARD complete=1 native_passes=5 guest_verdicts_separate=1

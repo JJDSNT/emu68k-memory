@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "017-make-demand-guests",
+  "timestamp_utc": "2026-12-31T11:13:31.485153+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/make_demand_guests.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 30,
+  "exit_code": 0,
+  "elapsed_ns": 44674493,
+  "stdout": "[\n  {\n    \"name\": \"utility\",\n    \"size\": 4096,\n    \"count\": 1,\n    \"state\": 1018,\n    \"sha256\": \"85420846bd110a5b445fe05cf9d2d5797dc90fc0bfbbe8518fe881dea147623f\",\n    \"hunk_bytes\": 1344\n  },\n  {\n    \"name\": \"transform256k\",\n    \"size\": 262144,\n    \"count\": 1,\n    \"state\": 834,\n    \"sha256\": \"932fbb5a0348011c7b56a89ea72a593d89d50a7a0c007bc9ef07c4605c608779\",\n    \"hunk_bytes\": 1136\n  },\n  {\n    \"name\": \"transform4m\",\n    \"size\": 4194304,\n    \"count\": 1,\n    \"state\": 834,\n    \"sha256\": \"7afda4e02d58d8ab653046fc3f1a76d7a1b436a37d128ba8a696ecb93b27ee52\",\n    \"hunk_bytes\": 1136\n  },\n  {\n    \"name\": \"fragment8m\",\n    \"size\": 2097152,\n    \"count\": 4,\n    \"state\": 1320,\n    \"sha256\": \"27a7b4eca62a98cfe78c8a1af728012aa17c2c4e33ee00ebd465eb9466d33216\",\n    \"hunk_bytes\": 1712\n  }\n]\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

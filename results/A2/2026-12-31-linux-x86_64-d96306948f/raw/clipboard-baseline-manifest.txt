@@ -1,0 +1,36 @@
+{
+  "schema": "a2-runtime-v1",
+  "run_id": "clipboard-baseline",
+  "timestamp_utc": "2026-12-31T11:11:26.389025+00:00",
+  "source_revision": "d96306948f915be86de7628784408d8e57e6074c",
+  "image_revision": "d02e9b6ff6995d89244e7621ce4c677b41a05307",
+  "arm": "baseline",
+  "command": "C:A2clipboard-baseline",
+  "pair": "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5",
+  "layers": [
+    "$HOME/emu68k-memory/.work/a2-codex/stages/b02257a9e5877a1f6dd324de99a8089db1214b72cb06432d0fd60d99f658cd27",
+    "$HOME/emu68k-memory/.work/a1-codex/stage-baseline",
+    "$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5/guest"
+  ],
+  "stage_key": "b02257a9e5877a1f6dd324de99a8089db1214b72cb06432d0fd60d99f658cd27",
+  "stage_files": {
+    "C/A2capability": "732fdafaea2e0e91af724fe7119cad0212c3272638321a4299f48ccb0c04920c",
+    "C/A2clipboard-baseline": "3464069e8d644d6a36b34d53515c4b458ca3e4c5d7f361437b91e778248ff84f",
+    "C/A2clipboard-candidate": "c738f9794ef38146a5a4cee781136a54a7d62c2868207c03064cddc11c117d95",
+    "C/A2timing-baseline": "5178136409613c28eb078ea0a7b5bddfd434ecd9ff7ad05df3ad7c570bf53a04",
+    "C/A2timing-candidate": "47545a1e22ff3be6a15ca270b9cd9dcdfb7cec4dd273588e3669ff88893c8cc3",
+    "Fixtures/clip-async": "c83f46e1fcdc738647693ae1160340782481f4c30e9572ba2ca9de4b6e7af38d",
+    "Fixtures/clip-sync": "5b7e4f7270eaefe8cbbd649642fc6455dd301ff28c2a0305c612f836ffea75f1",
+    "Fixtures/cpu": "ca6a6b0aa1a0e12f70c301f866937ea626ee30bf3e5daf0624e0f6c8ae7efcb3",
+    "Fixtures/minimal": "4fead93cdc475416cf129a0654dee0091e79126ab76a80909bb6183757cfe324",
+    "Fixtures/service": "d2c3d4e9d5cf8ff976961468660110df0dc368b7ac92ba4c877341b36f438bf0"
+  },
+  "provision_bytes": 805306368,
+  "backend": "Moira",
+  "chipset": "no-external-chipset",
+  "module_sha256": "2dd4d39ba332f097c0f552932e64ec19d72e7302b85f2352b480c649760c3a0a",
+  "kernel_sha256": "60668741a64318395862baf8b7ce8976b72a8dd95bfbd964d0afd6fb47c23a7b",
+  "bootstrap_sha256": "3180e461e924f841a068f9b921f83c9c7d11117a4ca6259f4918a2d25f62dcdd",
+  "runner_sha256": "b5fa7feabe1b9adc4f03fa6aa979bc3227d0babdf45b0d024d8f07dca9413331",
+  "rss_enabled": true
+}

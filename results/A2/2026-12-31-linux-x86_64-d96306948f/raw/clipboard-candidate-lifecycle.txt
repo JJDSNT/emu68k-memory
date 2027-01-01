@@ -1,0 +1,23 @@
+{
+  "bootstrap_exit_code": 0,
+  "normal_shutdown": true,
+  "transport_complete": true,
+  "pruned_unchanged_input_copyups": [
+    {
+      "path": "C/A2clipboard-candidate",
+      "sha256": "c738f9794ef38146a5a4cee781136a54a7d62c2868207c03064cddc11c117d95"
+    },
+    {
+      "path": "Fixtures/clip-async",
+      "sha256": "c83f46e1fcdc738647693ae1160340782481f4c30e9572ba2ca9de4b6e7af38d"
+    },
+    {
+      "path": "Fixtures/clip-sync",
+      "sha256": "5b7e4f7270eaefe8cbbd649642fc6455dd301ff28c2a0305c612f836ffea75f1"
+    },
+    {
+      "path": "Libs/m68kemu.library",
+      "sha256": "ff0b317571a9a64b02e4c364b06d81cfe53537a0d767f5dc3aa195c4e84ce987"
+    }
+  ]
+}

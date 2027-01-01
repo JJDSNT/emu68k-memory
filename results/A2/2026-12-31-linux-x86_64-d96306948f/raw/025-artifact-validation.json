@@ -1,0 +1,19 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "025-artifact-validation",
+  "timestamp_utc": "2026-12-31T11:29:29.307742+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/verify.py",
+    "--before-checksums"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 90,
+  "exit_code": 0,
+  "elapsed_ns": 137944688,
+  "stdout": "A1 tree and read-only checksums PASS\nA2 observations/configuration/failures PASS 540 timing rows; placements {'baseline': [270, 0], 'candidate': [0, 270]}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

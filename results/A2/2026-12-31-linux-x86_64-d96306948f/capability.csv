@@ -1,0 +1,8 @@
+contract,n,passes,allocation_median_ns,free_median_ns
+alloc-1048576-flags-0,30,30,111145.5,393.0
+alloc-1048576-flags-4096,30,30,102736.0,443.0
+alloc-4096-flags-0,30,30,688.0,197.0
+alloc-4096-flags-4096,30,30,590.0,196.5
+alloc-65536-flags-0,30,30,5506.5,295.0
+alloc-65536-flags-4096,30,30,5508.0,197.0
+independent,30,30,NA,NA

@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "022-contract-evidence",
+  "timestamp_utc": "2026-12-31T11:21:01.577920+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/contract_evidence.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 30,
+  "exit_code": 0,
+  "elapsed_ns": 67396692,
+  "stdout": "rom/m68kemu/m68kemu_thunks.c revision d96306948f915be86de7628784408d8e57e6074c sha256 9a2feb322968e1c3e75cf450e0f5a095ec4940302e2cffe0cd661ae9aa356630\n3318: /* -48: Write(D1=file, D2=buffer, D3=length) -> D0=actual */\n3319: static IPTR thunk_dos_Write(struct M68KEmuContext *ctx, void *cpu)\n3320: {\n3321:     BPTR fh     = m68k_fh_in(ctx, THUNK_D(1), \"Write\");\n3322:     void *buf   = m68k_to_host(ctx, THUNK_D(2));\n3323:     LONG length = (LONG)THUNK_D(3);\n3324:     if (!buf) return -1;\n3325:     return (IPTR)Write(fh, buf, length);\n3326: }\n3327: \n3328: /* -42: Read(D1=file, D2=buffer, D3=length) -> D0=actual */\n3329: static IPTR thunk_dos_Read(struct M68KEmuContext *ctx, void *cpu)\n3330: {\n3331:     BPTR fh     = m68k_fh_in(ctx, THUNK_D(1), \"Read\");\n3332:     void *buf   = m68k_to_host(ctx, THUNK_D(2));\n3333:     LONG length = (LONG)THUNK_D(3);\n3334:     if (!buf) return -1;\n3335:     return (IPTR)Read(fh, buf, length);\n3336: }\n3337: \nrom/m68kemu/m68kemu_offsets.h revision d96306948f915be86de7628784408d8e57e6074c sha256 cafaac5bf94162a73067840d14d59d2a495a7a0c2653156355dc9ac4601e4c2b\n320: #define CUSTOM_BASE                 0x00DFF000\n321: #define CUSTOM_MASK                 0xFFFFF000u\n322: #define POTGOR_DEFAULT              0x5500\n323: \n324: /* \u2500\u2500 Heap constants \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */\n325: \n326: /* struct MemHeader */\n327: #define M68K_MH_ATTRIBUTES          14\n328: #define M68K_MH_FIRST               16\n329: #define M68K_MH_LOWER               20\n330: #define M68K_MH_UPPER               24\n331: #define M68K_MH_FREE                28\n332: #define M68K_SIZEOF_MEMHEADER       32\n333: \n334: #define M68KEMU_HEAP_HDR            8   /* heap block header size */\n335: #define M68KEMU_HEAP_MIN_SPLIT      16  /* minimum remainder to split */\n336: \n337: /* \u2500\u2500 Jump table slot size \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */\n338: \n339: #define M68K_JT_SLOT_SIZE           6   /* ALINE(2) + NOP(2) + NOP(2) or JMP(2) + addr(4) */\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

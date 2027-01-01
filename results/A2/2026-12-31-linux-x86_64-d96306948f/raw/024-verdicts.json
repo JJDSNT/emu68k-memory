@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "024-verdicts",
+  "timestamp_utc": "2026-12-31T11:28:21.618533+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/verdicts.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 30,
+  "exit_code": 0,
+  "elapsed_ns": 50341930,
+  "stdout": "VERDICTS 51 rows; scoped per target/contract\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

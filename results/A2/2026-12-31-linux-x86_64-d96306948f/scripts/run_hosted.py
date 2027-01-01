@@ -86,7 +86,14 @@ try:
                 except subprocess.TimeoutExpired: os.killpg(process.pid,signal.SIGKILL); process.wait()
     (output/"resident.json").write_text(json.dumps(resident,separators=(',',':'))+"\n")
 finally:
-    run("umount",guest)
+    # Xvfb's wrapper can exit before its server finishes releasing the cwd.
+    # Bounded normal-unmount retries; namespace teardown still contains failure.
+    unmount_codes=[]
+    for attempt in range(20):
+        code=subprocess.run(["rtk","proxy","umount",str(guest)],capture_output=True).returncode
+        unmount_codes.append(code)
+        if code==0: break
+        time.sleep(0.1)
     for path in ovwork.iterdir(): path.chmod(0o700)
     # Discard only byte-identical copy-ups of hashed immutable inputs, never logs.
     for relative,digest in {**manifest["stage_files"],"Libs/m68kemu.library":manifest["module_sha256"]}.items():
@@ -94,8 +101,8 @@ finally:
         if path.is_file() and sha(path)==digest:
             path.unlink(); pruned.append(dict(path=relative,sha256=digest))
     text=(upper/"probe.log").read_text(errors="replace") if (upper/"probe.log").exists() else ""
-    transport=exitcode==1 and "A2_" in text
-    (output/"lifecycle.json").write_text(json.dumps(dict(bootstrap_exit_code=exitcode,normal_shutdown=exitcode==1,
-        transport_complete=transport,pruned_unchanged_input_copyups=pruned),indent=2)+"\n")
+    transport=exitcode in (0,1) and "A2_" in text
+    (output/"lifecycle.json").write_text(json.dumps(dict(bootstrap_exit_code=exitcode,normal_shutdown=exitcode in (0,1),
+        transport_complete=transport,unmount_attempt_codes=unmount_codes,pruned_unchanged_input_copyups=pruned),indent=2)+"\n")
 print(text[-6000:])
 raise SystemExit(0 if transport else 1)

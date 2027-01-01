@@ -1,0 +1,362 @@
+META clock=hostlib_libc_CLOCK_MONOTONIC host_abi=Linux_x86_64_timespec_i64_i64 eclock_hz=200 pointer_bytes=8 host_pagesize=4096
+DEMAND name=utility rep=0 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6303723863134
+DEMAND name=utility rep=0 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884672 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=43641401 t_ns=6303775424725
+DEMAND name=utility rep=0 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859576 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6303820985817
+DEMAND_CHECK name=utility rep=0 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=0 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32855472 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6303845840000
+DEMAND_CHECK name=utility rep=0 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=0 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6303870949644
+DEMAND_CHECK name=utility rep=0 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=0 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6303900765690
+DEMAND_CHECK name=utility rep=0 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=0 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6303925876316
+DEMAND_CHECK name=utility rep=0 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=0 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6303950763389
+DEMAND_CHECK name=utility rep=0 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=0 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164432 native_low=491491824 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=176870451 t_ns=6303975733423
+DEMAND_RESULT name=utility rep=0 rc=42 highwater=4096 observer_failed=0 engine=0
+DEMAND name=utility rep=0 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=13352 t_ns=6303985325108
+DEMAND_FINAL name=utility rep=0 native_delta=0 verdict=PASS
+DEMAND name=utility rep=1 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6303992613811
+DEMAND name=utility rep=1 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884672 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4943209 t_ns=6304003633213
+DEMAND name=utility rep=1 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859576 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6304040626823
+DEMAND_CHECK name=utility rep=1 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=1 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32855472 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304065838475
+DEMAND_CHECK name=utility rep=1 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=1 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304095790597
+DEMAND_CHECK name=utility rep=1 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=1 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304120725777
+DEMAND_CHECK name=utility rep=1 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=1 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304145483745
+DEMAND_CHECK name=utility rep=1 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=1 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304170779831
+DEMAND_CHECK name=utility rep=1 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=1 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164432 native_low=491491824 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=170686655 t_ns=6304200814717
+DEMAND_RESULT name=utility rep=1 rc=42 highwater=4096 observer_failed=0 engine=0
+DEMAND name=utility rep=1 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=16592 t_ns=6304210245585
+DEMAND_FINAL name=utility rep=1 native_delta=0 verdict=PASS
+DEMAND name=utility rep=2 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6304217952530
+DEMAND name=utility rep=2 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884672 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4721030 t_ns=6304228342213
+DEMAND name=utility rep=2 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859576 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6304260728092
+DEMAND_CHECK name=utility rep=2 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=2 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32855472 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304285811326
+DEMAND_CHECK name=utility rep=2 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=2 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304315401855
+DEMAND_CHECK name=utility rep=2 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=2 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304340775306
+DEMAND_CHECK name=utility rep=2 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=2 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304365794527
+DEMAND_CHECK name=utility rep=2 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=2 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304390736285
+DEMAND_CHECK name=utility rep=2 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=2 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164432 native_low=491491824 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=164922474 t_ns=6304415768270
+DEMAND_RESULT name=utility rep=2 rc=42 highwater=4096 observer_failed=0 engine=0
+DEMAND name=utility rep=2 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15512 t_ns=6304425023496
+DEMAND_FINAL name=utility rep=2 native_delta=0 verdict=PASS
+DEMAND name=utility rep=3 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6304431862441
+DEMAND name=utility rep=3 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884672 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5012916 t_ns=6304442076090
+DEMAND name=utility rep=3 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859576 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6304480629468
+DEMAND_CHECK name=utility rep=3 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=3 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32855472 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304510526609
+DEMAND_CHECK name=utility rep=3 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=3 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304535699677
+DEMAND_CHECK name=utility rep=3 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=3 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304560733331
+DEMAND_CHECK name=utility rep=3 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=3 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304585417173
+DEMAND_CHECK name=utility rep=3 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=3 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304610796319
+DEMAND_CHECK name=utility rep=3 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=3 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164432 native_low=491491824 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=170494223 t_ns=6304635747895
+DEMAND_RESULT name=utility rep=3 rc=42 highwater=4096 observer_failed=0 engine=0
+DEMAND name=utility rep=3 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15708 t_ns=6304644236638
+DEMAND_FINAL name=utility rep=3 native_delta=0 verdict=PASS
+DEMAND name=utility rep=4 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6304652124232
+DEMAND name=utility rep=4 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884672 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5976346 t_ns=6304664298513
+DEMAND name=utility rep=4 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859576 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6304700733289
+DEMAND_CHECK name=utility rep=4 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=4 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32855472 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304726089068
+DEMAND_CHECK name=utility rep=4 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=4 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304750821607
+DEMAND_CHECK name=utility rep=4 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=4 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304781119515
+DEMAND_CHECK name=utility rep=4 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=4 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32855424 guest_largest=16711672 guest_total=32898048 live=4096 highwater=4096 elapsed_ns=0 t_ns=6304805876697
+DEMAND_CHECK name=utility rep=4 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=4 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868352 native_low=491491232 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=0 t_ns=6304830814626
+DEMAND_CHECK name=utility rep=4 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=utility rep=4 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164432 native_low=491491824 guest_free=32859528 guest_largest=16711672 guest_total=32898048 live=0 highwater=4096 elapsed_ns=168050256 t_ns=6304855417373
+DEMAND_RESULT name=utility rep=4 rc=42 highwater=4096 observer_failed=0 engine=0
+DEMAND name=utility rep=4 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=17672 t_ns=6304864752222
+DEMAND_FINAL name=utility rep=4 native_delta=0 verdict=PASS
+DEMAND name=transform256k rep=0 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6304881613857
+DEMAND name=transform256k rep=0 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=3847827 t_ns=6304892344712
+DEMAND name=transform256k rep=0 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6304926134647
+DEMAND_CHECK name=transform256k rep=0 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=0 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6304951005225
+DEMAND_CHECK name=transform256k rep=0 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=0 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6304975415934
+DEMAND_CHECK name=transform256k rep=0 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=0 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305010366441
+DEMAND_CHECK name=transform256k rep=0 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=0 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305040456897
+DEMAND_CHECK name=transform256k rep=0 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=0 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305065718621
+DEMAND_CHECK name=transform256k rep=0 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=0 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=176083450 t_ns=6305095770394
+DEMAND_RESULT name=transform256k rep=0 rc=42 highwater=262144 observer_failed=0 engine=0
+DEMAND name=transform256k rep=0 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=14727 t_ns=6305105833534
+DEMAND_FINAL name=transform256k rep=0 native_delta=0 verdict=PASS
+DEMAND name=transform256k rep=1 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6305113693147
+DEMAND name=transform256k rep=1 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5340834 t_ns=6305124471226
+DEMAND name=transform256k rep=1 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6305165962214
+DEMAND_CHECK name=transform256k rep=1 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=1 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305190993512
+DEMAND_CHECK name=transform256k rep=1 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=1 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305220707452
+DEMAND_CHECK name=transform256k rep=1 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=1 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305250790348
+DEMAND_CHECK name=transform256k rep=1 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=1 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305275748207
+DEMAND_CHECK name=transform256k rep=1 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=1 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305300414770
+DEMAND_CHECK name=transform256k rep=1 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=1 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=178326641 t_ns=6305326104554
+DEMAND_RESULT name=transform256k rep=1 rc=42 highwater=262144 observer_failed=0 engine=0
+DEMAND name=transform256k rep=1 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15414 t_ns=6305335325122
+DEMAND_FINAL name=transform256k rep=1 native_delta=0 verdict=PASS
+DEMAND name=transform256k rep=2 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6305342282373
+DEMAND name=transform256k rep=2 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4544700 t_ns=6305352903857
+DEMAND name=transform256k rep=2 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6305386025586
+DEMAND_CHECK name=transform256k rep=2 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=2 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305410963810
+DEMAND_CHECK name=transform256k rep=2 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=2 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305435413397
+DEMAND_CHECK name=transform256k rep=2 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=2 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305460869024
+DEMAND_CHECK name=transform256k rep=2 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=2 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305486278801
+DEMAND_CHECK name=transform256k rep=2 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=2 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305515715189
+DEMAND_CHECK name=transform256k rep=2 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=2 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=165946283 t_ns=6305540557983
+DEMAND_RESULT name=transform256k rep=2 rc=42 highwater=262144 observer_failed=0 engine=0
+DEMAND name=transform256k rep=2 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=14530 t_ns=6305549411068
+DEMAND_FINAL name=transform256k rep=2 native_delta=0 verdict=PASS
+DEMAND name=transform256k rep=3 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6305559213543
+DEMAND name=transform256k rep=3 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=7104323 t_ns=6305575357688
+DEMAND name=transform256k rep=3 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6305626206205
+DEMAND_CHECK name=transform256k rep=3 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=3 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305650628204
+DEMAND_CHECK name=transform256k rep=3 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=3 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305680363547
+DEMAND_CHECK name=transform256k rep=3 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=3 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305705583348
+DEMAND_CHECK name=transform256k rep=3 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=3 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305735629034
+DEMAND_CHECK name=transform256k rep=3 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=3 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305766065472
+DEMAND_CHECK name=transform256k rep=3 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=3 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=189476916 t_ns=6305795804546
+DEMAND_RESULT name=transform256k rep=3 rc=42 highwater=262144 observer_failed=0 engine=0
+DEMAND name=transform256k rep=3 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15415 t_ns=6305804891199
+DEMAND_FINAL name=transform256k rep=3 native_delta=0 verdict=PASS
+DEMAND name=transform256k rep=4 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6305812409738
+DEMAND name=transform256k rep=4 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4579260 t_ns=6305823024644
+DEMAND name=transform256k rep=4 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6305866102694
+DEMAND_CHECK name=transform256k rep=4 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=4 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305890873032
+DEMAND_CHECK name=transform256k rep=4 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=4 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305915984836
+DEMAND_CHECK name=transform256k rep=4 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=4 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6305945704863
+DEMAND_CHECK name=transform256k rep=4 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=4 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32597608 guest_largest=16711672 guest_total=32898048 live=262144 highwater=262144 elapsed_ns=0 t_ns=6305975363037
+DEMAND_CHECK name=transform256k rep=4 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=4 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=0 t_ns=6306000740317
+DEMAND_CHECK name=transform256k rep=4 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform256k rep=4 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=262144 elapsed_ns=182012669 t_ns=6306030791011
+DEMAND_RESULT name=transform256k rep=4 rc=42 highwater=262144 observer_failed=0 engine=0
+DEMAND name=transform256k rep=4 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15905 t_ns=6306039512340
+DEMAND_FINAL name=transform256k rep=4 native_delta=0 verdict=PASS
+DEMAND name=transform4m rep=0 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6306052934474
+DEMAND name=transform4m rep=0 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5725106 t_ns=6306065808378
+DEMAND name=transform4m rep=0 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6306105800764
+DEMAND_CHECK name=transform4m rep=0 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=0 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6306130611453
+DEMAND_CHECK name=transform4m rep=0 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=0 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6306291132665
+DEMAND_CHECK name=transform4m rep=0 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=0 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6306325919312
+DEMAND_CHECK name=transform4m rep=0 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=0 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6306487544545
+DEMAND_CHECK name=transform4m rep=0 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=0 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6306515814470
+DEMAND_CHECK name=transform4m rep=0 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=0 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=452441027 t_ns=6306540700659
+DEMAND_RESULT name=transform4m rep=0 rc=42 highwater=4194304 observer_failed=0 engine=0
+DEMAND name=transform4m rep=0 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=12960 t_ns=6306550691245
+DEMAND_FINAL name=transform4m rep=0 native_delta=0 verdict=PASS
+DEMAND name=transform4m rep=1 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6306557971111
+DEMAND name=transform4m rep=1 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5664235 t_ns=6306569288879
+DEMAND name=transform4m rep=1 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6306605654439
+DEMAND_CHECK name=transform4m rep=1 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=1 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6306635658988
+DEMAND_CHECK name=transform4m rep=1 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=1 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6306807512695
+DEMAND_CHECK name=transform4m rep=1 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=1 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6306840431095
+DEMAND_CHECK name=transform4m rep=1 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=1 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6307007747170
+DEMAND_CHECK name=transform4m rep=1 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=1 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6307035398666
+DEMAND_CHECK name=transform4m rep=1 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=1 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=468898165 t_ns=6307060655775
+DEMAND_RESULT name=transform4m rep=1 rc=42 highwater=4194304 observer_failed=0 engine=0
+DEMAND name=transform4m rep=1 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=20028 t_ns=6307072842131
+DEMAND_FINAL name=transform4m rep=1 native_delta=0 verdict=PASS
+DEMAND name=transform4m rep=2 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6307079956959
+DEMAND name=transform4m rep=2 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5186300 t_ns=6307090812796
+DEMAND name=transform4m rep=2 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6307127344867
+DEMAND_CHECK name=transform4m rep=2 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=2 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6307155834418
+DEMAND_CHECK name=transform4m rep=2 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=2 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6307314337268
+DEMAND_CHECK name=transform4m rep=2 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=2 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6307340923915
+DEMAND_CHECK name=transform4m rep=2 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=2 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6307520552801
+DEMAND_CHECK name=transform4m rep=2 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=2 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6307546113577
+DEMAND_CHECK name=transform4m rep=2 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=2 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=458933303 t_ns=6307575757123
+DEMAND_RESULT name=transform4m rep=2 rc=42 highwater=4194304 observer_failed=0 engine=0
+DEMAND name=transform4m rep=2 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15316 t_ns=6307584261771
+DEMAND_FINAL name=transform4m rep=2 native_delta=0 verdict=PASS
+DEMAND name=transform4m rep=3 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6307592658521
+DEMAND name=transform4m rep=3 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4488444 t_ns=6307602683371
+DEMAND name=transform4m rep=3 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6307645806682
+DEMAND_CHECK name=transform4m rep=3 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=3 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6307670873324
+DEMAND_CHECK name=transform4m rep=3 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=3 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6307847380317
+DEMAND_CHECK name=transform4m rep=3 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=3 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6307875370137
+DEMAND_CHECK name=transform4m rep=3 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=3 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6308030992910
+DEMAND_CHECK name=transform4m rep=3 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=3 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6308070600140
+DEMAND_CHECK name=transform4m rep=3 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=3 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=472285435 t_ns=6308100624619
+DEMAND_RESULT name=transform4m rep=3 rc=42 highwater=4194304 observer_failed=0 engine=0
+DEMAND name=transform4m rep=3 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=15414 t_ns=6308110884706
+DEMAND_FINAL name=transform4m rep=3 native_delta=0 verdict=PASS
+DEMAND name=transform4m rep=4 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6308118570739
+DEMAND name=transform4m rep=4 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884856 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4896967 t_ns=6308129058012
+DEMAND name=transform4m rep=4 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6308166844803
+DEMAND_CHECK name=transform4m rep=4 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=4 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6308195912950
+DEMAND_CHECK name=transform4m rep=4 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=4 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6308365713253
+DEMAND_CHECK name=transform4m rep=4 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=4 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6308390525762
+DEMAND_CHECK name=transform4m rep=4 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=4 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28665448 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=4194304 elapsed_ns=0 t_ns=6308567436387
+DEMAND_CHECK name=transform4m rep=4 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=4 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=0 t_ns=6308595472248
+DEMAND_CHECK name=transform4m rep=4 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=transform4m rep=4 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859760 guest_largest=16711672 guest_total=32898048 live=0 highwater=4194304 elapsed_ns=469376652 t_ns=6308620781882
+DEMAND_RESULT name=transform4m rep=4 rc=42 highwater=4194304 observer_failed=0 engine=0
+DEMAND name=transform4m rep=4 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=14546 t_ns=6308629889451
+DEMAND_FINAL name=transform4m rep=4 native_delta=0 verdict=PASS
+DEMAND name=fragment8m rep=0 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6308650463524
+DEMAND name=fragment8m rep=0 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884376 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4936653 t_ns=6308661455410
+DEMAND name=fragment8m rep=0 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6308695793690
+DEMAND_CHECK name=fragment8m rep=0 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=0 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6308721130157
+DEMAND_CHECK name=fragment8m rep=0 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=0 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6309036925084
+DEMAND_CHECK name=fragment8m rep=0 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=0 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28664960 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=8388608 elapsed_ns=0 t_ns=6309065974950
+DEMAND_CHECK name=fragment8m rep=0 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=0 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6309236833683
+DEMAND_CHECK name=fragment8m rep=0 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=0 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=0 t_ns=6309265924533
+DEMAND_CHECK name=fragment8m rep=0 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=0 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=605397031 t_ns=6309291013322
+DEMAND_RESULT name=fragment8m rep=0 rc=42 highwater=8388608 observer_failed=0 engine=0
+DEMAND name=fragment8m rep=0 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=17102 t_ns=6309301777679
+DEMAND_FINAL name=fragment8m rep=0 native_delta=0 verdict=PASS
+DEMAND name=fragment8m rep=1 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6309308808193
+DEMAND name=fragment8m rep=1 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884376 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5998228 t_ns=6309320261428
+DEMAND name=fragment8m rep=1 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6309356964247
+DEMAND_CHECK name=fragment8m rep=1 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=1 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6309385851942
+DEMAND_CHECK name=fragment8m rep=1 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=1 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6309700661563
+DEMAND_CHECK name=fragment8m rep=1 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=1 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28664960 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=8388608 elapsed_ns=0 t_ns=6309730616633
+DEMAND_CHECK name=fragment8m rep=1 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=1 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6309895978292
+DEMAND_CHECK name=fragment8m rep=1 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=1 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=0 t_ns=6309920450442
+DEMAND_CHECK name=fragment8m rep=1 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=1 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=601604512 t_ns=6309945753196
+DEMAND_RESULT name=fragment8m rep=1 rc=42 highwater=8388608 observer_failed=0 engine=0
+DEMAND name=fragment8m rep=1 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=13564 t_ns=6309957898358
+DEMAND_FINAL name=fragment8m rep=1 native_delta=0 verdict=PASS
+DEMAND name=fragment8m rep=2 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6309965387764
+DEMAND name=fragment8m rep=2 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884376 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5123297 t_ns=6309976111726
+DEMAND name=fragment8m rep=2 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6310016079862
+DEMAND_CHECK name=fragment8m rep=2 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=2 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6310040722634
+DEMAND_CHECK name=fragment8m rep=2 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=2 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6310355686759
+DEMAND_CHECK name=fragment8m rep=2 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=2 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28664960 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=8388608 elapsed_ns=0 t_ns=6310386099246
+DEMAND_CHECK name=fragment8m rep=2 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=2 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6310541934840
+DEMAND_CHECK name=fragment8m rep=2 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=2 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=0 t_ns=6310565783667
+DEMAND_CHECK name=fragment8m rep=2 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=2 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=595038296 t_ns=6310595675638
+DEMAND_RESULT name=fragment8m rep=2 rc=42 highwater=8388608 observer_failed=0 engine=0
+DEMAND name=fragment8m rep=2 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=16610 t_ns=6310607136638
+DEMAND_FINAL name=fragment8m rep=2 native_delta=0 verdict=PASS
+DEMAND name=fragment8m rep=3 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6310615682017
+DEMAND name=fragment8m rep=3 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884376 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=4894980 t_ns=6310626704076
+DEMAND name=fragment8m rep=3 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6310676487728
+DEMAND_CHECK name=fragment8m rep=3 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=3 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6310700440441
+DEMAND_CHECK name=fragment8m rep=3 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=3 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6311016305347
+DEMAND_CHECK name=fragment8m rep=3 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=3 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28664960 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=8388608 elapsed_ns=0 t_ns=6311045828946
+DEMAND_CHECK name=fragment8m rep=3 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=3 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6311210855946
+DEMAND_CHECK name=fragment8m rep=3 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=3 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=0 t_ns=6311240616706
+DEMAND_CHECK name=fragment8m rep=3 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=3 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=616205026 t_ns=6311265712866
+DEMAND_RESULT name=fragment8m rep=3 rc=42 highwater=8388608 observer_failed=0 engine=0
+DEMAND name=fragment8m rep=3 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=12974 t_ns=6311275630499
+DEMAND_FINAL name=fragment8m rep=3 native_delta=0 verdict=PASS
+DEMAND name=fragment8m rep=4 phase=before_create base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=0 t_ns=6311283086783
+DEMAND name=fragment8m rep=4 phase=after_create_load base=0000000042e75c80 end=0000000044e75c80 native_free=748173232 native_low=491491824 guest_free=32884376 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=5206936 t_ns=6311294311211
+DEMAND name=fragment8m rep=4 phase=before_alloc base=0000000042e75c80 end=0000000044e75c80 native_free=743868544 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=0 elapsed_ns=0 t_ns=6311336598478
+DEMAND_CHECK name=fragment8m rep=4 phase=1 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=4 phase=allocated base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6311360557973
+DEMAND_CHECK name=fragment8m rep=4 phase=2 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=4 phase=transformed base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6311677376930
+DEMAND_CHECK name=fragment8m rep=4 phase=3 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=4 phase=alternate_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=28664960 guest_largest=16711672 guest_total=32898048 live=4194304 highwater=8388608 elapsed_ns=0 t_ns=6311716117096
+DEMAND_CHECK name=fragment8m rep=4 phase=4 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=4 phase=reused base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=24470640 guest_largest=16711672 guest_total=32898048 live=8388608 highwater=8388608 elapsed_ns=0 t_ns=6311872313395
+DEMAND_CHECK name=fragment8m rep=4 phase=5 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=4 phase=all_free base=0000000042e75c80 end=0000000044e75c80 native_free=743868416 native_low=491491232 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=0 t_ns=6311900509460
+DEMAND_CHECK name=fragment8m rep=4 phase=6 counters=1 page_markers=1 pointer_roundtrip=1
+DEMAND name=fragment8m rep=4 phase=after_execution base=0000000042e75c80 end=0000000044e75c80 native_free=748164496 native_low=491491824 guest_free=32859280 guest_largest=16711672 guest_total=32898048 live=0 highwater=8388608 elapsed_ns=607403517 t_ns=6311925492298
+DEMAND_RESULT name=fragment8m rep=4 rc=42 highwater=8388608 observer_failed=0 engine=0
+DEMAND name=fragment8m rep=4 phase=after_teardown base=0000000000000000 end=0000000000000000 native_free=782107632 native_low=525046256 guest_free=0 guest_largest=0 guest_total=0 live=0 highwater=0 elapsed_ns=14841 t_ns=6311934470229
+DEMAND_FINAL name=fragment8m rep=4 native_delta=0 verdict=PASS
+A2_DEMAND verdict=PASS

@@ -1,0 +1,18 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "027-closeout",
+  "timestamp_utc": "2026-12-31T11:29:51.950319+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2026-12-31-linux-x86_64-d96306948f/scripts/final_state.py"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 90,
+  "exit_code": 0,
+  "elapsed_ns": 241236148,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-codex\", \"2\"]\n{\n  \"timestamp_utc\": \"2026-12-31T11:29:52.100490+00:00\",\n  \"a1_tree\": \"94e8e780fdee04133216d6df7e8a8ab43677e528\",\n  \"a1_checksums\": \"PASS\",\n  \"host_memory\": [\n    \"MemTotal:       12164756 kB\",\n    \"MemAvailable:   11373256 kB\",\n    \"SwapFree:        3145728 kB\"\n  ],\n  \"source_diff\": {\n    \"command\": [\n      \"git\",\n      \"-C\",\n      \"$HOME/emu68k-memory/.work/a1-codex/source\",\n      \"diff\",\n      \"--exit-code\"\n    ],\n    \"exit_code\": 0,\n    \"stdout\": \"\",\n    \"stderr\": \"\"\n  },\n  \"research_git\": {\n    \"command\": [\n      \"git\",\n      \"log\",\n      \"-5\",\n      \"--format=%H %s\"\n    ],\n    \"exit_code\": 0,\n    \"stdout\": \"cf97944a3d3e796f9cea873013785c67407a05fc Freeze A2 paired timing method after baseline pilot; retain initial probes\\n327c4834a39832d05f5f670039bcb698d894445b Preregister A2 native memory, placement and demand research\\n9e07557cc61132d8f1455d802b34540dfa8b0108 Activate A2 research campaign without overwriting A1 evidence\\n4553edd310f0a38405d914e368d28c6720cb9ec7 Activate A2 research campaign without overwriting A1 evidence\\n7f56d4ffb82b65ecdda37172ab21050b348531d4 Activate A2 research campaign without overwriting A1 evidence\\n\",\n    \"stderr\": \"\"\n  },\n  \"workspace_usage\": {\n    \"command\": [\n      \"du\",\n      \"-sb\",\n      \"$HOME/emu68k-memory/.work/a2-codex\"\n    ],\n    \"exit_code\": 0,\n    \"stdout\": \"385101869\\t$HOME/emu68k-memory/.work/a2-codex\\n\",\n    \"stderr\": \"\"\n  },\n  \"owned_AROSBootstrap_pids\": [],\n  \"registry_rows\": [\n    \"| codex | `$HOME/emu68k-memory/.work/a2-codex` (native observers, build, stages, run uppers) | emu68k-memory A2; closed for independent review; no live guests; d96306948f module and current hosted pair read-only; A1 inputs read-only; 2 GiB budget, no TAP/fixed ports | after A2 review |\"\n  ],\n  \"qualified_pair\": \"$HOME/aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5\",\n  \"kernel_sha256\": \"60668741a64318395862baf8b7ce8976b72a8dd95bfbd964d0afd6fb47c23a7b\",\n  \"bootstrap_sha256\": \"3180e461e924f841a068f9b921f83c9c7d11117a4ca6259f4918a2d25f62dcdd\",\n  \"stop\": \"A2 evidence/review only; no R2/upstream implementation\"\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}
