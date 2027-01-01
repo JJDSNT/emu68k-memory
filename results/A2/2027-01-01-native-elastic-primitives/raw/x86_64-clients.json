@@ -1,0 +1,16 @@
+{
+  "utc": "2027-01-01T23:06:18.097100+00:00",
+  "target": "x86_64",
+  "compiler_sha256": "455aac9f0add27576885f6640785c8bd2ac96741af72609cdff2740f316519cb",
+  "sdk": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer",
+  "sdk_config_sha256": "b6fc6bb27138d4bd6507e79a7679b60275dc5b8fde2f86464aa6d0842baccdec",
+  "observer_sha256": "1afdc32b6f4a7d6dd68aa2bae08fa6fd84af40b1ac5b56493b4c3aff4c8fa473",
+  "upstream_jitprobe_sha256": "0a361c79a97c9897f9d71dd236585c73f2b365729fa577d741cda0906a2be77e",
+  "jit_fixture_sha256": "35064060fbdc14ffa8f0bd586c151cc70cfa7c53fb6adde9cd2128627091e940",
+  "jit_fixture_patch_sha256": "af9368db176aa9e3e565a045683aa7bce3cde22132a8ebe6b8f0681fcc482afe",
+  "outputs": {
+    "A2Elastic": "392235fe5adc08734801d2231ad47b052028faf766e0a562ce321693a255af4a",
+    "A2JitProbe": "9d65e17ab7bba8ba021ec3720ab2bd8432262820f4ce7ca5b54731896b49fe88"
+  },
+  "elapsed_since_first_compile_seconds": 0.9158928394317627
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "003-x86_64-jit-module",
+  "timestamp_utc": "2027-01-01T23:06:24.716686+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-native-elastic-primitives/scripts/prepare.py",
+    "x86_64",
+    "jit"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 310,
+  "exit_code": 0,
+  "elapsed_ns": 53207265041,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nit_libdefs.h\nGenerating gen/workbench/libs/m68kjit/m68kjit/include/m68kjit_deflibdefs.h\n[MMAKE] Making kernel-unixio-fd in arch/all-unix/hidd/unixio\nGenerating AROS/Developer/SDK/fd/unixio_lib.fd\n[MMAKE] Making kernel-hidd-bus-fd in rom/hidds/base/bus\nGenerating AROS/Developer/SDK/fd/bus_lib.fd\n[MMAKE] Making kernel-hidd-storage-fd in rom/hidds/base/storage\nGenerating AROS/Developer/SDK/fd/storage_lib.fd\n[MMAKE] Making kernel-hidd-fd in rom/hidds/hidd\nGenerating AROS/Developer/SDK/fd/hiddclass_lib.fd\n[MMAKE] Making kernel-hidd-gfx-fd in rom/hidds/gfx\nGenerating AROS/Developer/SDK/fd/gfx_lib.fd\n[MMAKE] Making kernel-hidd-input-fd in rom/hidds/input\nGenerating AROS/Developer/SDK/fd/inputclass_lib.fd\n[MMAKE] Making kernel-hidd-kbd-fd in rom/hidds/kbd\nGenerating AROS/Developer/SDK/fd/keyboard_lib.fd\n[MMAKE] Making kernel-hidd-mouse-fd in rom/hidds/mouse\nGenerating AROS/Developer/SDK/fd/mouse_lib.fd\n[MMAKE] Making kernel-hidd-pci-fd in rom/hidds/pci\nGenerating AROS/Developer/SDK/fd/pci_lib.fd\n[MMAKE] Making kernel-bestcomm-chrp-ppc-efika-fd in arch/ppc-chrp/efika/bestcomm\nGenerating AROS/Developer/SDK/fd/bestcomm_lib.fd\n[MMAKE] Making workbench-datatypes-jpeg-fd in workbench/classes/datatypes/jpeg\nGenerating AROS/Developer/SDK/fd/jpeg_lib.fd\n[MMAKE] Making workbench-libs-m68kjit-x86_64 in arch/x86_64-all/m68kjit\nMakedepend  arch/x86_64-all/m68kjit/m68kjit_backend.c ...\nCompiling  arch/x86_64-all/m68kjit/m68kjit_backend.c \n[MMAKE] Making workbench-libs-m68kjit in workbench/libs/m68kjit\nGenerating library support files for m68kjit module\nMakedepend  workbench/libs/m68kjit/m68kjit_platform.c ...\nMakedepend  workbench/libs/m68kjit/m68kjit_translate.c ...\nMakedepend  workbench/libs/m68kjit/m68kjit_engine.c ...\nMakedepend  workbench/libs/m68kjit/m68kjit_library.c ...\nMakedepend  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/linklib/m68kjit_getlibbase.c ...\nMakedepend  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/linklib/m68kjit_autoinit.c ...\nMakedepend  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/linklib/m68kjit_regcall_stubs.c ...\nMakedepend  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/m68kjit_end.c ...\nMakedepend  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/m68kjit_start.c ...\nCompiling  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/m68kjit_start.c \nCompiling  workbench/libs/m68kjit/m68kjit_library.c \nCompiling  workbench/libs/m68kjit/m68kjit_engine.c \nCompiling  workbench/libs/m68kjit/m68kjit_translate.c \nCompiling  workbench/libs/m68kjit/m68kjit_platform.c \nCompiling  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/m68kjit_end.c \nCompiling  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/linklib/m68kjit_regcall_stubs.c \nCompiling  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/linklib/m68kjit_autoinit.c \nCompiling  bin/pc-x86_64-smp/gen/workbench/libs/m68kjit/m68kjit/linklib/m68kjit_getlibbase.c \nCreating   AROS/Developer/lib/libm68kjit.a...\nBuilding Module  AROS/Libs/m68kjit.library ...\n\nJIT_MODULE_BUILD_EXIT 0 phase_elapsed_seconds 59.2038311958313\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

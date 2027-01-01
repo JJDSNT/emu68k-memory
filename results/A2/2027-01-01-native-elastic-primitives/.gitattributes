@@ -1,2 +1,3 @@
 # Original emitted evidence, including build whitespace.
 raw/*.txt -whitespace
+patches/*.patch -whitespace

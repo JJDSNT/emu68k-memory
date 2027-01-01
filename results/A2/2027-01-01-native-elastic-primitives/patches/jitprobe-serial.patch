@@ -1,0 +1,150 @@
+--- upstream/m68kjitprobe.c
++++ fixture/jitprobe-serial.c
+@@ -56,8 +56,8 @@
+         bug("M68KJITPROBE FAIL: %s\n", what);
+         failures++;
+     }
+-    Printf("%s %s\n", ok ? "ok  " : "FAIL", what);
+-    Flush(Output());
++    bug("%s %s\n", ok ? "ok  " : "FAIL", what);
++    /* serial output is immediate */
+ }
+ 
+ /* The ABI lets a C function change its caller-saved registers. These
+@@ -162,7 +162,7 @@
+     check(rc == M68KENG_OK && ex.reason == M68KENG_STOP_ALINE && ex.pc == 0x1004 && ex.opcode == 0xA000 && ex.retired == 2 &&
+           reg(ops, cpu, M68KENG_REG_D0) == 43 && reg(ops, cpu, M68KENG_REG_PC) == 0x1004,
+           "moveq and addq give 43 in D0 and the run ends at the A-line opcode, 2 instructions retired");
+-    Printf("     reason %ld, pc %lx, opcode %lx, retired %ld, D0 %ld\n", (LONG)ex.reason, (LONG)ex.pc, (LONG)ex.opcode,
++    bug("     reason %ld, pc %lx, opcode %lx, retired %ld, D0 %ld\n", (LONG)ex.reason, (LONG)ex.pc, (LONG)ex.opcode,
+            (LONG)ex.retired, (LONG)reg(ops, cpu, M68KENG_REG_D0));
+ 
+     put_words(mem, 0x1100, loop, 7);
+@@ -170,7 +170,7 @@
+     check(rc == M68KENG_OK && ex.reason == M68KENG_STOP_ALINE && ex.pc == 0x110C && ex.retired == 2002 &&
+           reg(ops, cpu, M68KENG_REG_D0) == 1000 && (reg(ops, cpu, M68KENG_REG_D0 + 1) & 0xFFFF) == 0xFFFF,
+           "a DBRA loop of 1000 turns gives 1000 in D0, 2002 instructions retired in one run");
+-    Printf("     reason %ld, pc %lx, retired %ld, D0 %ld\n", (LONG)ex.reason, (LONG)ex.pc, (LONG)ex.retired,
++    bug("     reason %ld, pc %lx, retired %ld, D0 %ld\n", (LONG)ex.reason, (LONG)ex.pc, (LONG)ex.retired,
+            (LONG)reg(ops, cpu, M68KENG_REG_D0));
+ 
+     /* the same loop in runs of 100 instructions: each run may retire up to
+@@ -189,7 +189,7 @@
+     check(rc == M68KENG_OK && ex.reason == M68KENG_STOP_ALINE && total == 2002 && turns >= 1 &&
+           reg(ops, cpu, M68KENG_REG_D0) == 1000,
+           "the same loop in runs of 100 instructions: resumed until the A-line opcode, 2002 retired in all");
+-    Printf("     resumed %ld times, retired %ld in all\n", (LONG)turns, (LONG)total);
++    bug("     resumed %ld times, retired %ld in all\n", (LONG)turns, (LONG)total);
+ 
+     /* RTS to the address on the stack, which is outside memory */
+     put_words(mem, 0x1200, rts, 1);
+@@ -202,7 +202,7 @@
+     check(rc == M68KENG_OK && ex.reason == M68KENG_STOP_PC_OUTSIDE && ex.pc == SENTINEL && ex.address == SENTINEL &&
+           ex.retired == 1 && reg(ops, cpu, M68KENG_REG_A7) == STACK + 4,
+           "RTS to an address outside memory ends the run there, with the stack popped");
+-    Printf("     reason %ld, pc %lx, address %lx, A7 %lx\n", (LONG)ex.reason, (LONG)ex.pc, (LONG)ex.address,
++    bug("     reason %ld, pc %lx, address %lx, A7 %lx\n", (LONG)ex.reason, (LONG)ex.pc, (LONG)ex.address,
+            (LONG)reg(ops, cpu, M68KENG_REG_A7));
+ 
+     /* a read and a write in the range of the callbacks */
+@@ -216,7 +216,7 @@
+     check(writes == 1 && write_addr == 0x8002 && write_width == 2 && (write_value & 0xFFFF) == 0x1234 &&
+           mem[0x8002] == 0xEE && mem[0x8003] == 0xEE,
+           "a word written in the host range goes to the callback, once, and not to memory");
+-    Printf("     reads %ld at %lx, writes %ld at %lx value %lx\n", (LONG)reads, (LONG)read_addr, (LONG)writes,
++    bug("     reads %ld at %lx, writes %ld at %lx value %lx\n", (LONG)reads, (LONG)read_addr, (LONG)writes,
+            (LONG)write_addr, (LONG)write_value);
+ 
+     /* an immediate operand kept across the read and the write, whose
+@@ -228,7 +228,7 @@
+     check(rc == M68KENG_OK && ex.reason == M68KENG_STOP_ALINE && reads == 1 && writes == 1 && write_addr == 0x8000 &&
+           (write_value & 0xFFFF) == 0x1335,
+           "ADDI.W to a word in the host range adds its operand to what the callback gave");
+-    Printf("     written %lx\n", (LONG)write_value);
++    bug("     written %lx\n", (LONG)write_value);
+ 
+     /* changed code: the new bytes run once the host has said so */
+     put_words(mem, 0x2000, one, 2);
+@@ -247,7 +247,7 @@
+     check(rc == M68KENG_OK && ex.reason == M68KENG_STOP_EXCEPTION && ex.vector == 5 && ex.pc == 0x2104 && ex.retired == 2 &&
+           reg(ops, cpu, M68KENG_REG_D0) == 10,
+           "a division by zero is reported as vector 5 at the division, with D0 unchanged");
+-    Printf("     reason %ld, vector %ld, pc %lx, D0 %ld\n", (LONG)ex.reason, (LONG)ex.vector, (LONG)ex.pc,
++    bug("     reason %ld, vector %ld, pc %lx, D0 %ld\n", (LONG)ex.reason, (LONG)ex.vector, (LONG)ex.pc,
+            (LONG)reg(ops, cpu, M68KENG_REG_D0));
+     put_words(mem, 0x2200, illegal, 1);
+     rc = run_from(ops, cpu, 0x2200, 1000, &ex);
+@@ -259,7 +259,7 @@
+     check(rc == M68KENG_OK && st.cpus == 1 && st.blocks_translated > 0 && st.insns_translated > 0 && st.code_bytes > 0 &&
+           st.invalidations >= 1 && st.retired >= 2002 + 2002,
+           "the counters show translated blocks, executable code and the instructions retired");
+-    Printf("     blocks %ld, instructions translated %ld, runs %ld, invalidations %ld, code bytes %ld, retired %ld\n",
++    bug("     blocks %ld, instructions translated %ld, runs %ld, invalidations %ld, code bytes %ld, retired %ld\n",
+            (LONG)st.blocks_translated, (LONG)st.insns_translated, (LONG)st.runs, (LONG)st.invalidations,
+            (LONG)st.code_bytes, (LONG)st.retired);
+ 
+@@ -284,7 +284,7 @@
+     rc = ops->get_stats(domain, &st);
+     check(rc == M68KENG_OK && st.code_bytes >= code_bytes && st.code_resets >= 1,
+           "the engine made room for them with a code reset");
+-    Printf("     code bytes %ld, then %ld (%s); code resets %ld\n", (LONG)code_bytes, (LONG)st.code_bytes,
++    bug("     code bytes %ld, then %ld (%s); code resets %ld\n", (LONG)code_bytes, (LONG)st.code_bytes,
+            st.code_bytes > code_bytes ? "larger code memory" : "no memory for a larger one", (LONG)st.code_resets);
+ }
+ 
+@@ -303,10 +303,10 @@
+     check(base != NULL, "m68kjit.library opens");
+     if (!base)
+     {
+-        Printf("m68kjitprobe: %ld checks, %ld failures\n", (LONG)checks, (LONG)failures);
++        bug("m68kjitprobe: %ld checks, %ld failures\n", (LONG)checks, (LONG)failures);
+         return RETURN_FAIL;
+     }
+-    Printf("     version %ld.%ld\n", (LONG)base->lib_Version, (LONG)base->lib_Revision);
++    bug("     version %ld.%ld\n", (LONG)base->lib_Version, (LONG)base->lib_Revision);
+ 
+     ops = AROS_LC1(APTR, M68KJit_GetEngine, AROS_LCA(ULONG, M68KENG_ABI_MAJOR + 1, D0), struct Library *, base, 5, M68KJit);
+     check(ops == NULL, "no engine for interface major 2");
+@@ -317,13 +317,14 @@
+           "the engine of interface major 1 is there, with sizes, version and capabilities as the interface asks");
+ 
+     mem = AllocMem(GUEST_SIZE, MEMF_ANY);
++    bug("A2_JIT_SPAN base=%p end=%p size=65536\n",mem,mem?mem+GUEST_SIZE:NULL);
+     check(mem != NULL, "64 KiB of guest memory");
+     if (ops && ops->name && mem)
+     {
+         ULONG i;
+         LONG rc;
+ 
+-        Printf("     %s, interface %ld.%ld, blocks of at most %ld instructions\n", ops->name, (LONG)ops->abi_major,
++        bug("     %s, interface %ld.%ld, blocks of at most %ld instructions\n", ops->name, (LONG)ops->abi_major,
+                (LONG)ops->abi_minor, (LONG)ops->max_block_insns);
+         for (i = 0; i < GUEST_SIZE; i++)
+             mem[i] = 0xEE;
+@@ -348,14 +349,14 @@
+         if (rc == M68KENG_ERR_NOHOST)
+         {
+             /* a hosted AROS: the engine is there and runs no code */
+-            Printf("     the engine cannot run code on this machine: its programs are not run\n");
++            bug("     the engine cannot run code on this machine: its programs are not run\n");
+             nohost = TRUE;
+         }
+         else
+         {
+             check(rc == M68KENG_OK && domain != NULL, "a domain over that memory");
+             if (rc != M68KENG_OK)
+-                Printf("     domain_create gives %ld\n", rc);
++                bug("     domain_create gives %ld\n", rc);
+         }
+         if (domain)
+         {
+@@ -376,7 +377,7 @@
+         FreeMem(mem, GUEST_SIZE);
+     CloseLibrary(base);
+ 
+-    Printf("m68kjitprobe: %ld checks, %ld failures\n", (LONG)checks, (LONG)failures);
+-    Flush(Output());
++    bug("m68kjitprobe: %ld checks, %ld failures\n", (LONG)checks, (LONG)failures);
++    /* serial output is immediate */
+     return failures ? RETURN_FAIL : nohost ? RETURN_WARN : RETURN_OK;
+ }

@@ -1,0 +1,16 @@
+{
+  "utc": "2027-01-01T23:06:19.768257+00:00",
+  "target": "aarch64",
+  "compiler_sha256": "836017d198edc74ec0f44adf8c0fae488e109e6b135015f5de7e6fa2f6411f7e",
+  "sdk": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/sdk",
+  "sdk_config_sha256": "4a31c6bb7bc564e5126da3e88af1bcb577169e03ad39e0865a904de696de1f03",
+  "observer_sha256": "1afdc32b6f4a7d6dd68aa2bae08fa6fd84af40b1ac5b56493b4c3aff4c8fa473",
+  "upstream_jitprobe_sha256": "0a361c79a97c9897f9d71dd236585c73f2b365729fa577d741cda0906a2be77e",
+  "jit_fixture_sha256": "35064060fbdc14ffa8f0bd586c151cc70cfa7c53fb6adde9cd2128627091e940",
+  "jit_fixture_patch_sha256": "af9368db176aa9e3e565a045683aa7bce3cde22132a8ebe6b8f0681fcc482afe",
+  "outputs": {
+    "A2Elastic": "355dfe4f29bdd372352270571c1c94cdf87644b1db1f1267b269ab15c4ad1bdd",
+    "A2JitProbe": "7e9762f622b91f2425087231cf0360662b027e1a13bf90e7e04c3bf5a9e44697"
+  },
+  "elapsed_since_first_compile_seconds": 1.4178709983825684
+}

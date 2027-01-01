@@ -1,0 +1,20 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "006-x86_64-volume",
+  "timestamp_utc": "2027-01-01T23:07:25.564126+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-native-elastic-primitives/scripts/prepare.py",
+    "x86_64",
+    "volume"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "exit_code": 0,
+  "elapsed_ns": 3933012094,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nCOMMAND [\"cp\", \"--reflink=auto\", \"--sparse=always\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/references/pc-k0-prepared.img\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared.img\"]\nCOMMAND [\"mcopy\", \"-oQ\", \"-i\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared.img@@1M\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/C/A2Elastic\", \"::/C/\"]\nCOMMAND [\"mcopy\", \"-oQ\", \"-i\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared.img@@1M\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/C/A2JitProbe\", \"::/C/\"]\nCOMMAND [\"mcopy\", \"-oQ\", \"-i\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared.img@@1M\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Libs/m68kjit.library\", \"::/Libs/\"]\nCOMMAND [\"mcopy\", \"-oQ\", \"-i\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared.img@@1M\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/Startup-Sequence\", \"::/S/Startup-Sequence\"]\n{\n  \"utc\": \"2027-01-01T23:07:28.859076+00:00\",\n  \"target\": \"x86_64\",\n  \"input_base_sha256\": \"2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596\",\n  \"prepared_sha256\": \"0dbc4021234027872bb32c1f49915198d5878d9fbe14e120a6426205c0025f94\",\n  \"startup_sha256\": \"7497e53c26bb685d8080b41f2e64f2c759b3488f5287361817fea10c0ae79508\",\n  \"jit_library\": \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Libs/m68kjit.library\",\n  \"jit_library_sha256\": \"5f8454ae940feef93faa50474c4b896990b3296b00f4fdeca36ec09749a23c0c\",\n  \"client_sha256\": {\n    \"A2Elastic\": \"392235fe5adc08734801d2231ad47b052028faf766e0a562ce321693a255af4a\",\n    \"A2JitProbe\": \"9d65e17ab7bba8ba021ec3720ab2bd8432262820f4ce7ca5b54731896b49fe88\"\n  },\n  \"startup\": \"FailAt 21\\nStack 262144\\nMakeDir RAM:T\\nAssign T: RAM:T\\nMakeDir RAM:ENV\\nAssign ENV: RAM:ENV\\nC:A2Elastic 5\\nIf WARN\\n C:A2Elastic done\\n Quit 20\\nEndIf\\nC:A2Elastic 30\\nIf WARN\\n C:A2Elastic done\\n Quit 20\\nEndIf\\nC:A2JitProbe\\nC:A2Elastic done\\n\"\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "002-aarch64-clients",
+  "timestamp_utc": "2027-01-01T23:06:18.268559+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-native-elastic-primitives/scripts/prepare.py",
+    "aarch64",
+    "clients"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 150,
+  "exit_code": 0,
+  "elapsed_ns": 1571676815,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-aarch64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nCOMMAND [\"$HOME/aros-sdk/raspi-aarch64/2026-12-24-8ccf1f6826-gcc16.2/crosstools/aarch64-aros-gcc\", \"--sysroot=$HOME/emu68k-memory/.work/a2-native-aarch64-codex/sdk\", \"-O2\", \"-mcmodel=large\", \"-static\", \"$HOME/emu68k-memory/results/A2/2027-01-01-native-elastic-primitives/scripts/elastic_probe.c\", \"-o\", \"$HOME/emu68k-memory/.work/a2-native-aarch64-codex/elastic-primitives/C/A2Elastic\"]\nCOMMAND [\"$HOME/aros-sdk/raspi-aarch64/2026-12-24-8ccf1f6826-gcc16.2/crosstools/aarch64-aros-gcc\", \"--sysroot=$HOME/emu68k-memory/.work/a2-native-aarch64-codex/sdk\", \"-O2\", \"-mcmodel=large\", \"-static\", \"-I$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu\", \"$HOME/emu68k-memory/.work/a2-native-aarch64-codex/elastic-primitives/jitprobe-serial.c\", \"-o\", \"$HOME/emu68k-memory/.work/a2-native-aarch64-codex/elastic-primitives/C/A2JitProbe\"]\n{\n  \"utc\": \"2027-01-01T23:06:19.768257+00:00\",\n  \"target\": \"aarch64\",\n  \"compiler_sha256\": \"836017d198edc74ec0f44adf8c0fae488e109e6b135015f5de7e6fa2f6411f7e\",\n  \"sdk\": \"$HOME/emu68k-memory/.work/a2-native-aarch64-codex/sdk\",\n  \"sdk_config_sha256\": \"4a31c6bb7bc564e5126da3e88af1bcb577169e03ad39e0865a904de696de1f03\",\n  \"observer_sha256\": \"1afdc32b6f4a7d6dd68aa2bae08fa6fd84af40b1ac5b56493b4c3aff4c8fa473\",\n  \"upstream_jitprobe_sha256\": \"0a361c79a97c9897f9d71dd236585c73f2b365729fa577d741cda0906a2be77e\",\n  \"jit_fixture_sha256\": \"35064060fbdc14ffa8f0bd586c151cc70cfa7c53fb6adde9cd2128627091e940\",\n  \"jit_fixture_patch_sha256\": \"af9368db176aa9e3e565a045683aa7bce3cde22132a8ebe6b8f0681fcc482afe\",\n  \"outputs\": {\n    \"A2Elastic\": \"355dfe4f29bdd372352270571c1c94cdf87644b1db1f1267b269ab15c4ad1bdd\",\n    \"A2JitProbe\": \"7e9762f622b91f2425087231cf0360662b027e1a13bf90e7e04c3bf5a9e44697\"\n  },\n  \"elapsed_since_first_compile_seconds\": 1.4178709983825684\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

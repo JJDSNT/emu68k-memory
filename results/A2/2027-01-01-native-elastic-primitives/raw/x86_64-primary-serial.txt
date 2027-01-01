@@ -1,0 +1,527 @@
+0000000000000000 0x0000000000000000 | 000 | AROS64 - The AROS Research OS
+0000000000000000 0x0000000000000000 | 000 | 64-bit SMP build. Compiled Jan  1 2027
+000000001bd9b129 0x0000000000000000 | 000 | ACPI: RSDP 0x00000000000F5290 000014 (v00 BOCHS )
+000000001c7977da 0x0000000000000000 | 000 | ACPI: RSDT 0x000000000FFE1CA7 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+000000001ce8c2b6 0x0000000000000000 | 000 | ACPI: FACP 0x000000000FFE1B53 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+000000001d5e8dc8 0x0000000000000000 | 000 | ACPI: DSDT 0x000000000FFE0040 001B13 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+000000001d999bc3 0x0000000000000000 | 000 | ACPI: FACS 0x000000000FFE0000 000040
+000000001ebb30f5 0x0000000000000000 | 000 | ACPI: APIC 0x000000000FFE1BC7 000080 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+000000001f03c270 0x0000000000000000 | 000 | ACPI: HPET 0x000000000FFE1C47 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+000000001f34fa2a 0x0000000000000000 | 000 | ACPI: WAET 0x000000000FFE1C7F 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+000000001fce91a6 0x0000000000000000 | 000 | [HPET] 2 units total
+00000000306b17bd 0x00000001003c0aa0 | 000 | ACPI: 1 ACPI AML tables successfully acquired and loaded
+0000000032da9e56 0x000000010039edf0 | 000 | [Kernel:ACPI-IOAPIC] Registering IO-APIC #1 [ID=000] @ 00000000fec00000 [GSI = 0]
+000000003307ede1 0x000000010039edf0 | 000 | [Kernel:ACPI] System Total APICs: 2, 2 usable
+0000000035ffb33f 0x000000010039edf0 | 000 | [Kernel:APIC-IA32] MSI Interrupts Allocatable
+00000000360b8d90 0x000000010039edf0 | 000 | [Kernel:APIC-IA32]     start = 16
+000000003614aac4 0x000000010039edf0 | 000 | [Kernel:APIC-IA32]     total = 198
+000000004ec41729 0x00000001003c1540 | 001 | [Kernel:APIC-IA32.001] core_APIC_Calibrate: TSC freq inherited from BSP (1904618 kHz) [hypervisor]
+000000004efd541c 0x00000001003c1540 | 001 | [Kernel:APIC-IA32.001] core_APIC_Calibrate: LAPIC timer freq inherited from BSP (1001469380 Hz) [hypervisor]
+0000000052c893ce 0x000000010039edf0 | 000 | [PCIPC:Driver] PCIPC_InitClass: No ACPI MCFG table
+000000008f5d8227 0x000000010039edf0 | 000 | [Timer] clock: PIT (no invariant TSC)
+000000009668b8c9 0x000000010039edf0 | 000 | [HW] HW__HW__AddDriver: Failed to instantiate Driver Object
+00000000b0e9e59e 0x0000000001048470 | 000 | [HW] HW__HW__AddDriver: Failed to instantiate Driver Object
+00000000b8044150 0x000000000109bed0 | 000 | A2_ELASTIC_BEGIN repeats=5 cpus=2 hz=1193180 pointer_bytes=8 window_ownership=PHYSICALLY_CHARGED
+00000000b819c61f 0x000000000109bed0 | 000 | E_ARCH target=x86_64 control_read=1 cr4=00000000000406a0 active_va_bits=48
+00000000b82c2249 0x000000000109bed0 | 000 | E_FLAG stage=5 virtual=0 size=65536 allocated=1 charge=65536 free_before=792178880 free_after=792178880 low_before=261851824 low_after=261851824 bytes=1 verdict=PASS
+00000000b83c9307 0x000000000109bed0 | 000 | E_FLAG stage=5 virtual=1 size=65536 allocated=1 charge=65536 free_before=792178880 free_after=792178880 low_before=261851824 low_after=261851824 bytes=1 verdict=PASS
+00000000b8504996 0x000000000109bed0 | 000 | E_4G stage=5 request_bytes=4294967296 native_total=804741169 returned=0 charge=0 recovery=1 reservation_verdict=UNAVAILABLE_IN_ALLOC_MEM_FLAG_PATH
+00000000b8f68f0e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=before free=792178880 low=261851824
+00000000b8fff15c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=window free=792154304 low=261851824
+00000000b90e27ee 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=warm free=792146112 low=261851824
+00000000b9175330 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=donors free=792121536 low=261851824
+00000000b91f8b1f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=mapped_a free=792121536 low=261851824
+00000000b926c958 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=mapped_b free=792121536 low=261851824
+00000000b92e05da 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=unmapped_b free=792121536 low=261851824
+00000000b935e75b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=freed_b free=792133824 low=261851824
+00000000b93d8116 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=new_b free=792121536 low=261851824
+00000000b94536bb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=rebacked free=792121536 low=261851824
+00000000b94c8da1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=restored free=792121536 low=261851824
+00000000b953cc31 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=0 phase=end free=792170688 low=261851824
+00000000b95e8681 0x000000000109bed0 | 000 | E_RESULT stage=5 rep=0 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=8192 final_retained=8192 map_ticks=485 unmap_ticks=641 reback_ticks=191 verdict=PASS
+00000000b9bf0af8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=before free=792170688 low=261851824
+00000000b9cea70e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=window free=792146112 low=261851824
+00000000b9de2988 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=warm free=792146112 low=261851824
+00000000b9eb6371 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=donors free=792121536 low=261851824
+00000000b9f95d83 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=mapped_a free=792121536 low=261851824
+00000000ba072d61 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=mapped_b free=792121536 low=261851824
+00000000ba148f46 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=unmapped_b free=792121536 low=261851824
+00000000ba258ba6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=freed_b free=792133824 low=261851824
+00000000ba38609d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=new_b free=792121536 low=261851824
+00000000ba4195e0 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=rebacked free=792121536 low=261851824
+00000000ba496f39 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=restored free=792121536 low=261851824
+00000000ba50e676 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=1 phase=end free=792170688 low=261851824
+00000000ba58c4f9 0x000000000109bed0 | 000 | E_RESULT stage=5 rep=1 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=648 unmap_ticks=298 reback_ticks=313 verdict=PASS
+00000000baa4cefb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=before free=792170688 low=261851824
+00000000baad27f9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=window free=792146112 low=261851824
+00000000bab41e5a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=warm free=792146112 low=261851824
+00000000babb8605 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=donors free=792121536 low=261851824
+00000000bac58cd4 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=mapped_a free=792121536 low=261851824
+00000000baccab2d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=mapped_b free=792121536 low=261851824
+00000000bad3bcc2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=unmapped_b free=792121536 low=261851824
+00000000badae2aa 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=freed_b free=792133824 low=261851824
+00000000bae1de64 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=new_b free=792121536 low=261851824
+00000000bae8be60 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=rebacked free=792121536 low=261851824
+00000000baf0506c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=restored free=792121536 low=261851824
+00000000baf775e1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=2 phase=end free=792170688 low=261851824
+00000000bb01cadd 0x000000000109bed0 | 000 | E_RESULT stage=5 rep=2 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=516 unmap_ticks=211 reback_ticks=201 verdict=PASS
+00000000bb67698f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=before free=792170688 low=261851824
+00000000bb704bcb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=window free=792146112 low=261851824
+00000000bb775291 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=warm free=792146112 low=261851824
+00000000bb7e2716 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=donors free=792121536 low=261851824
+00000000bb85b6aa 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=mapped_a free=792121536 low=261851824
+00000000bb8cde76 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=mapped_b free=792121536 low=261851824
+00000000bb93ef9e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=unmapped_b free=792121536 low=261851824
+00000000bb9b1fb2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=freed_b free=792133824 low=261851824
+00000000bba21be1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=new_b free=792121536 low=261851824
+00000000bbad2465 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=rebacked free=792121536 low=261851824
+00000000bbb43cf0 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=restored free=792121536 low=261851824
+00000000bbbb47ae 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=3 phase=end free=792170688 low=261851824
+00000000bbc37497 0x000000000109bed0 | 000 | E_RESULT stage=5 rep=3 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=475 unmap_ticks=233 reback_ticks=221 verdict=PASS
+00000000bc056fa3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=before free=792170688 low=261851824
+00000000bc0d9081 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=window free=792146112 low=261851824
+00000000bc1485c5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=warm free=792146112 low=261851824
+00000000bc1e7309 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=donors free=792121536 low=261851824
+00000000bc25d9d3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=mapped_a free=792121536 low=261851824
+00000000bc2cd4d3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=mapped_b free=792121536 low=261851824
+00000000bc33dc43 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=unmapped_b free=792121536 low=261851824
+00000000bc3afd62 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=freed_b free=792133824 low=261851824
+00000000bc41ee65 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=new_b free=792121536 low=261851824
+00000000bc49c7c3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=rebacked free=792121536 low=261851824
+00000000bc50ca99 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=restored free=792121536 low=261851824
+00000000bc5869bb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=5 rep=4 phase=end free=792170688 low=261851824
+00000000bc60cce7 0x000000000109bed0 | 000 | E_RESULT stage=5 rep=4 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=445 unmap_ticks=213 reback_ticks=199 verdict=PASS
+00000000bc8135b5 0x000000000109bed0 | 000 | A2_ELASTIC_COMPLETE repeats=5 verdict=PASS sparse_reservation=NOT_RUN
+00000000bdd6cb61 0x000000000109bed0 | 000 | A2_ELASTIC_BEGIN repeats=30 cpus=2 hz=1193180 pointer_bytes=8 window_ownership=PHYSICALLY_CHARGED
+00000000bdf4f918 0x000000000109bed0 | 000 | E_ARCH target=x86_64 control_read=1 cr4=00000000000406a0 active_va_bits=48
+00000000be0aa87e 0x000000000109bed0 | 000 | E_FLAG stage=30 virtual=0 size=65536 allocated=1 charge=65536 free_before=792170688 free_after=792170688 low_before=261851824 low_after=261851824 bytes=1 verdict=PASS
+00000000be19eff3 0x000000000109bed0 | 000 | E_FLAG stage=30 virtual=1 size=65536 allocated=1 charge=65536 free_before=792170688 free_after=792170688 low_before=261851824 low_after=261851824 bytes=1 verdict=PASS
+00000000be293593 0x000000000109bed0 | 000 | E_4G stage=30 request_bytes=4294967296 native_total=804741169 returned=0 charge=0 recovery=1 reservation_verdict=UNAVAILABLE_IN_ALLOC_MEM_FLAG_PATH
+00000000be9a6548 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=before free=792170688 low=261851824
+00000000bea299d7 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=window free=792146112 low=261851824
+00000000bead300a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=warm free=792146112 low=261851824
+00000000bebae3b7 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=donors free=792121536 low=261851824
+00000000bec1c45b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=mapped_a free=792121536 low=261851824
+00000000bec8a957 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=mapped_b free=792121536 low=261851824
+00000000bed979ab 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=unmapped_b free=792121536 low=261851824
+00000000bee43932 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=freed_b free=792133824 low=261851824
+00000000beeb2d3a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=new_b free=792121536 low=261851824
+00000000bef1e741 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=rebacked free=792121536 low=261851824
+00000000bf032b05 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=restored free=792121536 low=261851824
+00000000bf0d98a9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=0 phase=end free=792170688 low=261851824
+00000000bf182bb9 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=0 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=560 unmap_ticks=380 reback_ticks=263 verdict=PASS
+00000000bf7e1d3e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=before free=792170688 low=261851824
+00000000bf8e2cde 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=window free=792146112 low=261851824
+00000000bf99bc1d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=warm free=792146112 low=261851824
+00000000bfa087ad 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=donors free=792121536 low=261851824
+00000000bfa759fb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=mapped_a free=792121536 low=261851824
+00000000bfb476c2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=mapped_b free=792121536 low=261851824
+00000000bfbf2b1f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=unmapped_b free=792121536 low=261851824
+00000000bfc6ab21 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=freed_b free=792133824 low=261851824
+00000000bfcdfabb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=new_b free=792121536 low=261851824
+00000000bfdb84b1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=rebacked free=792121536 low=261851824
+00000000bfe85946 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=restored free=792121536 low=261851824
+00000000bfef5941 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=1 phase=end free=792170688 low=261851824
+00000000bff6c18a 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=1 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=534 unmap_ticks=726 reback_ticks=244 verdict=PASS
+00000000c052eb27 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=before free=792170688 low=261851824
+00000000c05b2906 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=window free=792146112 low=261851824
+00000000c067ef75 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=warm free=792146112 low=261851824
+00000000c0735153 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=donors free=792121536 low=261851824
+00000000c07ae69e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=mapped_a free=792121536 low=261851824
+00000000c081ddc0 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=mapped_b free=792121536 low=261851824
+00000000c08f01c4 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=unmapped_b free=792121536 low=261851824
+00000000c096350b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=freed_b free=792133824 low=261851824
+00000000c09d1888 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=new_b free=792121536 low=261851824
+00000000c0aa8b0c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=rebacked free=792121536 low=261851824
+00000000c0bd4f22 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=restored free=792121536 low=261851824
+00000000c0c4fbaf 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=2 phase=end free=792170688 low=261851824
+00000000c0cc829c 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=2 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=453 unmap_ticks=692 reback_ticks=332 verdict=PASS
+00000000c12a4a56 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=before free=792170688 low=261851824
+00000000c135c458 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=window free=792146112 low=261851824
+00000000c1480cf9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=warm free=792146112 low=261851824
+00000000c1501c9e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=donors free=792121536 low=261851824
+00000000c170fb26 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=mapped_a free=792121536 low=261851824
+00000000c17d4b46 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=mapped_b free=792121536 low=261851824
+00000000c18d4e15 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=unmapped_b free=792121536 low=261851824
+00000000c19ab1d1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=freed_b free=792133824 low=261851824
+00000000c1a1f58b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=new_b free=792121536 low=261851824
+00000000c1b59e77 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=rebacked free=792121536 low=261851824
+00000000c1c41804 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=restored free=792121536 low=261851824
+00000000c1d66a2c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=3 phase=end free=792170688 low=261851824
+00000000c1e0f21f 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=3 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=227 unmap_ticks=260 reback_ticks=431 verdict=PASS
+00000000c261c61d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=before free=792170688 low=261851824
+00000000c26caf78 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=window free=792146112 low=261851824
+00000000c2812905 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=warm free=792146112 low=261851824
+00000000c2883a59 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=donors free=792121536 low=261851824
+00000000c28ff56c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=mapped_a free=792121536 low=261851824
+00000000c29dad48 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=mapped_b free=792121536 low=261851824
+00000000c2a92325 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=unmapped_b free=792121536 low=261851824
+00000000c2b15a1e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=freed_b free=792133824 low=261851824
+00000000c2c11f10 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=new_b free=792121536 low=261851824
+00000000c2c82c64 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=rebacked free=792121536 low=261851824
+00000000c2d336bc 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=restored free=792121536 low=261851824
+00000000c2e1d8df 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=4 phase=end free=792170688 low=261851824
+00000000c2f0eca2 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=4 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=447 unmap_ticks=232 reback_ticks=359 verdict=PASS
+00000000c36e5e0f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=before free=792170688 low=261851824
+00000000c37a23e1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=window free=792146112 low=261851824
+00000000c381ca3d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=warm free=792146112 low=261851824
+00000000c388c09d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=donors free=792121536 low=261851824
+00000000c395b297 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=mapped_a free=792121536 low=261851824
+00000000c3a0fe1b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=mapped_b free=792121536 low=261851824
+00000000c3a91b62 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=unmapped_b free=792121536 low=261851824
+00000000c3b95248 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=freed_b free=792133824 low=261851824
+00000000c3c0d4d6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=new_b free=792121536 low=261851824
+00000000c3cbbb90 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=rebacked free=792121536 low=261851824
+00000000c3ddd3f2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=restored free=792121536 low=261851824
+00000000c3e5e8dc 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=5 phase=end free=792170688 low=261851824
+00000000c3f325f3 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=5 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=639 unmap_ticks=295 reback_ticks=307 verdict=PASS
+00000000c4862ba6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=before free=792170688 low=261851824
+00000000c49368e2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=window free=792146112 low=261851824
+00000000c4a2782a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=warm free=792146112 low=261851824
+00000000c4aa1934 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=donors free=792121536 low=261851824
+00000000c4b0edc1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=mapped_a free=792121536 low=261851824
+00000000c4c1be13 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=mapped_b free=792121536 low=261851824
+00000000c4cf0eed 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=unmapped_b free=792121536 low=261851824
+00000000c4f662c3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=freed_b free=792133824 low=261851824
+00000000c5023069 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=new_b free=792121536 low=261851824
+00000000c5117e41 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=rebacked free=792121536 low=261851824
+00000000c51eaf7a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=restored free=792121536 low=261851824
+00000000c5280cbe 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=6 phase=end free=792170688 low=261851824
+00000000c5374f55 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=6 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=759 unmap_ticks=1753 reback_ticks=685 verdict=PASS
+00000000c5936d8a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=before free=792170688 low=261851824
+00000000c5a59d3b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=window free=792146112 low=261851824
+00000000c5b43257 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=warm free=792146112 low=261851824
+00000000c5c3be22 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=donors free=792121536 low=261851824
+00000000c5ccd5f8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=mapped_a free=792121536 low=261851824
+00000000c5dbbdd2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=mapped_b free=792121536 low=261851824
+00000000c5f02345 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=unmapped_b free=792121536 low=261851824
+00000000c5f9ea08 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=freed_b free=792133824 low=261851824
+00000000c60de6d3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=new_b free=792121536 low=261851824
+00000000c61ad6ae 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=rebacked free=792121536 low=261851824
+00000000c622b5f8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=restored free=792121536 low=261851824
+00000000c6347344 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=7 phase=end free=792170688 low=261851824
+00000000c63c086d 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=7 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=475 unmap_ticks=274 reback_ticks=361 verdict=PASS
+00000000c68751da 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=before free=792170688 low=261851824
+00000000c697bd8c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=window free=792146112 low=261851824
+00000000c6a2849a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=warm free=792146112 low=261851824
+00000000c6aab812 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=donors free=792121536 low=261851824
+00000000c6b1fea0 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=mapped_a free=792121536 low=261851824
+00000000c6c71717 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=mapped_b free=792121536 low=261851824
+00000000c6ce9d20 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=unmapped_b free=792121536 low=261851824
+00000000c6d65374 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=freed_b free=792133824 low=261851824
+00000000c6e58e84 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=new_b free=792121536 low=261851824
+00000000c6f162a3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=rebacked free=792121536 low=261851824
+00000000c70051ea 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=restored free=792121536 low=261851824
+00000000c70878b3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=8 phase=end free=792170688 low=261851824
+00000000c711ba9c 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=8 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=345 unmap_ticks=212 reback_ticks=128 verdict=PASS
+00000000c76f412a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=before free=792170688 low=261851824
+00000000c77a474b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=window free=792146112 low=261851824
+00000000c78c5e23 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=warm free=792146112 low=261851824
+00000000c7946dad 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=donors free=792121536 low=261851824
+00000000c79c7880 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=mapped_a free=792121536 low=261851824
+00000000c7a49d27 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=mapped_b free=792121536 low=261851824
+00000000c7b70cab 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=unmapped_b free=792121536 low=261851824
+00000000c7be4d11 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=freed_b free=792133824 low=261851824
+00000000c7c546d7 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=new_b free=792121536 low=261851824
+00000000c7cc1f9d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=rebacked free=792121536 low=261851824
+00000000c7dbc0db 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=restored free=792121536 low=261851824
+00000000c7e718f2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=9 phase=end free=792170688 low=261851824
+00000000c7f06742 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=9 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=515 unmap_ticks=236 reback_ticks=640 verdict=PASS
+00000000c82e7f8b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=before free=792170688 low=261851824
+00000000c845dacd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=window free=792146112 low=261851824
+00000000c84cd80b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=warm free=792146112 low=261851824
+00000000c854b385 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=donors free=792121536 low=261851824
+00000000c868b991 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=mapped_a free=792121536 low=261851824
+00000000c870e0ba 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=mapped_b free=792121536 low=261851824
+00000000c878e499 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=unmapped_b free=792121536 low=261851824
+00000000c88863ef 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=freed_b free=792133824 low=261851824
+00000000c8946d14 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=new_b free=792121536 low=261851824
+00000000c89d5ba2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=rebacked free=792121536 low=261851824
+00000000c8aaaf7d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=restored free=792121536 low=261851824
+00000000c8b39480 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=10 phase=end free=792170688 low=261851824
+00000000c8bd9eaf 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=10 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=273 unmap_ticks=130 reback_ticks=133 verdict=PASS
+00000000c9154df9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=before free=792170688 low=261851824
+00000000c91e0a36 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=window free=792146112 low=261851824
+00000000c925144d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=warm free=792146112 low=261851824
+00000000c932464a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=donors free=792121536 low=261851824
+00000000c93ccdff 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=mapped_a free=792121536 low=261851824
+00000000c9479ff8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=mapped_b free=792121536 low=261851824
+00000000c95a2919 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=unmapped_b free=792121536 low=261851824
+00000000c9686a24 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=freed_b free=792133824 low=261851824
+00000000c96f86b1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=new_b free=792121536 low=261851824
+00000000c97c82bc 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=rebacked free=792121536 low=261851824
+00000000c984af8f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=restored free=792121536 low=261851824
+00000000c98fb6c1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=11 phase=end free=792170688 low=261851824
+00000000c9a059d5 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=11 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=270 unmap_ticks=135 reback_ticks=200 verdict=PASS
+00000000ca2757f6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=before free=792170688 low=261851824
+00000000ca38ce0f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=window free=792146112 low=261851824
+00000000ca460026 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=warm free=792146112 low=261851824
+00000000ca4deaf3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=donors free=792121536 low=261851824
+00000000ca5a2708 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=mapped_a free=792121536 low=261851824
+00000000ca620902 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=mapped_b free=792121536 low=261851824
+00000000ca6fcbf6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=unmapped_b free=792121536 low=261851824
+00000000ca809f74 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=freed_b free=792133824 low=261851824
+00000000ca8b02aa 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=new_b free=792121536 low=261851824
+00000000ca9ec848 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=rebacked free=792121536 low=261851824
+00000000caa6ba91 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=restored free=792121536 low=261851824
+00000000caae16c8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=12 phase=end free=792170688 low=261851824
+00000000cabc78c8 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=12 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=1171 unmap_ticks=277 reback_ticks=251 verdict=PASS
+00000000cb308100 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=before free=792170688 low=261851824
+00000000cb3da761 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=window free=792146112 low=261851824
+00000000cb44cc25 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=warm free=792146112 low=261851824
+00000000cb51a232 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=donors free=792121536 low=261851824
+00000000cb5a612e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=mapped_a free=792121536 low=261851824
+00000000cb715928 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=mapped_b free=792121536 low=261851824
+00000000cb7a4163 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=unmapped_b free=792121536 low=261851824
+00000000cb8732f7 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=freed_b free=792133824 low=261851824
+00000000cb981121 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=new_b free=792121536 low=261851824
+00000000cba00901 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=rebacked free=792121536 low=261851824
+00000000cba80095 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=restored free=792121536 low=261851824
+00000000cbb91635 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=13 phase=end free=792170688 low=261851824
+00000000cbc6e59e 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=13 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=1074 unmap_ticks=438 reback_ticks=240 verdict=PASS
+00000000cc11e984 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=before free=792170688 low=261851824
+00000000cc1c9e60 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=window free=792146112 low=261851824
+00000000cc29dc7a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=warm free=792146112 low=261851824
+00000000cc360a4e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=donors free=792121536 low=261851824
+00000000cc3d4b4e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=mapped_a free=792121536 low=261851824
+00000000cc4aa514 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=mapped_b free=792121536 low=261851824
+00000000cc52d065 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=unmapped_b free=792121536 low=261851824
+00000000cc5ea8c5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=freed_b free=792133824 low=261851824
+00000000cc731d31 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=new_b free=792121536 low=261851824
+00000000cc7aa692 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=rebacked free=792121536 low=261851824
+00000000cc89deb6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=restored free=792121536 low=261851824
+00000000cc9815f3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=14 phase=end free=792170688 low=261851824
+00000000cc9fe50b 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=14 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=430 unmap_ticks=169 reback_ticks=160 verdict=PASS
+00000000ccf4d415 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=before free=792170688 low=261851824
+00000000ccfd3297 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=window free=792146112 low=261851824
+00000000cd04fbf5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=warm free=792146112 low=261851824
+00000000cd0f1169 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=donors free=792121536 low=261851824
+00000000cd1c2593 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=mapped_a free=792121536 low=261851824
+00000000cd24417c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=mapped_b free=792121536 low=261851824
+00000000cd2c8731 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=unmapped_b free=792121536 low=261851824
+00000000cd4185f2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=freed_b free=792133824 low=261851824
+00000000cd48dc0f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=new_b free=792121536 low=261851824
+00000000cd503a79 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=rebacked free=792121536 low=261851824
+00000000cd644fda 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=restored free=792121536 low=261851824
+00000000cd6bb8a6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=15 phase=end free=792170688 low=261851824
+00000000cd738e44 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=15 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=370 unmap_ticks=233 reback_ticks=298 verdict=PASS
+00000000cdd7cce2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=before free=792170688 low=261851824
+00000000cde8fc42 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=window free=792146112 low=261851824
+00000000cdf4f159 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=warm free=792146112 low=261851824
+00000000ce002fbf 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=donors free=792121536 low=261851824
+00000000ce15be72 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=mapped_a free=792121536 low=261851824
+00000000ce2861cc 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=mapped_b free=792121536 low=261851824
+00000000ce3e58cf 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=unmapped_b free=792121536 low=261851824
+00000000ce499f19 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=freed_b free=792133824 low=261851824
+00000000ce689ec6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=new_b free=792121536 low=261851824
+00000000ce737752 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=rebacked free=792121536 low=261851824
+00000000ce844be6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=restored free=792121536 low=261851824
+00000000ce9196d1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=16 phase=end free=792170688 low=261851824
+00000000cea46f97 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=16 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=544 unmap_ticks=203 reback_ticks=976 verdict=PASS
+00000000cf1d8106 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=before free=792170688 low=261851824
+00000000cf35ff24 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=window free=792146112 low=261851824
+00000000cf3e1cc8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=warm free=792146112 low=261851824
+00000000cf45e8c0 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=donors free=792121536 low=261851824
+00000000cf4e9c5b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=mapped_a free=792121536 low=261851824
+00000000cf5ce7cd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=mapped_b free=792121536 low=261851824
+00000000cf64be58 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=unmapped_b free=792121536 low=261851824
+00000000cf6bdd34 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=freed_b free=792133824 low=261851824
+00000000cf77ff11 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=new_b free=792121536 low=261851824
+00000000cf81f83c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=rebacked free=792121536 low=261851824
+00000000cf89858f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=restored free=792121536 low=261851824
+00000000cf914e77 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=17 phase=end free=792170688 low=261851824
+00000000cfa083fc 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=17 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=412 unmap_ticks=419 reback_ticks=378 verdict=PASS
+00000000cffe241f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=before free=792170688 low=261851824
+00000000d011f3c5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=window free=792146112 low=261851824
+00000000d01a485e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=warm free=792146112 low=261851824
+00000000d022585d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=donors free=792121536 low=261851824
+00000000d03bf8d6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=mapped_a free=792121536 low=261851824
+00000000d045c49f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=mapped_b free=792121536 low=261851824
+00000000d0537fbe 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=unmapped_b free=792121536 low=261851824
+00000000d05f07d3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=freed_b free=792133824 low=261851824
+00000000d067611f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=new_b free=792121536 low=261851824
+00000000d0775dad 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=rebacked free=792121536 low=261851824
+00000000d08885b8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=restored free=792121536 low=261851824
+00000000d08fd80b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=18 phase=end free=792170688 low=261851824
+00000000d0a177b8 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=18 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=733 unmap_ticks=339 reback_ticks=255 verdict=PASS
+00000000d109c7f3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=before free=792170688 low=261851824
+00000000d12266ef 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=window free=792146112 low=261851824
+00000000d12cf202 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=warm free=792146112 low=261851824
+00000000d13bfc02 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=donors free=792121536 low=261851824
+00000000d148866e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=mapped_a free=792121536 low=261851824
+00000000d150f1bc 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=mapped_b free=792121536 low=261851824
+00000000d161c734 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=unmapped_b free=792121536 low=261851824
+00000000d17226bb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=freed_b free=792133824 low=261851824
+00000000d1799c2a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=new_b free=792121536 low=261851824
+00000000d18ab0dd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=rebacked free=792121536 low=261851824
+00000000d1946e11 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=restored free=792121536 low=261851824
+00000000d19c93e9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=19 phase=end free=792170688 low=261851824
+00000000d1aa1d50 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=19 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=565 unmap_ticks=241 reback_ticks=201 verdict=PASS
+00000000d211833d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=before free=792170688 low=261851824
+00000000d229357e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=window free=792146112 low=261851824
+00000000d23341a9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=warm free=792146112 low=261851824
+00000000d24379ce 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=donors free=792121536 low=261851824
+00000000d257d5c1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=mapped_a free=792121536 low=261851824
+00000000d26b40fb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=mapped_b free=792121536 low=261851824
+00000000d272e108 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=unmapped_b free=792121536 low=261851824
+00000000d27d4a22 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=freed_b free=792133824 low=261851824
+00000000d28c1901 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=new_b free=792121536 low=261851824
+00000000d29365f6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=rebacked free=792121536 low=261851824
+00000000d29ac3f5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=restored free=792121536 low=261851824
+00000000d2a462f7 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=20 phase=end free=792170688 low=261851824
+00000000d2b090ae 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=20 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=598 unmap_ticks=360 reback_ticks=227 verdict=PASS
+00000000d30af5bd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=before free=792170688 low=261851824
+00000000d318cfe9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=window free=792146112 low=261851824
+00000000d321ae7e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=warm free=792146112 low=261851824
+00000000d32d6a43 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=donors free=792121536 low=261851824
+00000000d33f5922 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=mapped_a free=792121536 low=261851824
+00000000d346d6f5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=mapped_b free=792121536 low=261851824
+00000000d351a84a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=unmapped_b free=792121536 low=261851824
+00000000d35eb09e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=freed_b free=792133824 low=261851824
+00000000d3670cfd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=new_b free=792121536 low=261851824
+00000000d36e5341 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=rebacked free=792121536 low=261851824
+00000000d37a55ec 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=restored free=792121536 low=261851824
+00000000d3874725 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=21 phase=end free=792170688 low=261851824
+00000000d38f4f53 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=21 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=377 unmap_ticks=136 reback_ticks=132 verdict=PASS
+00000000d3fd8d0b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=before free=792170688 low=261851824
+00000000d40a5d19 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=window free=792146112 low=261851824
+00000000d411c65a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=warm free=792146112 low=261851824
+00000000d419e217 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=donors free=792121536 low=261851824
+00000000d43219a1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=mapped_a free=792121536 low=261851824
+00000000d439b775 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=mapped_b free=792121536 low=261851824
+00000000d441345d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=unmapped_b free=792121536 low=261851824
+00000000d458ef46 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=freed_b free=792133824 low=261851824
+00000000d461102f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=new_b free=792121536 low=261851824
+00000000d4721ce3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=rebacked free=792121536 low=261851824
+00000000d480272b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=restored free=792121536 low=261851824
+00000000d487c22c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=22 phase=end free=792170688 low=261851824
+00000000d491c485 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=22 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=491 unmap_ticks=368 reback_ticks=580 verdict=PASS
+00000000d4f99faa 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=before free=792170688 low=261851824
+00000000d5068743 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=window free=792146112 low=261851824
+00000000d5163150 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=warm free=792146112 low=261851824
+00000000d51f5952 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=donors free=792121536 low=261851824
+00000000d52d7501 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=mapped_a free=792121536 low=261851824
+00000000d535018e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=mapped_b free=792121536 low=261851824
+00000000d54bad11 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=unmapped_b free=792121536 low=261851824
+00000000d5532d7c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=freed_b free=792133824 low=261851824
+00000000d55a5570 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=new_b free=792121536 low=261851824
+00000000d5615f0f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=rebacked free=792121536 low=261851824
+00000000d5767643 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=restored free=792121536 low=261851824
+00000000d583a58e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=23 phase=end free=792170688 low=261851824
+00000000d592ecda 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=23 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=610 unmap_ticks=220 reback_ticks=227 verdict=PASS
+00000000d5fe70a8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=before free=792170688 low=261851824
+00000000d6220a62 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=window free=792146112 low=261851824
+00000000d62efb26 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=warm free=792146112 low=261851824
+00000000d63e048b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=donors free=792121536 low=261851824
+00000000d64b9054 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=mapped_a free=792121536 low=261851824
+00000000d6669a8c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=mapped_b free=792121536 low=261851824
+00000000d6800eb8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=unmapped_b free=792121536 low=261851824
+00000000d6881150 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=freed_b free=792133824 low=261851824
+00000000d68f9205 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=new_b free=792121536 low=261851824
+00000000d69de108 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=rebacked free=792121536 low=261851824
+00000000d6ad6e43 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=restored free=792121536 low=261851824
+00000000d6b6f0ea 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=24 phase=end free=792170688 low=261851824
+00000000d6ca2529 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=24 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=801 unmap_ticks=233 reback_ticks=374 verdict=PASS
+00000000d72e74a3 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=before free=792170688 low=261851824
+00000000d743ae2b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=window free=792146112 low=261851824
+00000000d751b0e7 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=warm free=792146112 low=261851824
+00000000d76183ee 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=donors free=792121536 low=261851824
+00000000d76fb0fa 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=mapped_a free=792121536 low=261851824
+00000000d7771de1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=mapped_b free=792121536 low=261851824
+00000000d77f0508 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=unmapped_b free=792121536 low=261851824
+00000000d78cac95 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=freed_b free=792133824 low=261851824
+00000000d798d089 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=new_b free=792121536 low=261851824
+00000000d7a00f60 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=rebacked free=792121536 low=261851824
+00000000d7b2234b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=restored free=792121536 low=261851824
+00000000d7c4f6e6 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=25 phase=end free=792170688 low=261851824
+00000000d7d803c8 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=25 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=577 unmap_ticks=382 reback_ticks=211 verdict=PASS
+00000000d830af59 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=before free=792170688 low=261851824
+00000000d8bcb3f5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=window free=792146112 low=261851824
+00000000d8c500cf 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=warm free=792146112 low=261851824
+00000000d8ccfb6b 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=donors free=792121536 low=261851824
+00000000d8e0279c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=mapped_a free=792121536 low=261851824
+00000000d8e98211 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=mapped_b free=792121536 low=261851824
+00000000d8f3ce4c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=unmapped_b free=792121536 low=261851824
+00000000d90c641f 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=freed_b free=792133824 low=261851824
+00000000d91475eb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=new_b free=792121536 low=261851824
+00000000d92671de 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=rebacked free=792121536 low=261851824
+00000000d932be38 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=restored free=792121536 low=261851824
+00000000d93b07d8 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=26 phase=end free=792170688 low=261851824
+00000000d954668a 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=26 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=554 unmap_ticks=264 reback_ticks=295 verdict=PASS
+00000000d9cc4211 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=before free=792170688 low=261851824
+00000000d9e54f29 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=window free=792146112 low=261851824
+00000000d9ee197d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=warm free=792146112 low=261851824
+00000000d9f5ee65 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=donors free=792121536 low=261851824
+00000000da0d970c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=mapped_a free=792121536 low=261851824
+00000000da1cd932 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=mapped_b free=792121536 low=261851824
+00000000da31d118 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=unmapped_b free=792121536 low=261851824
+00000000da41c097 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=freed_b free=792133824 low=261851824
+00000000da4fc5bd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=new_b free=792121536 low=261851824
+00000000da6a54e9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=rebacked free=792121536 low=261851824
+00000000da8bec61 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=restored free=792121536 low=261851824
+00000000da9889b1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=27 phase=end free=792170688 low=261851824
+00000000daa943cc 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=27 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=1088 unmap_ticks=141 reback_ticks=248 verdict=PASS
+00000000db24ee50 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=before free=792170688 low=261851824
+00000000db3135ea 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=window free=792146112 low=261851824
+00000000db394e3c 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=warm free=792146112 low=261851824
+00000000db4e0fbd 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=donors free=792121536 low=261851824
+00000000db560f18 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=mapped_a free=792121536 low=261851824
+00000000db6590ba 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=mapped_b free=792121536 low=261851824
+00000000db748a82 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=unmapped_b free=792121536 low=261851824
+00000000db7d885e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=freed_b free=792133824 low=261851824
+00000000db8fa787 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=new_b free=792121536 low=261851824
+00000000db9c4caf 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=rebacked free=792121536 low=261851824
+00000000dba5939e 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=restored free=792121536 low=261851824
+00000000dbb76ead 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=28 phase=end free=792170688 low=261851824
+00000000dbc49cb4 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=28 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=1226 unmap_ticks=288 reback_ticks=270 verdict=PASS
+00000000dc361f7a 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=before free=792170688 low=261851824
+00000000dc404fe5 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=window free=792146112 low=261851824
+00000000dc5345cb 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=warm free=792146112 low=261851824
+00000000dc5a70f9 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=donors free=792121536 low=261851824
+00000000dc61a651 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=mapped_a free=792121536 low=261851824
+00000000dc6feba2 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=mapped_b free=792121536 low=261851824
+00000000dc7d4369 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=unmapped_b free=792121536 low=261851824
+00000000dc84bd24 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=freed_b free=792133824 low=261851824
+00000000dc91ff57 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=new_b free=792121536 low=261851824
+00000000dc99b0c1 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=rebacked free=792121536 low=261851824
+00000000dca71b0d 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=restored free=792121536 low=261851824
+00000000dcafba99 0x000000000109bed0 | 000 | E_SNAPSHOT stage=30 rep=29 phase=end free=792170688 low=261851824
+00000000dcc57a0c 0x000000000109bed0 | 000 | E_RESULT stage=30 rep=29 window=00000001005f8000 phys_a=0000000100600000 phys_b1=0000000100603000 phys_b2=0000000100603000 window_bytes=24576 donor_bytes=12288 gate=1 paired=1 crossed=1 unmapped=1 freed_delta=12288 rebacked=1 stable=1 restored=1 translation=00000001005f8000 translation_matches=0 warm_retained=0 final_retained=0 map_ticks=595 unmap_ticks=125 reback_ticks=250 verdict=PASS
+00000000dcf73833 0x000000000109bed0 | 000 | A2_ELASTIC_COMPLETE repeats=30 verdict=PASS sparse_reservation=NOT_RUN
+00000000e04a381f 0x000000000109bed0 | 000 | ok   m68kjit.library opens
+00000000e0508de9 0x000000000109bed0 | 000 |      version 1.1
+00000000e06619ab 0x000000000109bed0 | 000 | ok   no engine for interface major 2
+00000000e06d7f09 0x000000000109bed0 | 000 | ok   the engine of interface major 1 is there, with sizes, version and capabilities as the interface asks
+00000000e0789675 0x000000000109bed0 | 000 | A2_JIT_SPAN base=0000000100686170 end=0000000100696170 size=65536
+00000000e08d40cf 0x000000000109bed0 | 000 | ok   64 KiB of guest memory
+00000000e092dd58 0x000000000109bed0 | 000 |      m68kjit 1.0 (x86_64 translator), interface 1.2, blocks of at most 64 instructions
+00000000e123ffa9 0x000000000109bed0 | 000 | ok   a domain over that memory
+00000000e140d4ec 0x000000000109bed0 | 000 | ok   a CPU, with its registers as the interface says they start
+00000000e1d3ecc5 0x000000000109bed0 | 000 | ok   moveq and addq give 43 in D0 and the run ends at the A-line opcode, 2 instructions retired
+00000000e1ee1be4 0x000000000109bed0 | 000 |      reason 2, pc 1004, opcode a000, retired 2, D0 43
+00000000e25588da 0x000000000109bed0 | 000 | ok   a DBRA loop of 1000 turns gives 1000 in D0, 2002 instructions retired in one run
+00000000e26686f1 0x000000000109bed0 | 000 |      reason 2, pc 110c, retired 2002, D0 1000
+00000000e291506d 0x000000000109bed0 | 000 | ok   the same loop in runs of 100 instructions: resumed until the A-line opcode, 2002 retired in all
+00000000e2b07969 0x000000000109bed0 | 000 |      resumed 20 times, retired 2002 in all
+00000000e2fc78ca 0x000000000109bed0 | 000 | ok   RTS to an address outside memory ends the run there, with the stack popped
+00000000e312dd38 0x000000000109bed0 | 000 |      reason 3, pc ffdead00, address ffdead00, A7 4004
+00000000e356a14a 0x000000000109bed0 | 000 | ok   a word read in the host range comes from the callback, once
+00000000e35ef76e 0x000000000109bed0 | 000 | ok   a word written in the host range goes to the callback, once, and not to memory
+00000000e3764e75 0x000000000109bed0 | 000 |      reads 1 at 8000, writes 1 at 8002 value 1234
+00000000e3942bc0 0x000000000109bed0 | 000 | ok   ADDI.W to a word in the host range adds its operand to what the callback gave
+00000000e39dc64f 0x000000000109bed0 | 000 |      written 1335
+00000000e3a662d4 0x000000000109bed0 | 000 | ok   code at 2000 gives 1
+00000000e3addfab 0x000000000109bed0 | 000 | ok   invalidate of the changed bytes is accepted
+00000000e3c085ab 0x000000000109bed0 | 000 | ok   after invalidate the changed code gives 2
+00000000e3ec6ce7 0x000000000109bed0 | 000 | ok   a division by zero is reported as vector 5 at the division, with D0 unchanged
+00000000e3f8e778 0x000000000109bed0 | 000 |      reason 4, vector 5, pc 2104, D0 10
+00000000e40fcefa 0x000000000109bed0 | 000 | ok   ILLEGAL is reported as vector 4 and not executed
+00000000e41b02ee 0x000000000109bed0 | 000 | ok   the counters show translated blocks, executable code and the instructions retired
+00000000e43136b4 0x000000000109bed0 | 000 |      blocks 11, instructions translated 25, runs 30, invalidations 1, code bytes 1048576, retired 4014
+00000000f75ef9f9 0x000000000109bed0 | 000 | ok   2500 blocks in a row give 2500
+00000000f766f57c 0x000000000109bed0 | 000 | ok   the engine made room for them with a code reset
+00000000f78005f3 0x000000000109bed0 | 000 |      code bytes 1048576, then 2097152 (larger code memory); code resets 1
+00000000f79346d1 0x000000000109bed0 | 000 | ok   the CPU is destroyed
+00000000f7a753d1 0x000000000109bed0 | 000 | ok   the domain is destroyed
+00000000f7b21d75 0x000000000109bed0 | 000 | m68kjitprobe: 23 checks, 0 failures
+00000000f8d2e288 0x000000000109bed0 | 000 | A2_ELASTIC_PIPELINE_COMPLETE

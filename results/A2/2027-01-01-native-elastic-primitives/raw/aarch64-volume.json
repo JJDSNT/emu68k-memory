@@ -1,0 +1,14 @@
+{
+  "utc": "2027-01-01T23:06:43.123498+00:00",
+  "target": "aarch64",
+  "input_base_sha256": "720880b341477228ab5734732714aa69e9dfe8f72bc3cc3eb2ac695c4ec97d20",
+  "prepared_sha256": "a9df80c373b316bd611dff4a054e2fb74150214def45d62b7b9bd63d8d899393",
+  "startup_sha256": "7497e53c26bb685d8080b41f2e64f2c759b3488f5287361817fea10c0ae79508",
+  "jit_library": "$HOME/aros-crt/.work/a64/control/Libs/m68kjit.library",
+  "jit_library_sha256": "7c4cbf5df5cc7909632624177ae35468613676178ddaca6cd80f57dcf8a8a33c",
+  "client_sha256": {
+    "A2Elastic": "355dfe4f29bdd372352270571c1c94cdf87644b1db1f1267b269ab15c4ad1bdd",
+    "A2JitProbe": "7e9762f622b91f2425087231cf0360662b027e1a13bf90e7e04c3bf5a9e44697"
+  },
+  "startup": "FailAt 21\nStack 262144\nMakeDir RAM:T\nAssign T: RAM:T\nMakeDir RAM:ENV\nAssign ENV: RAM:ENV\nC:A2Elastic 5\nIf WARN\n C:A2Elastic done\n Quit 20\nEndIf\nC:A2Elastic 30\nIf WARN\n C:A2Elastic done\n Quit 20\nEndIf\nC:A2JitProbe\nC:A2Elastic done\n"
+}
