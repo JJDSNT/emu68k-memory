@@ -1,0 +1,44 @@
+[
+  {
+    "file": "arch/aarch64-native/kernel/mmu.c",
+    "reported_baseline": "8ccf1f68268d68287c432f438a67c98fde200d74",
+    "baseline_sha256": "cdd015252c18b14de271b9da79a2765da921904637e6127fb9ad624c9c9b7eb5",
+    "selected_d963_sha256": "cdd015252c18b14de271b9da79a2765da921904637e6127fb9ad624c9c9b7eb5",
+    "identical": true
+  },
+  {
+    "file": "arch/aarch64-native/kernel/mapglobal.c",
+    "reported_baseline": "8ccf1f68268d68287c432f438a67c98fde200d74",
+    "baseline_sha256": "84f29c44100824b8b3341ab4cdce2971aad2eac883d946ce7fe9bf42c7aa5b48",
+    "selected_d963_sha256": "84f29c44100824b8b3341ab4cdce2971aad2eac883d946ce7fe9bf42c7aa5b48",
+    "identical": true
+  },
+  {
+    "file": "arch/aarch64-native/kernel/unmapglobal.c",
+    "reported_baseline": "8ccf1f68268d68287c432f438a67c98fde200d74",
+    "baseline_sha256": "4ccfe686d46400dd80d9f3242f4928879ad367cae778b29ef9c6b08fc0a4297a",
+    "selected_d963_sha256": "4ccfe686d46400dd80d9f3242f4928879ad367cae778b29ef9c6b08fc0a4297a",
+    "identical": true
+  },
+  {
+    "file": "arch/aarch64-native/kernel/kernel_startup.c",
+    "reported_baseline": "8ccf1f68268d68287c432f438a67c98fde200d74",
+    "baseline_sha256": "e46caa3476759870a55b959614f2c5dc29a2f1a90bb958d0b60f8af7c5b05f20",
+    "selected_d963_sha256": "e46caa3476759870a55b959614f2c5dc29a2f1a90bb958d0b60f8af7c5b05f20",
+    "identical": true
+  },
+  {
+    "file": "arch/aarch64-raspi/boot/mmu.c",
+    "reported_baseline": "8ccf1f68268d68287c432f438a67c98fde200d74",
+    "baseline_sha256": "5620228d4c3bc1c8d8be68321fb711c2c40941d326acce501ab5107e71e8d2a2",
+    "selected_d963_sha256": "5620228d4c3bc1c8d8be68321fb711c2c40941d326acce501ab5107e71e8d2a2",
+    "identical": true
+  },
+  {
+    "file": "rom/m68kemu/m68kemu_engine.h",
+    "reported_baseline": "8ccf1f68268d68287c432f438a67c98fde200d74",
+    "baseline_sha256": "5c6f139c3247858e82d5191058e9a928891e76248f8cf3b2d5da3a578e2c2d35",
+    "selected_d963_sha256": "5c6f139c3247858e82d5191058e9a928891e76248f8cf3b2d5da3a578e2c2d35",
+    "identical": true
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "utc": "2027-01-01T23:03:50.833249+00:00",
+  "inventory_before_new_build": true,
+  "artifacts": [
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/references/pc-k0-prepared.img",
+      "present": true,
+      "bytes": 209715200,
+      "sha256": "2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc",
+      "present": true,
+      "bytes": 5497992,
+      "sha256": "455aac9f0add27576885f6640785c8bd2ac96741af72609cdff2740f316519cb"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Libs/m68kemu.library",
+      "present": true,
+      "bytes": 12238352,
+      "sha256": "3e05b8782bc4eb9644176e1fbe14734f04af3d6a36b41dabd789a205dc537c5d"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/shell.resource-94942eaeacf93fd09d4ea3b61ff59eae74f80a6fce0d119a0d52b5c6eaa83516",
+      "present": true,
+      "bytes": 46048,
+      "sha256": "94942eaeacf93fd09d4ea3b61ff59eae74f80a6fce0d119a0d52b5c6eaa83516"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/aros-bsp.pkg-c979745b671dacc6f7f03260934c351f082c4ddda02fa2b7c8bc83d077c18e30",
+      "present": true,
+      "bytes": 1673768,
+      "sha256": "c979745b671dacc6f7f03260934c351f082c4ddda02fa2b7c8bc83d077c18e30"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/aros-base.pkg-7f9b178da64ea08099567e0c97b92a715ddf2ac041cb983a0798fcee9c2a5d01",
+      "present": true,
+      "bytes": 2643932,
+      "sha256": "7f9b178da64ea08099567e0c97b92a715ddf2ac041cb983a0798fcee9c2a5d01"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/aros-legacy.pkg-87d2540463e7620b9a0e56bfe52847e7998a945aed61e22a8c3788b2b7260355",
+      "present": true,
+      "bytes": 64928,
+      "sha256": "87d2540463e7620b9a0e56bfe52847e7998a945aed61e22a8c3788b2b7260355"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/shellcommands.resource-27a807666ccc425c9ef84ab4e234b66106838ae884157954b0f74eb7ce495fec",
+      "present": true,
+      "bytes": 56416,
+      "sha256": "27a807666ccc425c9ef84ab4e234b66106838ae884157954b0f74eb7ce495fec"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/kernel-bdb6c82aeffac8a2e427390a0252dda40021c6c2b3ede2c39d11a0895231e944",
+      "present": true,
+      "bytes": 454712,
+      "sha256": "bdb6c82aeffac8a2e427390a0252dda40021c6c2b3ede2c39d11a0895231e944"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/aros-fs.pkg-679a7357fabb273c4f490a87c6ea7c06e2602be88bcc29fe2155d41027d45be8",
+      "present": true,
+      "bytes": 700464,
+      "sha256": "679a7357fabb273c4f490a87c6ea7c06e2602be88bcc29fe2155d41027d45be8"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/boot-inputs/bootstrap-cf8e6b3d48e0d77acb6eb849ad1a61cc0f560e232ad1a18d817ec224b532e6f2",
+      "present": true,
+      "bytes": 34884,
+      "sha256": "cf8e6b3d48e0d77acb6eb849ad1a61cc0f560e232ad1a18d817ec224b532e6f2"
+    },
+    {
+      "path": "$HOME/aros-crt/.work/b-pc-smp/bin/pc-x86_64-smp/AROS/Libs/m68kjit.library",
+      "present": false,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/references/prepared.img",
+      "present": true,
+      "bytes": 536870912,
+      "sha256": "720880b341477228ab5734732714aa69e9dfe8f72bc3cc3eb2ac695c4ec97d20"
+    },
+    {
+      "path": "$HOME/aros-sdk/raspi-aarch64/2026-12-24-8ccf1f6826-gcc16.2/crosstools/aarch64-aros-gcc",
+      "present": true,
+      "bytes": 18730760,
+      "sha256": "836017d198edc74ec0f44adf8c0fae488e109e6b135015f5de7e6fa2f6411f7e"
+    },
+    {
+      "path": "$HOME/aros-crt/.work/a64/control/Libs/m68kjit.library",
+      "present": true,
+      "bytes": 141176,
+      "sha256": "7c4cbf5df5cc7909632624177ae35468613676178ddaca6cd80f57dcf8a8a33c"
+    },
+    {
+      "path": "$HOME/aros-crt/.work/a64/control/Libs/m68kemu.library",
+      "present": false,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-raspi.img",
+      "present": true,
+      "bytes": 733952,
+      "sha256": "756f27a13966173c3394294d9a3381378238704b3aa09ac03167727ee6dce7e5"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/bcm2710-rpi-3-b.dtb",
+      "present": true,
+      "bytes": 34731,
+      "sha256": "cd922193672e391b6194d6d94e34ffab6fc154205375fcfb362cad191f7f8aae"
+    },
+    {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-bsp.rom",
+      "present": true,
+      "bytes": 4904708,
+      "sha256": "9f498477e4d128dc6cffaa18fa16ecf42b9751a724704ac2be50fd3dc6ecd8e1"
+    }
+  ],
+  "qemu-system-x86_64": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)",
+  "qemu-system-aarch64": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)"
+}
