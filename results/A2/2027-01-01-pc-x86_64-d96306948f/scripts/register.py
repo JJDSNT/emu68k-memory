@@ -4,7 +4,7 @@ import fcntl,shutil,os,argparse
 p=argparse.ArgumentParser(); p.add_argument('--closed',action='store_true'); a=p.parse_args()
 sdk=Path.home()/'aros-sdk'; path=sdk/'WORKSPACES.md'
 state='closed; no running VM' if a.closed else 'active bounded standalone pc-x86_64 SMP build/qualification'
-row=f'| codex | `{WORK}` (build, ports cache, isolated native test image/runs) | emu68k-memory A2 native; {state}; source d96306948f at A1 snapshot read-only, central compiler read-only; 10 GiB budget, no network/TAP/fixed ports | after native A2 review |\n'
+row=f'| codex | `{WORK}` (own native source, build, ports cache, isolated image/runs) | emu68k-memory A2 native; {state}; source d96306948f, A1 seed and central compiler read-only; 10 GiB budget, no network/TAP/fixed ports | after native A2 review |\n'
 with (sdk/'.git/workspaces.lock').open('a') as lock:
     fcntl.flock(lock,fcntl.LOCK_EX); old=path.read_text(); lines=old.splitlines(True)
     matches=[i for i,l in enumerate(lines) if str(WORK) in l]

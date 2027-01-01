@@ -1,0 +1,25 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "013-native-catalog-inputs",
+  "timestamp_utc": "2027-01-01T21:37:59.071212+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "-C",
+    ".work/a2-native-x86_64-codex/source",
+    "submodule",
+    "update",
+    "--init",
+    "--depth=1",
+    "rom/security/catalogs",
+    "rom/dos/catalogs"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 180,
+  "exit_code": 0,
+  "elapsed_ns": 3530522383,
+  "stdout": "Submodule path 'rom/dos/catalogs': checked out '3244436dc0eccd6ebd2b361de79260a8f5117973'\nSubmodule path 'rom/security/catalogs': checked out '1ef609f014272e17cbda8975412c854bb1520427'\n",
+  "stderr": "Submodule 'rom/dos/catalogs' (https://github.com/aros-translation-team/dos.library.git) registered for path 'rom/dos/catalogs'\nSubmodule 'rom/security/catalogs' (https://github.com/aros-translation-team/security.library.git) registered for path 'rom/security/catalogs'\nCloning into '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/dos/catalogs'...\nCloning into '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/security/catalogs'...\n",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

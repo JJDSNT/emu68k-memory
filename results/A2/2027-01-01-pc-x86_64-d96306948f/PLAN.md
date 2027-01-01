@@ -62,3 +62,14 @@ failures, costs and cleanup survive. Produce the A2 artifact contract and H1–H
 scope. Native architectural comparison uses native source/runtime evidence first
 and labels hosted observations supplementary. Preserve A1/hosted checksums.
 Publish before review; stop before R2 or any production/upstream change.
+
+## Source-input preparation amendment, before any native measurement
+
+Native build012 showed missing generated security catalog definitions: the A1
+snapshot intentionally has uninitialized catalog submodules. Keep it read-only.
+Create one registered owned native source clone at the same exact revision,
+using A1 objects as read-only seed, and initialize only needed pinned catalog
+sources and the pinned Moira input. No datatype-test binaries/proprietary assets
+or implementation patch. Reconfigure the existing owned native build against
+the complete native source; record source/blob identity and changed path.
+This is a build prerequisite, not a new memory design or changed baseline.

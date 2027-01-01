@@ -4,7 +4,7 @@ import hashlib,subprocess,json
 CAMPAIGN=Path(__file__).resolve().parent.parent
 ROOT=Path(__file__).resolve().parents[4]
 WORK=ROOT/'.work/a2-native-x86_64-codex'
-SOURCE=ROOT/'.work/a1-codex/source'
+SOURCE=WORK/'source'
 REVISION='d96306948f915be86de7628784408d8e57e6074c'
 PAIR=Path.home()/'aros-sdk/hosted-x86_64/2026-12-22-d02e9b6ff6-gcc10.5'
 def utc(): return datetime.now(timezone.utc).isoformat()

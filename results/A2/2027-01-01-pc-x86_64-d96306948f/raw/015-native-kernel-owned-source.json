@@ -1,0 +1,20 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "015-native-kernel-owned-source",
+  "timestamp_utc": "2027-01-01T21:38:39.799577+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-pc-x86_64-d96306948f/scripts/build.py",
+    "015-native-kernel-owned-source",
+    "kernel"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 3630,
+  "exit_code": 2,
+  "elapsed_ns": 3451355706,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nBUILD_COMMAND [\"rtk\", \"proxy\", \"make\", \"-j2\", \"kernel\"]\nBUILD_PROGRESS 015-native-kernel-owned-source bytes 0\nCOMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nBuilding MetaMake...\nBuilding archtool...\naclocal: warning: autoconf input should be named 'configure.ac', not 'configure.in'\nBuilding flexcat...\nCompiling flexcat/src/main.o...\nCompiling flexcat/src/asprintf.o...\nCompiling flexcat/src/strptime.o...\nCompiling flexcat/src/createcat.o...\nBuilding createdtdesc...\nCompiling flexcat/src/createcatsrc.o...\nCompiling flexcat/src/createct.o...\nBuilding genctbl...\nCompiling genctbl...\nCompiling flexcat/src/globals.o...\nCompiling flexcat/src/readprefs.o...\nCompiling flexcat/src/scancd.o...\nCompiling flexcat/src/scanct.o...\nFetching unicode special casing data...\n  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: www.unicode.org\nmake[1]: *** [Makefile:37: $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/SpecialCasing.txt] Error 6\nmake: *** [Makefile:226: $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/linux-x86_64/tools/genctbl] Error 2\nmake: *** Waiting for unfinished jobs....\nCompiling flexcat/src/scanpo.o...\nCompiling flexcat/src/showfuncs.o...\nCompiling flexcat/src/swapfuncs.o...\nCompiling flexcat/src/utils.o...\nCompiling flexcat/src/translators.o...\nCompiling flexcat/src/locale_other.o...\nLinking flexcat...\n\nBUILD_FINAL 015-native-kernel-owned-source exit 2 elapsed_wall_since_first_build 936.5724852085114 log_sha256 e6f7811540849f24aeb043f0d7f2ea645d0387e2be5625485faab501c5214fcb\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

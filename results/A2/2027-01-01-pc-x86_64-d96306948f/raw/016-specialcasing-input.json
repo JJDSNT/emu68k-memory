@@ -1,0 +1,19 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "016-specialcasing-input",
+  "timestamp_utc": "2027-01-01T21:39:29.215145+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-pc-x86_64-d96306948f/scripts/cache_input.py",
+    "SpecialCasing.txt"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 30,
+  "exit_code": 0,
+  "elapsed_ns": 52761332,
+  "stdout": "{\"name\": \"SpecialCasing.txt\", \"source\": \"$HOME/aros-sdk/ports-sources/SpecialCasing.txt\", \"size\": 17422, \"sha256\": \"8538dea57c184f1ef3783885ea79677b10f6efa06423717157e63712f14d1ad2\", \"use\": \"read-only existing shared build input\"}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}
