@@ -41,3 +41,14 @@ kernel and package artifacts, plus an owned read-only ISO as the DOS volume.
 This avoids building unnecessary GRUB tools. It does not use the Unix-hosted
 AROS kernel or override engine gating. Actual native boot identity/probe
 completion remain mandatory; failed attempts remain within the five-boot limit.
+
+## Minimal standalone module set, before any native boot
+
+The aggregate kernel target's USB package additionally builds Trident GUI,
+whose catalog input is absent. Keep that failed aggregate build evidence.
+The memory qualification boot instead uses original native kernel/BSP/legacy,
+base and filesystem packages, plus original shell/shellcommands resources.
+The native Exec/MMU/allocator code is unchanged. No USB/network peripheral is
+needed for the owned CD volume, serial evidence and memory probes. Qualify only
+this explicit minimal configuration; USB and the complete default image remain
+unqualified. This target selection is not a fix or inference about mapping APIs.
