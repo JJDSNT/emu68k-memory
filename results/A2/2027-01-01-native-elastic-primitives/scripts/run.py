@@ -4,7 +4,8 @@ p=argparse.ArgumentParser(); p.add_argument('target',choices=WORKS); p.add_argum
 guard(a.target); work=WORKS[a.target]; phase=work/'elastic-primitives'
 assert len(list((CAMPAIGN/'raw').glob(a.target+'-*-lifecycle.json')))<4,'four-boot target limit'
 run=phase/'runs'/a.run_id; assert not run.exists(); run.mkdir(parents=True)
-base=phase/'prepared.img'; v=json.loads((CAMPAIGN/'raw'/(a.target+'-volume.json')).read_text()); assert sha(base)==v['prepared_sha256']
+replacement=a.run_id=='replacement'
+base=phase/('prepared-replacement.img' if replacement else 'prepared.img'); v=json.loads((CAMPAIGN/'raw'/(a.target+('-replacement-volume.json' if replacement else '-volume.json'))).read_text()); assert sha(base)==v['prepared_sha256']
 disk=run/'disk.qcow2'; command('qemu-img','create','-f','qcow2','-F','raw','-b',base,disk)
 if a.target=='x86_64':
     inputs=work/'boot-inputs'; names=['bootstrap','kernel','aros-bsp.pkg','aros-legacy.pkg','aros-base.pkg','aros-fs.pkg','shell.resource','shellcommands.resource']; selected={}
