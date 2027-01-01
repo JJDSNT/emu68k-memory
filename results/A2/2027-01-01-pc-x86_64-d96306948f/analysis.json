@@ -1,0 +1,35 @@
+{
+  "schema": "a2-native-analysis-v1",
+  "raw_sha256": "ff9ab729ac9553391e72de23aedde5bf5e50a59e271561898bb3b6cebf9c34c6",
+  "allocation_checks": 210,
+  "independent_checks": 35,
+  "actual_any_above_4g": 105,
+  "actual_31bit": 105,
+  "allocation_recovery_drift_bytes": 0,
+  "clock_calibrations": [
+    {
+      "reads": "20000",
+      "hz": "1193180",
+      "zero": "0",
+      "backward": "0",
+      "min_positive_ticks": "1",
+      "max_ticks": "762",
+      "total_ticks": "37298"
+    },
+    {
+      "reads": "20000",
+      "hz": "1193180",
+      "zero": "0",
+      "backward": "0",
+      "min_positive_ticks": "1",
+      "max_ticks": "485",
+      "total_ticks": "34148"
+    }
+  ],
+  "smp_worker_maps": 12800,
+  "smp_worker_errors": 0,
+  "reservation": "NOT RUN: supported independent ownership unestablished",
+  "page_budget": "NA: generic page-size query unavailable",
+  "mapping_accounting": "NA: original smpmmap does not snapshot budget counters",
+  "independence": "one successful standalone boot, 5 pilot + 30 repeated cycles; no hardware/performance qualification"
+}

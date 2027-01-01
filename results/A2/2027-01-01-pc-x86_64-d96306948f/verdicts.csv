@@ -1,0 +1,15 @@
+target,contract,verdict,evidence_limit
+pc-x86_64,standalone_C_observer,PASS,210 allocations + 35 independent lifetime checks; one complete boot
+pc-x86_64,payload_charge_recovery,PASS,zero observed payload-cycle drift; counters overlap
+pc-x86_64,generic_page_size_query,INCONCLUSIVE,UNAVAILABLE in selected instance; page/budget/residency NA
+pc-x86_64,separate_virtual_ownership,NOT RUN,supported ownership contract unestablished
+pc-x86_64,incremental_backing_reclaim,NOT RUN,ownership and accounted backing prerequisites unqualified
+pc-x86_64,native_emulator_JIT_high_arena,BLOCKED,"matched module, active engine and actual span evidence absent"
+pc-x86_64,native_performance_noninferiority,NOT RUN,no native paired timing protocol qualified
+pc-x86_64,native_clipboard_chipset_guest_demand,NOT RUN,independent native fixtures unqualified; hosted supplementary
+pc-x86_64,physical_residency_page_table_cost,NOT RUN,not measured
+pc-x86_64,big_endian_hardware,BLOCKED,no suitable runtime used
+pc-x86_64,owned_mapping_SMP,PASS,12800 worker maps zero errors; neighboring bytes preserved; budget counters NA
+pc-x86_64,ordinary_ANY_high_placement,PASS,105 actual spans above 4GiB
+pc-x86_64,native_CXX_smoke,BLOCKED,link fails unresolved runtime symbols
+pc-x86_64,guest_shutdown,INCONCLUSIVE,VM reaches timeout after test completion

@@ -1,0 +1,8 @@
+{
+  "qemu_exit_code": 124,
+  "elapsed_seconds": 300.12585407200004,
+  "complete_native_marker": false,
+  "native_cpp_marker": false,
+  "mapping_marker": false,
+  "guest_transport": "inspect independent markers; exit alone is not a memory verdict"
+}

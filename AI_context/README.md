@@ -1,5 +1,26 @@
 # Research handoff
 
+2027-01-01 native A2: actual standalone x86_64 and AArch64 probes executed;
+see [results index](../results/README.md). PC kernel/BSP/base/FS/shell are pinned
+d96306948f; mixed experimental FAT libraries explicitly limited. PC ordinary
+210allocation/35lifetime checks pass,105ANY spans above4GiB, and unchanged
+smpmmap passes on2CPUs (12800worker maps,0errors). The older native AArch64
+experimental control independently passes210allocation/35lifetime checks on
+one4CPU-visible QEMU boot; reported8ccf1f6826 provenance is unqualified, not a
+d963 runtime. Both page-size-only queries unavailable; mapping/ownership/backing
+are separate contracts. Existing images had been missed in the initial central
+pair inventory; owned snapshots/COWs now reused, originals unchanged.
+
+Native PC build budget is expired; no further compilation/reset of its clock.
+Owned native workspaces `.work/a2-native-x86_64-codex` and
+`.work/a2-native-aarch64-codex` retain useful artifacts within10GiB each, locally
+registered. No production/upstream change or central promotion. All native
+findings are partial qualification; independent common-window ownership,
+incremental backing/reclaim, native emulator/JIT and workload demand remain
+unqualified. Stop before R2 and present published evidence for owner review.
+
+The following A1 handoff is retained as earlier campaign scope:
+
 Campaign A1 has reached its bounded stop point. See
 [results and independent-review summary](../results/A1/2026-12-31-linux-x86_64-d96306948f/RESULTS.md)
 and [evidence index](../results/README.md).

@@ -1,0 +1,525 @@
+
+
+[BOOT] AROS Bootstrap/AArch64 ARMv8-A
+[BOOT] Booted on Raspberry Pi 3 Model B
+[BOOT] SoC platform id 0xc43
+[BOOT] local_intc points to /soc/interrupt-controller@40000000
+[BOOT] Mapping local interrupt area at 0000000040000000-00000000400000ff
+[BOOT] Configuring LEDs
+[BOOT] led-act: GPIO0 (0000003e 00000000 00000000)
+[BOOT] LED attached to virtgpio
+[BOOT] led-pwr: GPIO7 (0000000b 00000007 00000000)
+[BOOT] LED attached to expgpio
+[BOOT] DT memory usage: 65280
+[BOOT] no VideoCore firmware - running emulated
+[BOOT] Query system memory
+[BOOT] System memory range 0: 0000000000000000-000000003bffffff
+[BOOT] Query VC memory
+[BOOT] VC Base = 3c000000, Size = 04000000
+[BOOT] ARM clock: setpoint 700000000 Hz, max 700000000 Hz
+[BOOT] DTB @ 0000000008600000, size 89462
+[BOOT] Bootstrap @ 00080000-001332d8
+[BOOT] Topmost address for kernel: 000000003c000000
+[BOOT] BSP image: 08000000-084ad703
+[BOOT] mem_avail=189712
+[BOOT] Calculating core ELF size...
+[BOOT] Core: ro=192512 rw=684656
+[BOOT] Scanning BSP package at 0000000008000000 (size 4904708)...
+[BOOT] BSP magic: 50 4b 47 01
+[BOOT] PKG total_length=4904708, base=0000000008000000, file_end=00000000084ad704
+[BOOT] PKG module 1: elf_ro=24976 elf_rw=24 file=000000000800b79c
+[BOOT] PKG module 2: elf_ro=26720 elf_rw=24 file=0000000008017a88
+[BOOT] PKG module 3: elf_ro=95056 elf_rw=776 file=0000000008042494
+[BOOT] PKG module 50: elf_ro=14088 elf_rw=16 file=0000000008391924
+[BOOT] PKG scan done: 80 modules
+[BOOT] Total sizes: ro=4194304 rw=2097152
+[BOOT] Zeroing kernel memory at 000000003ba00000 (6291456 bytes)...
+[BOOT] Physical address of kernel: 000000003ba00000
+[BOOT] Virtual address of kernel: 00000000f8000000
+[BOOT] Device tree (size: 89462) moved to 00000000f83ea280, phys 000000003bdea280
+[BOOT] Loading core ELF...
+[BOOT] Core loaded. Loading BSP modules...
+[BOOT] Kernel image is a package:
+[BOOT] Package size: 4789KB
+[BOOT]    00000000f802ef84 hub.class
+[BOOT]    00000000f803512c hubss.class
+[BOOT]    00000000f803b9a0 massstorage.class
+[BOOT]    00000000f8052cec bootkeyboard.class
+[BOOT]    00000000f8057d1c bootmouse.class
+[BOOT]    00000000f805c740 input.device
+[BOOT]    00000000f805f1e0 gameport.device
+[BOOT]    00000000f8061ba0 keyboard.device
+[BOOT]    00000000f80640d0 console.device
+[BOOT]    00000000f806d3dc sdcard.device
+[BOOT]    00000000f8078e94 nvme.device
+[BOOT]    00000000f80836ec usb2otg.device
+[BOOT]    00000000f8095a68 pcixhci.device
+[BOOT]    00000000f80ae02c con-handler
+[BOOT]    00000000f80b734c ram-handler
+[BOOT]    00000000f80be918 cdrom-handler
+[BOOT]    00000000f80cb1c8 sfs-handler
+[BOOT]    00000000f80eca38 fat-handler
+[BOOT]    00000000f80fbe70 afs-handler
+[BOOT]    00000000f8109de4 pfs3-handler
+[BOOT]    00000000f8124124 hiddclass.hidd
+[BOOT]    00000000f8127cd8 inputclass.hidd
+[BOOT]    00000000f812a430 gfx.hidd
+[BOOT]    00000000f815f1a0 keyboard.hidd
+[BOOT]    00000000f8161204 mouse.hidd
+[BOOT]    00000000f8163910 bus.hidd
+[BOOT]    00000000f8165490 storage.hidd
+[BOOT]    00000000f8167ff0 i2c.hidd
+[BOOT]    00000000f816c9cc i2c-bcm2708.hidd
+[BOOT]    00000000f816f91c spi.hidd
+[BOOT]    00000000f817183c spi-bcm2708.hidd
+[BOOT]    00000000f81742fc pwm.hidd
+[BOOT]    00000000f817621c pwm-bcm2708.hidd
+[BOOT]    00000000f8178ca8 rp1pwm.hidd
+[BOOT]    00000000f817b9b4 vcgfx.hidd
+[BOOT]    00000000f819e650 fbgfx.hidd
+[BOOT]    00000000f81a207c pci.hidd
+[BOOT]    00000000f81a9f60 pcibcm2711.hidd
+[BOOT]    00000000f81ae678 pcibcm2712.hidd
+[BOOT]    00000000f81b4014 pcirp1.hidd
+[BOOT]    00000000f81b699c aros.library
+[BOOT]    00000000f81b85a8 partition.library
+[BOOT]    00000000f81bf14c utility.library
+[BOOT]    00000000f81c2e4c oop.library
+[BOOT]    00000000f81c8240 graphics.library
+[BOOT]    00000000f81e64c8 layers.library
+[BOOT]    00000000f81efc30 intuition.library
+[BOOT]    00000000f8224c34 keymap.library
+[BOOT]    00000000f8227c38 dos.library
+[BOOT]    00000000f82414fc dos64.library
+[BOOT]    00000000f8244bf8 poseidon.library
+[BOOT]    00000000f8274924 cgxbootpic.library
+[BOOT]    00000000f8278e18 gadtools.library
+[BOOT]    00000000f828835c lowlevel.library
+[BOOT]    00000000f828b420 fd.library
+[BOOT]    00000000f828d7e4 openfirmware.resource
+[BOOT]    00000000f828fea8 misc.resource
+[BOOT]    00000000f8291918 bootloader.resource
+[BOOT]    00000000f8293d44 dosboot.resource
+[BOOT]    00000000f829bb30 lddemon.resource
+[BOOT]    00000000f829e720 usbromstartup.resource
+[BOOT]    00000000f829f148 FileSystem.resource
+[BOOT]    00000000f82a098c shell.resource
+[BOOT]    00000000f82a792c shellcommands.resource
+[BOOT]    00000000f82b102c entropy.resource
+[BOOT]    00000000f82b4bd8 gpio.resource
+[BOOT]    00000000f82b7434 mbox.resource
+[BOOT]    00000000f82b9280 dma.resource
+[BOOT]    00000000f82bb8cc sdio.resource
+[BOOT]    00000000f82bf678 bwfm.resource
+[BOOT]    00000000f82c5774 pl011bt.resource
+[BOOT]    00000000f82c86a0 bcm7271bt.resource
+[BOOT]    00000000f82cb09c rp1.resource
+[BOOT]    00000000f82cd088 pwrbutton.resource
+[BOOT]    00000000f82cefa4 timer.device
+[BOOT]    00000000f82d2ca4 dwi2c.hidd
+[BOOT]    00000000f82d5b64 dwspi.hidd
+[BOOT]    00000000f82d8724 expansion.library
+[BOOT]    00000000f82db8cc processor.resource
+[BOOT]    00000000f82deeec battclock.resource
+[BOOT] All 80 BSP modules loaded
+[BOOT] Flushing cache...
+[BOOT] Cache flushed
+[BOOT] Loading MMU tables...
+[BOOT] MMU loaded
+[BOOT] Creating device tree in kernel area at 00000000f83da380
+[BOOT] Kernel parameters @ 00000000f83ea84c: coherent_pool=1M 8250.nr_uarts=1 snd_bcm2835.enable_headphones=0 cgroup_disable=memory
+[BOOT] Kernel taglist contains 23 entries
+[BOOT] Bootstrap wasted 72432 bytes of memory for kernels use
+[BOOT] Heading over to AROS kernel @ 00000000f8000000
+[Kernel] kernel_cstart entered
+[Kernel] calling cpu_Probe
+[Kernel] calling platform_Init
+[Kernel] platform_Init done
+[Kernel] stack @ 00000000f8450470, stack_super @ 00000000f8400470..00000000f8450470 (SP_EL1 start 00000000f8450430)
+[Kernel] AROS AArch64 Native Kernel built on Dec 25 2026
+[Kernel] Device: Raspberry Pi 3 Model B
+[Kernel] Entered kernel_cstart @ 0x00000000f8003e80, BootMsg @ 0x00000000000e73f0
+[Kernel] Using PutChar implementation @ 00000000000861a8
+[Kernel] Boot CPU TLS @ 0x0000000000134000
+[Kernel] calling core_SetupIntr
+[Kernel] Platform initialised
+[Kernel] Preparing memory 0x000000000000d000 -> 0x000000003ba00000 (1 range(s))
+[Kernel] - protected area 0x0000000000080000 -> 0x0000000000135000)
+[Kernel] Preparing ExecBase (memheader @ 0x000000000000d000)
+[Kernel] SysBase @ 0x000000000000f940
+[Kernel] InitCode(RTF_SINGLETASK) ... 
+[Kernel:BCM2708] IRQ chain probe: CS=00000008 PEND0=00000008 CORE0=00000100 ENBL0=00000008 ROUTING=00000000
+[Kernel] Continuing at EL1 on the OS stack ... 
+[Kernel] InitCode(RTF_COLDSTART) ...
+[Exec] Exec_ARMCPUInit()
+[Exec] Exec_ARMCPUInit: launched from Exec BSP Bootstrap Task @ 0x00000000000141b0
+[Exec] Exec_ARMCreateIdleTask: CPU #00 Idle Task created @ 0x000000000002a920
+[Exec] Exec_ARMCreateIdleTask: CPU Affinity : 0002a820
+[Kernel:BCM27xx] bcm27xx_init()
+[Kernel:BCM27xx] bcm27xx_init_cpu(#00)
+[Kernel:BCM27xx] bcm27xx_init_cpu: CPU #00 IPI data @ 0x0000000000134028
+[Kernel:BCM27xx] Initialising Multicore System
+[Kernel:BCM27xx] bcm27xx_init: Copy SMP trampoline from 00000000f80019a0 to 0000000000035030 (240 bytes)
+[Kernel:BCM27xx] bcm27xx_init: Patching data for trampoline at offset 192
+[Kernel:BCM27xx] bcm27xx_init: Attempting to wake CPU #01 (spin-table)
+[Kernel:BCM27xx] bcm27xx_init: CPU #01 Stack @ 0x0000000000138010 (sp=0x0000000000187fd0)
+[Kernel:BCM27xx] bcm27xx_init: CPU #01 TLS @ 0x0000000000035130
+[Kernel:BCM27xx] bcm27xx_init: CPU #01 release @ 0x00000000000000e0
+[Kernel:01] Bootstrapping...
+[Kernel:01] TLS @ 0x0000000000035130
+[Kernel:01] KernelBase @ 0x0000000000010cd8
+[Kernel:01] SysBase @ 0x000000000000f940
+[Kernel:BCM27xx] bcm27xx_init_cpu(#01)
+[Kernel:BCM27xx] bcm27xx_init_cpu: CPU #01 IPI data @ 0x0000000000035158
+[Kernel:01] Operational
+[Kernel:01] Waiting for interrupts
+[Kernel:BCM27xx] bcm27xx_init: Attempting to wake CPU #02 (spin-table)
+[Kernel:BCM27xx] bcm27xx_init: CPU #02 Stack @ 0x0000000000188020 (sp=0x00000000001d7fe0)
+[Kernel:BCM27xx] bcm27xx_init: CPU #02 TLS @ 0x00000000000379f0
+[Kernel:BCM27xx] bcm27xx_init: CPU #02 release @ 0x00000000000000e8
+[Kernel:02] Bootstrapping...
+[Kernel:02] TLS @ 0x00000000000379f0
+[Kernel:02] KernelBase @ 0x0000000000010cd8
+[Kernel:02] SysBase @ 0x000000000000f940
+[Kernel:BCM27xx] bcm27xx_init_cpu(#02)
+[Kernel:BCM27xx] bcm27xx_init_cpu: CPU #02 IPI data @ 0x0000000000037a18
+[Kernel:02] Operational
+[Kernel:02] Waiting for interrupts
+[Kernel:BCM27xx] bcm27xx_init: Attempting to wake CPU #03 (spin-table)
+[Kernel:BCM27xx] bcm27xx_init: CPU #03 Stack @ 0x00000000001d8030 (sp=0x0000000000227ff0)
+[Kernel:BCM27xx] bcm27xx_init: CPU #03 TLS @ 0x000000000003a2d0
+[Kernel:BCM27xx] bcm27xx_init: CPU #03 release @ 0x00000000000000f0
+[Kernel:03] Bootstrapping...
+[Kernel:03] TLS @ 0x000000000003a2d0[Kernel:01] Continuing at EL1t on the task stack ... 
+[Kernel:03] KernelBase @ 0x0000000000010cd8
+[Exec] Exec_
+AR[KernelMCr:03eate]I dlSysBaseeTask:  @ 0x00CPU #00000000000f1 Idle Task created @ 0x0000090000003ccb040[Kernel:02] Continuing at EL1t on the task stack ... 
+[Exec] Exec_ARMCreateIdleTask: CPU Affinity : 0003cbb0
+[Kernel:BCM27xx] bcm27xx_init_cpu(#03)
+
+[Exec] Exec_ARMCreateIdleTask: CPU #02 Idle Task c
+[rKernel:eated @ 0BCMx20000007x0000x] 0bcm27474a0xx_init_cpu: CPU #03 IPI data @ 0x000000000003a2f8
+[Exec] Exec_A
+RM
+CreateIdleT[Kasekrn: CPU Ael:03] Operfationalfinity : 00047060
+
+[Kernel:03] Waiting for interrupts
+[Kernel:03] Continuing at EL1t on the task stack ... 
+[processor.A[Exec] Arch64] PExerocesc_ARMCsorear DteIdetaileTlsask -:: CPU #03 Idle Task created @ 0x0000000000039230
+[processor.AArch64] #0 ARM Ltd. Cortex-A53 r0p4 (ARMv8-A)
+[Exec] Exec_ARMCreateIdleTask: CPU Affinity : 00034cd0
+[processor.AArch64]   FP
+
+[processor.AArch64]   AdvSIMD
+[processor.AArch64]   Crypto extensions
+[processor.AArch64]   CRC32
+[processor.AArch64] Cache Info:
+[processor.AArch64]   L1 Data   : 32Kb
+[processor.AArch64]   L1 Instr. : 32Kb
+[processor.AArch64]   L2        : 1024Kb
+[processor.AArch64]   Line size : 64 bytes
+[processor.AArch64] #1 ARM Ltd. Cortex-A53 r0p4 (ARMv8-A)
+[processor.AArch64]   FP
+[processor.AArch64]   AdvSIMD
+[processor.AArch64]   Crypto extensions
+[processor.AArch64]   CRC32
+[processor.AArch64] Cache Info:
+[processor.AArch64]   L1 Data   : 32Kb
+[processor.AArch64]   L1 Instr. : 32Kb
+[processor.AArch64]   L2        : 1024Kb
+[processor.AArch64]   Line size : 64 bytes
+[processor.AArch64] #2 ARM Ltd. Cortex-A53 r0p4 (ARMv8-A)
+[processor.AArch64]   FP
+[processor.AArch64]   AdvSIMD
+[processor.AArch64]   Crypto extensions
+[processor.AArch64]   CRC32
+[processor.AArch64] Cache Info:
+[processor.AArch64]   L1 Data   : 32Kb
+[processor.AArch64]   L1 Instr. : 32Kb
+[processor.AArch64]   L2        : 1024Kb
+[processor.AArch64]   Line size : 64 bytes
+[processor.AArch64] #3 ARM Ltd. Cortex-A53 r0p4 (ARMv8-A)
+[processor.AArch64]   FP
+[processor.AArch64]   AdvSIMD
+[processor.AArch64]   Crypto extensions
+[processor.AArch64]   CRC32
+[processor.AArch64] Cache Info:
+[processor.AArch64]   L1 Data   : 32Kb
+[processor.AArch64]   L1 Instr. : 32Kb
+[processor.AArch64]   L2        : 1024Kb
+[processor.AArch64]   Line size : 64 bytes
+[PCIBcm2712] starting bring-up of /axi/pcie@1000110000
+[HW] HW__HW__AddDriver: Failed to instantiate Driver Object
+[PCIBcm2712] starting bring-up of /axi/pcie@1000120000
+[HW] HW__HW__AddDriver: Failed to instantiate Driver Object
+[PL011BT] ready: PL011=0x3f201000 irq=57 clock=3000000 mbox=yes rts/cts=no lpo=gpclk2 power=fw128
+Exec BSP Bootstrap Task: Could not open version 0 or higher of library "stdc.library".
+[USB2OTG] HS OTG Core Release: OT2.94a
+[USB2OTG] Architecture: 2 - Internal DMA
+[USB2OTG] HS OTG USB Driver Initialised
+[USB2OTG] Init: Core soft reset
+[USB2OTG] Host clock: 30-60Mhz (default)
+[USB2OTG] Init: Halting 8 host channels
+[USB2OTG] Init: No device connected on port!
+[SDBus00] MMC0: [512MB Capacity]
+[CgxBootPic] cgxbootpic_Init()
+[SDBus00] controller interrupt is being delivered
+A2_NATIVE_BEGIN observer_source=d96306948f os_source=reported_8ccf1f6826 target=raspi-aarch64-smp runtime=standalone clock=ReadEClock hz=1000000 pointer_bytes=8 repeats=5 cpu_count=4
+NATIVE_CLOCK reads=20000 hz=1000000 zero=0 backward=0 min_positive_ticks=1 max_ticks=1033 total_ticks=40443
+NATIVE_PAGE_STAT available=0 page_bytes=NA free=NA total=NA sentinel_unchanged=1 no_page_alloc_calls=1
+NATIVE_HEADER base=000000000000d000 lower=000000000000d000 upper=000000003ba00000 attributes=38149 managed=1 free=995951904
+NATIVE_WARM free=995951904 low=995951904
+NATIVE_ALLOC rep=0 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=37 free_ticks=30 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=13 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=12 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=74 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=68 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=66 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=88 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=65 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2532 free_ticks=47 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1972 free_ticks=20 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1887 free_ticks=31 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2340 free_ticks=49 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2043 free_ticks=25 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=40 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=15 free_ticks=25 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=14 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=65 free_ticks=27 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=21 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=108 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=79 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=79 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=63 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=62 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1839 free_ticks=23 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1178 free_ticks=25 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1377 free_ticks=28 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=952 free_ticks=46 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1481 free_ticks=15 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_INDEPENDENT rep=0 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=1 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=2 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=3 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=4 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_RESERVATION common_window=NOT_RUN ownership=UNESTABLISHED no_mapping_calls=1
+A2_NATIVE_COMPLETE verdict=PASS repeats=5 clock_backward=0
+A2_NATIVE_BEGIN observer_source=d96306948f os_source=reported_8ccf1f6826 target=raspi-aarch64-smp runtime=standalone clock=ReadEClock hz=1000000 pointer_bytes=8 repeats=30 cpu_count=4
+NATIVE_CLOCK reads=20000 hz=1000000 zero=0 backward=0 min_positive_ticks=1 max_ticks=840 total_ticks=43578
+NATIVE_PAGE_STAT available=0 page_bytes=NA free=NA total=NA sentinel_unchanged=1 no_page_alloc_calls=1
+NATIVE_HEADER base=000000000000d000 lower=000000000000d000 upper=000000003ba00000 attributes=38149 managed=1 free=995951904
+NATIVE_WARM free=995951904 low=995951904
+NATIVE_ALLOC rep=0 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=65 free_ticks=33 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=20 free_ticks=9 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=14 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=12 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=16 free_ticks=8 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=5 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=13 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=6 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=7 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=8 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=25 free_ticks=15 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=9 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=20 free_ticks=14 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=10 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=12 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=11 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=15 free_ticks=8 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=12 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=13 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=14 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=14 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=27 free_ticks=39 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=15 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=18 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=16 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=17 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=29 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=18 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=13 free_ticks=25 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=19 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=59 free_ticks=8 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=20 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=11 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=21 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=9 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=22 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=23 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=11 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=24 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=11 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=25 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=27 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=26 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=13 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=27 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=11 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=28 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=9 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=29 size=4096 flags=0 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=79 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=68 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=93 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=66 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=5 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=6 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=66 free_ticks=8 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=7 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=8 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=9 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=10 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=120 free_ticks=9 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=11 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=110 free_ticks=9 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=12 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=108 free_ticks=9 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=13 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=14 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=66 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=15 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=16 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=111 free_ticks=14 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=17 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=66 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=18 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=103 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=19 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=90 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=20 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=69 free_ticks=16 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=21 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=92 free_ticks=9 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=22 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=112 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=23 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=90 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=24 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=101 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=25 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=97 free_ticks=8 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=26 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=112 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=27 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=112 free_ticks=15 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=28 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=131 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=29 size=65536 flags=0 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=61 free_ticks=24 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2842 free_ticks=35 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1841 free_ticks=24 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1968 free_ticks=62 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1676 free_ticks=54 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1766 free_ticks=40 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=5 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2391 free_ticks=69 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=6 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1199 free_ticks=27 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=7 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=935 free_ticks=39 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=8 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2300 free_ticks=25 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=9 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=2029 free_ticks=28 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=10 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1312 free_ticks=15 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=11 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=933 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=12 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1429 free_ticks=15 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=13 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=874 free_ticks=15 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=14 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1656 free_ticks=14 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=15 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1049 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=16 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1028 free_ticks=14 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=17 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=937 free_ticks=24 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=18 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=928 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=19 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=860 free_ticks=14 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=20 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1307 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=21 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1228 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=22 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=866 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=23 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=962 free_ticks=9 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=24 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=876 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=25 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1008 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=26 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1545 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=27 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=946 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=28 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1214 free_ticks=30 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=29 size=1048576 flags=0 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=883 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=19 free_ticks=23 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=12 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=9 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=5 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=6 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=7 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=8 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=9 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=10 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=11 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=12 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=13 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=14 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=11 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=15 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=16 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=17 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=18 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=19 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=20 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=11 free_ticks=20 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=21 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=22 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=23 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=19 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=24 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=7 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=25 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=26 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=8 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=27 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=9 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=28 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=9 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=29 size=4096 flags=4096 base=000000000039f3a0 end=00000000003a03a0 before=995951904 allocated_free=995947808 after=995951904 low_before=995951904 low_allocated=995947808 low_after=995951904 charge=4096 allocate_ticks=10 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=85 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=61 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=109 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=63 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=64 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=5 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=65 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=6 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=67 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=7 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=91 free_ticks=8 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=8 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=59 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=9 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=56 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=10 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=57 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=11 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=56 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=12 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=66 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=13 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=56 free_ticks=7 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=14 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=58 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=15 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=58 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=16 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=61 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=17 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=61 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=18 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=208 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=19 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=58 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=20 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=57 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=21 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=65 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=22 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=59 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=23 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=60 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=24 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=82 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=25 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=90 free_ticks=6 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=26 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=104 free_ticks=4 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=27 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=72 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=28 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=59 free_ticks=3 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=29 size=65536 flags=4096 base=00000000003ceba0 end=00000000003deba0 before=995951904 allocated_free=995886368 after=995951904 low_before=995951904 low_allocated=995886368 low_after=995951904 charge=65536 allocate_ticks=62 free_ticks=5 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=0 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1004 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=1 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1340 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=2 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=933 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=3 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=933 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=4 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=948 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=5 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1026 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=6 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=955 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=7 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=941 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=8 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=975 free_ticks=17 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=9 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1158 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=10 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=906 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=11 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1423 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=12 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=927 free_ticks=18 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=13 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1054 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=14 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=939 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=15 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=960 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=16 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=936 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=17 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1315 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=18 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=945 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=19 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=939 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=20 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=928 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=21 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=965 free_ticks=13 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=22 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=944 free_ticks=11 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=23 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=978 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=24 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1037 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=25 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1262 free_ticks=29 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=26 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=867 free_ticks=12 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=27 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=874 free_ticks=30 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=28 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1248 free_ticks=19 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_ALLOC rep=29 size=1048576 flags=4096 base=0000000000473240 end=0000000000573240 before=995951904 allocated_free=994903328 after=995951904 low_before=995951904 low_allocated=994903328 low_after=995951904 charge=1048576 allocate_ticks=1062 free_ticks=10 clear=1 markers=1 accounting=1 charged=1 verdict=PASS
+NATIVE_INDEPENDENT rep=0 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=1 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=2 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=3 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=4 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=5 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=6 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=7 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=8 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=9 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=10 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=11 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=12 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=13 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=14 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=15 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=16 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=17 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=18 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=19 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=20 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=21 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=22 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=23 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=24 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=25 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=26 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=27 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=28 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_INDEPENDENT rep=29 remaining_live=1 accounting=1 before=995951904 after=995951904 verdict=PASS
+NATIVE_RESERVATION common_window=NOT_RUN ownership=UNESTABLISHED no_mapping_calls=1
+A2_NATIVE_COMPLETE verdict=PASS repeats=30 clock_backward=0

@@ -1,0 +1,2 @@
+qemu-system-x86_64: warning: There is possibly poor performance as the ram size  (0x30000000) is more then twice the size of max-ram-below-4g (268435456) and max-ram-below-4g is not a multiple of 1G.
+qemu-system-x86_64: terminating on signal 15 from pid 62 (/usr/bin/python3)

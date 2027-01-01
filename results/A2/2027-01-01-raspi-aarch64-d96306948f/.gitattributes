@@ -1,0 +1,2 @@
+# Preserve emitted logs verbatim; whitespace in evidence is not source formatting.
+raw/*.txt -whitespace

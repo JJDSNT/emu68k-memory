@@ -1,0 +1,14 @@
+target,contract,verdict,evidence_limit
+raspi-aarch64,standalone_C_observer,PASS,210 allocations + 35 independent lifetime checks; one complete boot
+raspi-aarch64,payload_charge_recovery,PASS,zero observed payload-cycle drift; counters overlap
+raspi-aarch64,generic_page_size_query,INCONCLUSIVE,UNAVAILABLE in selected instance; page/budget/residency NA
+raspi-aarch64,separate_virtual_ownership,NOT RUN,supported ownership contract unestablished
+raspi-aarch64,incremental_backing_reclaim,NOT RUN,ownership and accounted backing prerequisites unqualified
+raspi-aarch64,native_emulator_JIT_high_arena,BLOCKED,"matched module, active engine and actual span evidence absent"
+raspi-aarch64,native_performance_noninferiority,NOT RUN,no native paired timing protocol qualified
+raspi-aarch64,native_clipboard_chipset_guest_demand,NOT RUN,independent native fixtures unqualified; hosted supplementary
+raspi-aarch64,physical_residency_page_table_cost,NOT RUN,not measured
+raspi-aarch64,big_endian_hardware,BLOCKED,no suitable runtime used
+raspi-aarch64,owned_mapping_SMP,NOT RUN,exact kernel provenance not qualified
+raspi-aarch64,source_SDK_runtime_correspondence,INCONCLUSIVE,reported 8ccf1f6826 experimental control; exact hashes only
+raspi-aarch64,ordinary_high_placement,NOT RUN,1GiB board; all observed spans below4GiB

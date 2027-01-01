@@ -1,0 +1,21 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "038-native-capability-pilot",
+  "timestamp_utc": "2027-01-01T22:23:06.314404+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-pc-x86_64-d96306948f/scripts/run_qemu.py",
+    "native-capability-pilot",
+    "--command",
+    "C:A2Native 5"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 340,
+  "exit_code": 1,
+  "elapsed_ns": 301664118705,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nCOMMAND [\"xorriso\", \"-as\", \"mkisofs\", \"-quiet\", \"-R\", \"-J\", \"-V\", \"A2Native\", \"-o\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/runs/native-capability-pilot/volume.iso\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/runs/native-capability-pilot/stage\"]\n{\"qemu_exit_code\": 124, \"elapsed_seconds\": 300.12585407200004, \"complete_native_marker\": false, \"native_cpp_marker\": false, \"mapping_marker\": false, \"guest_transport\": \"inspect independent markers; exit alone is not a memory verdict\"}\n\n",
+  "stderr": "xorriso 1.5.6 : RockRidge filesystem manipulator, libburnia project.\n\n",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

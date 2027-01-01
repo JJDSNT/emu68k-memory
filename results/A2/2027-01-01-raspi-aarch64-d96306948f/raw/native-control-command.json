@@ -1,0 +1,33 @@
+{
+  "utc": "2027-01-01T22:40:07.749722+00:00",
+  "argv": [
+    "qemu-system-aarch64",
+    "-M",
+    "raspi3b",
+    "-accel",
+    "tcg,thread=multi",
+    "-m",
+    "1G",
+    "-kernel",
+    "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-raspi.img",
+    "-dtb",
+    "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/bcm2710-rpi-3-b.dtb",
+    "-initrd",
+    "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-bsp.rom",
+    "-drive",
+    "file=$HOME/emu68k-memory/.work/a2-native-aarch64-codex/runs/native-control/disk.qcow2,if=sd,format=qcow2",
+    "-serial",
+    "null",
+    "-serial",
+    "file:$HOME/emu68k-memory/.work/a2-native-aarch64-codex/runs/native-control/serial.log",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-nic",
+    "none",
+    "-no-reboot"
+  ],
+  "base_sha256": "720880b341477228ab5734732714aa69e9dfe8f72bc3cc3eb2ac695c4ec97d20",
+  "runner_sha256": "294b3d536b336a9f34e3c9bfde3d93afa1e9711d333a5206762429bda02bb2b6"
+}

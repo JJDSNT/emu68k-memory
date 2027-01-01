@@ -1,0 +1,7 @@
+{
+  "qemu_exit_code": 124,
+  "elapsed_seconds": 300.01082008399953,
+  "completed_observers": 2,
+  "scope": "exact experimental native control; source-to-binary provenance unqualified",
+  "base_unchanged": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "018-invalidate-source-cache",
+  "timestamp_utc": "2027-01-01T21:40:16.783401+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "-c",
+    "from pathlib import Path; import hashlib,json; p=Path(\".work/a2-native-x86_64-codex/build/mmake.cache\"); dest=p.parent.parent/\"mmake-cache-before-source-move.bin\"; print(json.dumps(dict(path=str(p),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size,reason=\"Source path changed at unchanged revision; invalidate only generated MetaMake path cache\"))); assert not dest.exists(); p.rename(dest)"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 30,
+  "exit_code": 0,
+  "elapsed_ns": 54273622,
+  "stdout": "{\"path\": \".work/a2-native-x86_64-codex/build/mmake.cache\", \"sha256\": \"ce526c31520fb8b7a10a35186ecc6814c32c60b4c1dfa3aa1e56a1aaae261445\", \"bytes\": 4001899, \"reason\": \"Source path changed at unchanged revision; invalidate only generated MetaMake path cache\"}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

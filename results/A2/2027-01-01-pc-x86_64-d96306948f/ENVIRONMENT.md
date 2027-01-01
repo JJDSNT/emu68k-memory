@@ -43,3 +43,20 @@ records the complete existing archive input links. All generated files/downloads
 remain in the owned workspace; no compiler rebuild or reference promotion.
 Original failures and full persistent build logs are retained. No runtime
 qualification follows from resolving a preparation failure.
+
+## Actual runtime and corrected image availability
+
+See EXISTING-IMAGES.md and RUNTIME-PLAN.md amendments: existing experimental
+PC/AArch64 images were available outside the central qualified-pair inventory.
+The PC fixture reuses only an owned snapshot of the existing FAT volume, with
+our own pinned native kernel modules and probe binaries. The initial assertion
+above that another agent's image would not be used describes the first plan;
+the explicit pre-measurement amendment supersedes it without changing originals.
+Filesystem libraries have mixed/unqualified provenance. The complete default
+image, USB, C++ runtime and central pair remain unqualified.
+
+Actual successful boot: i440fx8.2, TCG multi-thread, max CPU,2vCPUs,768MiB,
+max-ram-below-4g256MiB, IDE qcow2 overlay, debug=serial, no network. Native boot
+reports64-bit SMP compiled Jan1,2027; probe sees2CPUs. Hardware/KVM and hosted
+memory semantics are not substituted. The VM hits its300s bound after complete
+probe/mapping output; guest poweroff is not established. Two native boots total.

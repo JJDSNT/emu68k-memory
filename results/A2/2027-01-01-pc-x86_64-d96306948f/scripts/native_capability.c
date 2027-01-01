@@ -36,14 +36,16 @@ int main(int argc,char **argv) {
     }
     TimerBase=timer->tr_node.io_Device; struct EClockVal first; hz=ReadEClock(&first);
     KernelBase=OpenResource("kernel.resource");
-    emit("A2_NATIVE_BEGIN source=d96306948f target=pc-x86_64-smp runtime=standalone clock=ReadEClock hz=%lu pointer_bytes=%lu repeats=%d\n",(unsigned long)hz,(unsigned long)sizeof(void *),repeats);
+    emit("A2_NATIVE_BEGIN source=d96306948f target=pc-x86_64-smp runtime=standalone clock=ReadEClock hz=%lu pointer_bytes=%lu repeats=%d cpu_count=%lu\n",(unsigned long)hz,(unsigned long)sizeof(void *),repeats,(unsigned long)(KernelBase?KrnGetCPUCount():0));
     UQUAD last=tick(),start=last,min=~(UQUAD)0,max=0; int zeros=0,backward=0;
     for(int i=0;i<20000;++i) { UQUAD now=tick(); if(now<last) ++backward; else if(now==last) ++zeros; else { UQUAD d=now-last; if(d<min) min=d; if(d>max) max=d; } last=now; }
     emit("NATIVE_CLOCK reads=20000 hz=%lu zero=%d backward=%d min_positive_ticks=%llu max_ticks=%llu total_ticks=%llu\n",(unsigned long)hz,zeros,backward,(unsigned long long)(min==~(UQUAD)0?0:min),(unsigned long long)max,(unsigned long long)(last-start));
     ULONG page=0xa5a5a5a5; IPTR pagefree=(IPTR)-1,pagetotal=(IPTR)-1;
-    struct TagItem query[]={{KMS_PageSize,(IPTR)&page},{KMS_Free,(IPTR)&pagefree},{KMS_Total,(IPTR)&pagetotal},{TAG_DONE,0}};
+    /* Page-size-only does not traverse/cast active native MemHeaders. Do not
+       query legacy page-budget statistics before allocator compatibility. */
+    struct TagItem query[]={{KMS_PageSize,(IPTR)&page},{TAG_DONE,0}};
     ULONG stat=KernelBase?KrnStatMemoryA(0,query):0;
-    if(stat) emit("NATIVE_PAGE_STAT available=1 page_bytes=%lu free=%llu total=%llu\n",(unsigned long)page,(unsigned long long)pagefree,(unsigned long long)pagetotal);
+    if(stat) emit("NATIVE_PAGE_STAT available=1 page_bytes=%lu free=NA total=NA reason=page_budget_compatibility_unestablished\n",(unsigned long)page);
     else emit("NATIVE_PAGE_STAT available=0 page_bytes=NA free=NA total=NA sentinel_unchanged=%d no_page_alloc_calls=1\n",page==0xa5a5a5a5&&pagefree==(IPTR)-1&&pagetotal==(IPTR)-1);
     /* Public startup descriptions; advisory counters may change on another CPU.
        Forbid scopes this task and is not a global SMP allocator lock. */

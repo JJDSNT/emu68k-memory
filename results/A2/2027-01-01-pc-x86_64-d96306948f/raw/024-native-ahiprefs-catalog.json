@@ -1,0 +1,24 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "024-native-ahiprefs-catalog",
+  "timestamp_utc": "2027-01-01T22:14:49.696612+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "git",
+    "-C",
+    ".work/a2-native-x86_64-codex/source",
+    "submodule",
+    "update",
+    "--init",
+    "--depth=1",
+    "workbench/devs/AHI/AHI/translations"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 120,
+  "exit_code": 0,
+  "elapsed_ns": 1067661940,
+  "stdout": "Submodule path 'workbench/devs/AHI/AHI/translations': checked out '7fdb61522b6a997c1fd2646b94452829d0d75dae'\n",
+  "stderr": "Submodule 'workbench/devs/AHI/AHI/translations' (https://github.com/aros-translation-team/ahi-prefs.git) registered for path 'workbench/devs/AHI/AHI/translations'\nCloning into '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source/workbench/devs/AHI/AHI/translations'...\n",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

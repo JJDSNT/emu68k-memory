@@ -1,0 +1,20 @@
+{
+  "utc": "2027-01-01T22:46:29.480127+00:00",
+  "A1_tree_preserved": true,
+  "hosted_unchanged": true,
+  "legacy_checksum_files_verified": {
+    "results/A1/2026-12-31-linux-x86_64-d96306948f": 128,
+    "results/A2/2026-12-31-linux-x86_64-d96306948f": 489
+  },
+  "native_rows_verified": "210 allocation + 35 independent lifetime rows per target",
+  "original_native_images": [
+    {
+      "source": "$HOME/aros-crt/.work/pc/disk-k0.img",
+      "unchanged_sha256": "2c2b3d8352c3b48410f671229d043e0f3eeea5958478d9772b316de67ea9eb1a"
+    },
+    {
+      "source": "$HOME/aros-crt/.work/a64/card.img",
+      "unchanged_sha256": "c3d1b130fa608f1d7b5fb12a37f1729951312cdfce01db7cc9d098533cfafff9"
+    }
+  ]
+}

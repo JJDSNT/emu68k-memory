@@ -1,0 +1,29 @@
+{
+  "timing": "post-compilation inventory; C++ did not link",
+  "clients": [
+    {
+      "name": "A2Native",
+      "source_sha256": "db32e6ed93718a5c2bfc220119014f10c136dc7f374ce2e302ca818ca1c7702f",
+      "binary_sha256": "1da878ee382c6d8e76f72f7d95cce2a8ee2ba0327f317a5130493ac3a3c72b9d",
+      "source": "results/A2/2027-01-01-pc-x86_64-d96306948f/scripts/native_capability.c",
+      "source_mtime_ns": 1798841760468201189,
+      "binary_mtime_ns": 1798842153297606752
+    },
+    {
+      "name": "smpmmap",
+      "source_sha256": "88fb463e8130373a7218bb7464b4a93515fdba6f2a9d20c9170602e8523c6150",
+      "binary_sha256": "a1245d5e80625494a4eff3012704980c1f5652fe36355248cf85afc4113359ac",
+      "source": ".work/a2-native-x86_64-codex/source/developer/debug/test/smp/smpmmap.c",
+      "source_mtime_ns": 1798839459746643170,
+      "binary_mtime_ns": 1798842153774741027
+    },
+    {
+      "name": "A2PowerOff",
+      "source_sha256": "9eb459bac11208b54147e2fbf0b4d8a4e8aa566cb3400845e86c06eec626d78a",
+      "binary_sha256": "65f9aa879f51d1c25663c693a701681ca1e5c11e8af1bacc60fe6f672c12dd97",
+      "source": ".work/a2-native-x86_64-codex/source/workbench/c/Shutdown.c",
+      "source_mtime_ns": 1798839460627232044,
+      "binary_mtime_ns": 1798842153474069929
+    }
+  ]
+}

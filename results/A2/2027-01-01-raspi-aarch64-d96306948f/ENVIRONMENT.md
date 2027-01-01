@@ -11,3 +11,17 @@ exact board/boot support must be checked. No big-endian qualification follows.
 Other agents own central AArch64 source/build work; they remain untouched.
 No native AArch64 measurement or runtime equivalence is claimed. New evidence
 will distinguish source facts, compiler/build results and actual native boots.
+
+## Existing control amendment and actual boot
+
+The initial freeze above describes intended d96306948f runtime qualification.
+Subsequent inventory found existing experimental native images. RUNTIME-PLAN.md
+explicitly freezes an exploratory control before compilation/measurement:
+reported baseline8ccf1f6826, exact source-to-binary correspondence unqualified.
+Directory source label remains the source investigation; no runtime d963 claim.
+Own snapshots of ctl kernel/BSP/DTB and card.img, exact hashes in raw003,
+read-only existing control Developer include/lib, explicit owned sysroot,
+GCC16.2/binutils2.47, no OS/toolchain build or other owner's modifications.
+QEMU8.2.2 raspi3b TCG1GiB,4CPUs visible, one native boot, no network/fixed ports.
+Native C observers complete pilot5/repeat30; ownership/map/JIT gates remain open.
+Little-endian emulation does not qualify big-endian execution or real hardware.

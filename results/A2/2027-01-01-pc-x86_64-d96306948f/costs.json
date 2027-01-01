@@ -1,0 +1,20 @@
+{
+  "first_build_utc": "2027-01-01T21:23:05.165171+00:00",
+  "last_compile_command_utc": "2027-01-01T22:22:31.937168+00:00",
+  "wall_first_build_to_last_compile_seconds": 3568.9784207344055,
+  "compiler_budget_seconds": 3600,
+  "new_compiler_build": false,
+  "selected_runtime_built": "libatomic",
+  "storage": [
+    {
+      "workspace": ".work/a2-native-x86_64-codex",
+      "allocated_bytes": 5540958208,
+      "budget_bytes": 10737418240
+    },
+    {
+      "workspace": ".work/a2-native-aarch64-codex",
+      "allocated_bytes": 115863552,
+      "budget_bytes": 10737418240
+    }
+  ]
+}
