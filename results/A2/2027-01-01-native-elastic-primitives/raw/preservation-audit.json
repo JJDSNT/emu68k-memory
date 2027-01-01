@@ -1,0 +1,27 @@
+{
+  "utc": "2027-01-01T23:25:54.386650+00:00",
+  "frozen_campaign_files_verified": {
+    "results/A1/2026-12-31-linux-x86_64-d96306948f": 128,
+    "results/A2/2026-12-31-linux-x86_64-d96306948f": 489,
+    "results/A2/2027-01-01-pc-x86_64-d96306948f": 92,
+    "results/A2/2027-01-01-raspi-aarch64-d96306948f": 33
+  },
+  "A1_tree_preserved": true,
+  "old_reports_unchanged": true,
+  "native_inputs": [
+    {
+      "target": "x86_64",
+      "original_image_sha256": "2c2b3d8352c3b48410f671229d043e0f3eeea5958478d9772b316de67ea9eb1a",
+      "prepared_bases_unchanged": true
+    },
+    {
+      "target": "aarch64",
+      "original_image_sha256": "c3d1b130fa608f1d7b5fb12a37f1729951312cdfce01db7cc9d098533cfafff9",
+      "prepared_bases_unchanged": true
+    }
+  ],
+  "extension_boots": 8,
+  "extension_cycles": 280,
+  "physical_replacements": 70,
+  "jit_checks": 184
+}

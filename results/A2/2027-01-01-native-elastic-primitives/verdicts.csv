@@ -1,0 +1,33 @@
+target,contract,verdict,scope_evidence
+x86_64,native_environment,PASS,four isolated TCG boots; exact hashes; provenance limits in ENVIRONMENT
+x86_64,unbacked_reservation_MEMF_VIRTUAL,FAIL,16 small flag checks charge native RAM; eight4GiB requests return NULL; selected API purpose unavailable
+x86_64,independent_virtual_range_ownership,NOT RUN,no usable existing public contract identified; no unowned address used
+x86_64,nonidentity_contiguous_view,PASS,140cycles with marker and cross-page byte checks
+x86_64,shrink_live_pointer_stability,PASS,140unmap/free/reback cycles; remaining page markers stable
+x86_64,physical_replacement_at_same_offset,PASS,35cycles; old backing live in independent witness while distinct B2 mapped
+x86_64,unmap_alone_returns_payload,FAIL,zero counter recovery; operation only removes mapping
+x86_64,backing_FreeMem_recovery_and_reuse,PASS,12288bytes returned per block; independently reusable old physical page
+x86_64,full_mapping_metadata_recovery,FAIL,8192bytes retained at first mapping split in every boot
+x86_64,later_cycle_accounting_drift,PASS,zero after first-use cost in each boot
+x86_64,generic_alias_aware_vtop,FAIL,140answers equal virtual window rather than known donor
+x86_64,complete_4GiB_guest_map,NOT RUN,no range owner; ULONG capacity/exclusive endpoints require changes
+x86_64,native_translated_JIT,PASS,23checks x4boots; real translated counters and code cache growth
+x86_64,sparse_m68kemu_interpreter_JIT_integration,NOT RUN,no R2/provider implemented; JIT probe uses fully backed64KiB
+x86_64,hardware_DMA_or_residency,NOT RUN,no transfer or host physical residency measurement
+x86_64,arbitrary_concurrent_mapping,NOT RUN,single mapping caller; earlier PC smpmmap is separate finite evidence
+aarch64,native_environment,PASS,four isolated TCG boots; exact hashes; provenance limits in ENVIRONMENT
+aarch64,unbacked_reservation_MEMF_VIRTUAL,FAIL,16 small flag checks charge native RAM; eight4GiB requests return NULL; selected API purpose unavailable
+aarch64,independent_virtual_range_ownership,NOT RUN,no usable existing public contract identified; no unowned address used
+aarch64,nonidentity_contiguous_view,PASS,140cycles with marker and cross-page byte checks
+aarch64,shrink_live_pointer_stability,PASS,140unmap/free/reback cycles; remaining page markers stable
+aarch64,physical_replacement_at_same_offset,PASS,35cycles; old backing live in independent witness while distinct B2 mapped
+aarch64,unmap_alone_returns_payload,FAIL,zero counter recovery; operation only removes mapping
+aarch64,backing_FreeMem_recovery_and_reuse,PASS,12288bytes returned per block; independently reusable old physical page
+aarch64,full_mapping_metadata_recovery,FAIL,8192bytes retained at first mapping split in every boot
+aarch64,later_cycle_accounting_drift,PASS,zero after first-use cost in each boot
+aarch64,generic_alias_aware_vtop,FAIL,140answers equal virtual window rather than known donor
+aarch64,complete_4GiB_guest_map,NOT RUN,no range owner; ULONG capacity/exclusive endpoints require changes
+aarch64,native_translated_JIT,PASS,23checks x4boots; real translated counters and code cache growth
+aarch64,sparse_m68kemu_interpreter_JIT_integration,NOT RUN,no R2/provider implemented; JIT probe uses fully backed64KiB
+aarch64,hardware_DMA_or_residency,NOT RUN,no transfer or host physical residency measurement
+aarch64,arbitrary_concurrent_mapping,NOT RUN,single mapping caller; earlier PC smpmmap is separate finite evidence

@@ -1,0 +1,31 @@
+{
+  "measure": "allocated workspace bytes; wall intervals include idle time, not compiler CPU",
+  "targets": {
+    "x86_64": {
+      "allocated_bytes": 5596037120,
+      "budget_bytes": 10737418240,
+      "last_preparation_wall_since_first_compile_seconds": 514.5529804229736,
+      "new_phase_compile_budget_seconds": 600,
+      "native_boots": 4,
+      "vm_elapsed_seconds": [
+        2.5039840120007284,
+        2.4318044780011405,
+        2.2387908159998915,
+        2.438476871000603
+      ]
+    },
+    "aarch64": {
+      "allocated_bytes": 337268736,
+      "budget_bytes": 10737418240,
+      "last_preparation_wall_since_first_compile_seconds": 520.6933836936951,
+      "new_phase_compile_budget_seconds": 600,
+      "native_boots": 4,
+      "vm_elapsed_seconds": [
+        4.827478684999733,
+        4.0667736230006994,
+        4.034460241999113,
+        4.034190178999779
+      ]
+    }
+  }
+}

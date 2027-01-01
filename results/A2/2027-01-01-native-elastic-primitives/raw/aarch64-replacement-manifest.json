@@ -1,0 +1,50 @@
+{
+  "utc": "2027-01-01T23:15:30.824762+00:00",
+  "target": "aarch64",
+  "argv": [
+    "qemu-system-aarch64",
+    "-M",
+    "raspi3b",
+    "-accel",
+    "tcg,thread=multi",
+    "-m",
+    "1G",
+    "-kernel",
+    "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-raspi.img",
+    "-dtb",
+    "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/bcm2710-rpi-3-b.dtb",
+    "-initrd",
+    "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-bsp.rom",
+    "-drive",
+    "file=$HOME/emu68k-memory/.work/a2-native-aarch64-codex/elastic-primitives/runs/replacement/disk.qcow2,if=sd,format=qcow2",
+    "-serial",
+    "null",
+    "-serial",
+    "file:$HOME/emu68k-memory/.work/a2-native-aarch64-codex/elastic-primitives/runs/replacement/serial.log",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-nic",
+    "none",
+    "-no-reboot"
+  ],
+  "boot_inputs": {
+    "aros-aarch64-raspi.img": {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-raspi.img",
+      "sha256": "756f27a13966173c3394294d9a3381378238704b3aa09ac03167727ee6dce7e5"
+    },
+    "aros-aarch64-bsp.rom": {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/aros-aarch64-bsp.rom",
+      "sha256": "9f498477e4d128dc6cffaa18fa16ecf42b9751a724704ac2be50fd3dc6ecd8e1"
+    },
+    "bcm2710-rpi-3-b.dtb": {
+      "path": "$HOME/emu68k-memory/.work/a2-native-aarch64-codex/boot/bcm2710-rpi-3-b.dtb",
+      "sha256": "cd922193672e391b6194d6d94e34ffab6fc154205375fcfb362cad191f7f8aae"
+    }
+  },
+  "base_sha256": "3d511446a27a865809460e8984c81aa8599177c8765e47308bdf465f5ccbfccd",
+  "runner_sha256": "7bb6b44ebe31c4dbf7ccab7428e1554f92a1c72ed81ce3ff42d53f81035b4aa3",
+  "timeout_seconds": 300,
+  "early_stop": "pipeline marker, explicitly not a guest shutdown proof"
+}

@@ -1,0 +1,235 @@
+{
+  "schema": "a2-elastic-primitives-analysis-v1",
+  "boots": [
+    {
+      "target": "x86_64",
+      "run": "primary",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 48,
+      "jit_base": "0000000100686170",
+      "jit_end": "0000000100696170",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "ba8f9ec6a5a3176196cf828a2a3fccf1625b095587f875a267cdc65c08a6b7d0"
+    },
+    {
+      "target": "x86_64",
+      "run": "replica1",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 48,
+      "jit_base": "0000000100686170",
+      "jit_end": "0000000100696170",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "553d4d0c409b9cd8319e612870d4e0861c976f84fd573a2de8744f352b7ee335"
+    },
+    {
+      "target": "x86_64",
+      "run": "replica2",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 48,
+      "jit_base": "0000000100686170",
+      "jit_end": "0000000100696170",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "cc64d2c1d7260d71b0f96cb93e0575fc9cce9d3c65706fa88d124b331ff97044"
+    },
+    {
+      "target": "x86_64",
+      "run": "replacement",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 48,
+      "jit_base": "0000000100686170",
+      "jit_end": "0000000100696170",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "1bcfd1b97bac651edca91aa5a7e0f31c42ade77c89a2a80054428a2b64937a1d"
+    },
+    {
+      "target": "aarch64",
+      "run": "primary",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 39,
+      "jit_base": "00000000003ecc40",
+      "jit_end": "00000000003fcc40",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "fcca722749d7941f5caa4c671243ae8ea347d8b29a9a92545801cbfe06fc7107"
+    },
+    {
+      "target": "aarch64",
+      "run": "replica1",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 39,
+      "jit_base": "00000000003ecc20",
+      "jit_end": "00000000003fcc20",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "585e3b3dd64722549706ea202d12a90ed875006a28299707b6840f5192054c37"
+    },
+    {
+      "target": "aarch64",
+      "run": "replica2",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 39,
+      "jit_base": "00000000003ecc40",
+      "jit_end": "00000000003fcc40",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "6c2c4ca629cb23fd9d667ae48efe2e4a2a1c793a62ef9ecb59b3a09bf4602848"
+    },
+    {
+      "target": "aarch64",
+      "run": "replacement",
+      "cycles": 35,
+      "first_retained_bytes": 8192,
+      "later_retained_bytes": 0,
+      "active_va_bits": 39,
+      "jit_base": "00000000003ecc40",
+      "jit_end": "00000000003fcc40",
+      "jit_checks": 23,
+      "jit_stats": {
+        "blocks": 11,
+        "translated_instructions": 25,
+        "runs": 30,
+        "invalidations": 1,
+        "code_bytes": 1048576,
+        "retired": 4014
+      },
+      "final_code_bytes": 2097152,
+      "serial_sha256": "6a56719a1402b3d7f64c121317ab2f4fa840ec76271cb19008adbf8a6eadc46c"
+    }
+  ],
+  "targets": {
+    "x86_64": {
+      "independent_boots": 4,
+      "cycles": 140,
+      "distinct_physical_replacement_cycles": 35,
+      "same_physical_reuse_cycles": 105,
+      "flag_checks": 16,
+      "four_gib_attempts": 8,
+      "backing_release_bytes_each": 12288,
+      "first_mapping_retained_bytes_each_boot": 8192,
+      "later_cycle_drift_bytes": 0,
+      "jit_checks": 92,
+      "alias_translation_matches": 0,
+      "operation_us_descriptive_TCG": {
+        "map_us": {
+          "median": 447.9625873715617,
+          "minimum": 190.2479089491946,
+          "maximum": 1302.401984612548
+        },
+        "unmap_us": {
+          "median": 229.638445163345,
+          "minimum": 104.76206439933623,
+          "maximum": 1469.1831911362913
+        },
+        "reback_us": {
+          "median": 209.52412879867245,
+          "minimum": 104.76206439933623,
+          "maximum": 1543.7737809886187
+        }
+      }
+    },
+    "aarch64": {
+      "independent_boots": 4,
+      "cycles": 140,
+      "distinct_physical_replacement_cycles": 35,
+      "same_physical_reuse_cycles": 105,
+      "flag_checks": 16,
+      "four_gib_attempts": 8,
+      "backing_release_bytes_each": 12288,
+      "first_mapping_retained_bytes_each_boot": 8192,
+      "later_cycle_drift_bytes": 0,
+      "jit_checks": 92,
+      "alias_translation_matches": 0,
+      "operation_us_descriptive_TCG": {
+        "map_us": {
+          "median": 363.0,
+          "minimum": 126.0,
+          "maximum": 807.0
+        },
+        "unmap_us": {
+          "median": 156.0,
+          "minimum": 17.0,
+          "maximum": 903.0
+        },
+        "reback_us": {
+          "median": 154.5,
+          "minimum": 18.0,
+          "maximum": 1015.0
+        }
+      }
+    }
+  }
+}

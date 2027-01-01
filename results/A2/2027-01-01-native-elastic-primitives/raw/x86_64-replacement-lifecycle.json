@@ -1,0 +1,10 @@
+{
+  "utc": "2027-01-01T23:15:28.283724+00:00",
+  "target": "x86_64",
+  "stop_reason": "pipeline_complete",
+  "qemu_exit": -15,
+  "elapsed_seconds": 2.2387908159998915,
+  "observer_completions": 2,
+  "scientific_verdict": "read independent rows; transport alone is not a PASS",
+  "base_unchanged": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "a2-command-v1",
+  "run_id": "012-x86_64-replacement-prepare",
+  "timestamp_utc": "2027-01-01T23:14:47.818094+00:00",
+  "command": [
+    "rtk",
+    "proxy",
+    "python3",
+    "results/A2/2027-01-01-native-elastic-primitives/scripts/prepare_replace.py",
+    "x86_64"
+  ],
+  "cwd": "$HOME/emu68k-memory",
+  "timeout_seconds": 150,
+  "exit_code": 0,
+  "elapsed_ns": 3943739737,
+  "stdout": "COMMAND [\"bash\", \"$HOME/aros-sdk/tools/disk-check.sh\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex\", \"10\"]\nCOMMAND [\"git\", \"-C\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source\", \"diff\", \"--exit-code\"]\nCOMMAND [\"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc\", \"--sysroot=$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer\", \"-O2\", \"-mcmodel=large\", \"-static\", \"-m64\", \"-mno-red-zone\", \"-mno-ms-bitfields\", \"$HOME/emu68k-memory/results/A2/2027-01-01-native-elastic-primitives/scripts/elastic_replace_probe.c\", \"-o\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/C/A2ElasticReplace\"]\nCOMMAND [\"cp\", \"--reflink=auto\", \"--sparse=always\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared.img\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared-replacement.img\"]\nCOMMAND [\"mcopy\", \"-oQ\", \"-i\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared-replacement.img@@1M\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/C/A2ElasticReplace\", \"::/C/\"]\nCOMMAND [\"mcopy\", \"-oQ\", \"-i\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/prepared-replacement.img@@1M\", \"$HOME/emu68k-memory/.work/a2-native-x86_64-codex/elastic-primitives/Startup-Replacement\", \"::/S/Startup-Sequence\"]\n{\n  \"utc\": \"2027-01-01T23:14:51.155891+00:00\",\n  \"target\": \"x86_64\",\n  \"input_base_sha256\": \"0dbc4021234027872bb32c1f49915198d5878d9fbe14e120a6426205c0025f94\",\n  \"prepared_sha256\": \"12c564954f3aff2318e93471682067d34aa2e43a7196443540c977d656e6d162\",\n  \"startup_sha256\": \"24d9c6cfb67c83da1f5833d36aa9c5235ad36672c0409dd1f2ec4e5b3760b898\",\n  \"client_sha256\": \"6aac9ce513f4bd20de30f47ff25faf3c2e96109e66fe92d7a96d8db944f824b8\",\n  \"source_sha256\": \"4cfa6129615a289bdcbcd099fb0e1cf54d989f11c070cfeb9d9cd61d28899618\",\n  \"elapsed_since_compile_start_seconds\": 514.5529804229736\n}\n",
+  "stderr": "",
+  "redactions": "Literal home path prefix replaced with $HOME; output otherwise retained"
+}

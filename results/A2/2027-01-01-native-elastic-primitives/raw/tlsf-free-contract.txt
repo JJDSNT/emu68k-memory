@@ -1,0 +1,210 @@
+FILE rom/kernel/tlsf.c SHA256 e745a05832c12a8aa19988fdad79f602319a225f5ffb20101cc8c6b6a1240876
+835: 
+836:     mhe->mhe_MemHeader.mh_Free = tlsf->free_size;
+837: 
+838:     if (((ULONG)(IPTR)mhe->mhe_MemHeader.mh_First) & MEMF_SEM_PROTECTED)
+839:         ReleaseSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
+840: 
+841:     return ptr;
+842: }
+843: 
+844: 
+845: void tlsf_freevec(struct MemHeaderExt * mhe, APTR ptr)
+846: {
+847:     tlsf_t *tlsf = (tlsf_t *)mhe->mhe_UserData;
+848:     bhdr_t *fb;
+849:     bhdr_t *next;
+850:     tlsf_area_t * area;
+851: 
+852:     if (unlikely(!ptr))
+853:         return;
+854: 
+855:     fb = MEM_TO_BHDR(ptr);
+856: 
+857:     BOOL sem_protected = !!(((ULONG)(IPTR)mhe->mhe_MemHeader.mh_First) & MEMF_SEM_PROTECTED);
+858:     if (sem_protected)
+859:         ObtainSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
+860: 
+861:     if (unlikely(!tlsf_block_in_area(tlsf, fb)))
+862:         tlsf_fail_corruption(mhe, tlsf, "FREE outside TLSF area", fb, -1, -1);
+863: 
+864:     if (unlikely(FREE_BLOCK(fb)))
+865:         tlsf_fail_corruption(mhe, tlsf, "double free", fb, -1, -1);
+866: 
+867:     /* Mark block as free */
+868:     SET_FREE_BLOCK(fb);
+869: 
+870:     /* adjust free size field on tlsf */
+871:     tlsf->free_size += GET_SIZE(fb);
+872: 
+873:     /* Try to merge with previous and next blocks (if free) */
+874:     fb = MERGE_PREV(mhe, tlsf, fb);
+875:     fb = MERGE_NEXT(mhe, tlsf, fb);
+876: 
+877:     /* Tell next block that previous one is free. Also update the prev link in case it changed */
+878:     next = GET_NEXT_BHDR(fb, GET_SIZE(fb));
+879:     SET_FREE_PREV_BLOCK(next);
+880:     next->header.prev = fb;
+881: 
+882:     /* Check if this was the last used block of an autogrown area */
+883:     area = fb->header.prev->header.prev == NULL ? (tlsf_area_t *)fb->header.prev->mem : NULL;
+884:     if (area != NULL && area->end == next && area->autogrown == 1)
+885:         tlsf_release_memory_area(mhe, area);
+886:     else
+887:     {
+888:         /* Insert free block into the proper list */
+889:         INSERT_FREE_BLOCK(mhe, tlsf, fb);
+890:     }
+891: 
+892:     mhe->mhe_MemHeader.mh_Free = tlsf->free_size;
+893: 
+894:     if (sem_protected)
+895:         ReleaseSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
+896: 
+897: 
+898: }
+899: 
+900: void tlsf_freemem(struct MemHeaderExt * mhe, APTR ptr, IPTR size)
+901: {
+902:     (void)size;
+903:     tlsf_freevec(mhe, ptr);
+904: }
+905: 
+906: void * tlsf_realloc(struct MemHeaderExt *mhe, APTR ptr, IPTR new_size)
+907: {
+908:     tlsf_t *tlsf = (tlsf_t *)mhe->mhe_UserData;
+909:     bhdr_t *b;
+910:     bhdr_t *bnext;
+1518: 
+1519:     flags |= MEMF_MANAGED;
+1520: 
+1521:     struct MemHeaderExt *mhe = start;
+1522: 
+1523:     mhe->mhe_Magic         = MEMHEADER_EXT_MAGIC;
+1524: 
+1525:     mhe->mhe_DestroyPool   = destroy_Pool;
+1526:     mhe->mhe_InitPool      = init_Pool;
+1527: 
+1528:     mhe->mhe_Alloc         = tlsf_malloc;
+1529:     mhe->mhe_AllocVec      = tlsf_malloc;
+1530:     mhe->mhe_AllocAligned  = tlsf_malloc_aligned;
+1531:     mhe->mhe_AllocVecAligned=tlsf_malloc_aligned;
+1532:     mhe->mhe_Free          = tlsf_freemem;
+1533:     mhe->mhe_FreeVec       = tlsf_freevec;
+1534:     mhe->mhe_AllocAbs      = tlsf_allocabs;
+1535:     mhe->mhe_ReAlloc       = tlsf_realloc;
+1536:     mhe->mhe_Avail         = tlsf_avail;
+1537:     mhe->mhe_InBounds      = tlsf_in_bounds;
+1538: 
+1539:     mhe->mhe_MemHeader.mh_Node.ln_Succ    = NULL;
+1540:     mhe->mhe_MemHeader.mh_Node.ln_Pred    = NULL;
+
+ALIGNED IMPLEMENTATION, source inspection only
+738:     tlsf_t *tlsf = (tlsf_t *)mhe->mhe_UserData;
+739:     void * ptr;
+740:     bhdr_t *b;
+741: 
+742:     if (((ULONG)(IPTR)mhe->mhe_MemHeader.mh_First) & MEMF_SEM_PROTECTED)
+743:         ObtainSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
+744: 
+745:     size = ROUNDUP(size);
+746: 
+747:     D(nbug("[Kernel:TLSF] %s(%p, %lx, %u)\n", __PRETTY_FUNCTION__, mhe, size, align));
+748: 
+749:     /* Adjust align to the top nearest power of two */
+750:     align = 1 << MS(align);
+751: 
+752:     D(nbug("[Kernel:TLSF] %s: adjusted align = %u\n", __PRETTY_FUNCTION__, align));
+753: 
+754:     ptr = tlsf_malloc(mhe, size+align, flags);
+755: 
+756:     if (!ptr)
+757:     {
+758:         if (((ULONG)(IPTR)mhe->mhe_MemHeader.mh_First) & MEMF_SEM_PROTECTED)
+759:             ReleaseSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
+760: 
+761:         return ptr;
+762:     }
+763: 
+764:     b = MEM_TO_BHDR(ptr);
+765: 
+766:     D(nbug("[Kernel:TLSF] %s: allocated region @%p\n", __PRETTY_FUNCTION__, ptr));
+767: 
+768:     if (align > SIZE_ALIGN)
+769:     {
+770:         void *aligned_ptr = (void *)(((IPTR)ptr + align - 1) & ~(align - 1));
+771:         bhdr_t *aligned_bhdr = MEM_TO_BHDR(aligned_ptr);
+772:         IPTR diff_begin = (IPTR)aligned_bhdr - (IPTR)b;
+773:         IPTR diff_end = (IPTR)GET_NEXT_BHDR(b, GET_SIZE(b)) - (IPTR)GET_NEXT_BHDR(aligned_bhdr, size);
+774: 
+775:         SET_SIZE(aligned_bhdr, size);
+776: 
+777:         if (aligned_ptr != ptr)
+778:         {
+779:             D(nbug("[Kernel:TLSF] %s: aligned ptr: %p\n", __PRETTY_FUNCTION__, aligned_ptr));
+780:             D(nbug("[Kernel:TLSF] %s: difference begin: %d\n", __PRETTY_FUNCTION__, diff_begin));
+781:             D(nbug("[Kernel:TLSF] %s: difference end: %d\n", __PRETTY_FUNCTION__, diff_end));
+782: 
+783:             if (diff_begin > 0)
+784:             {
+785:                 SET_SIZE(b, diff_begin - ROUNDUP(sizeof(hdr_t)));
+786: 
+787:                 tlsf->free_size += GET_SIZE(b);
+788: 
+789:                 aligned_bhdr->header.prev = b;
+790:                 SET_FREE_PREV_BLOCK(aligned_bhdr);
+791:                 SET_FREE_BLOCK(b);
+792: 
+793:                 b = MERGE_PREV(mhe, tlsf, b);
+794: 
+795:                 D(nbug("[Kernel:TLSF] %s: block @%p, b->next %p\n", __PRETTY_FUNCTION__, b, GET_NEXT_BHDR(b, GET_SIZE(b))));
+796: 
+797:                 /* Insert free block into the proper list */
+798:                 INSERT_FREE_BLOCK(mhe, tlsf, b);
+799:             }
+800: 
+801:             ptr = &aligned_bhdr->mem[0];
+802:         }
+803: 
+804:         if (diff_end > 0)
+805:         {
+806:             bhdr_t *b1 = GET_NEXT_BHDR(aligned_bhdr, GET_SIZE(aligned_bhdr));
+807:             bhdr_t *next;
+808: 
+809:             b1->header.prev = aligned_bhdr;
+810: 
+811:             SET_SIZE(b1, diff_end - ROUNDUP(sizeof(hdr_t)));
+812:             SET_BUSY_PREV_BLOCK(b1);
+813:             SET_FREE_BLOCK(b1);
+814: 
+815:             next = GET_NEXT_BHDR(b1, GET_SIZE(b1));
+816:             next->header.prev = b1;
+817:             SET_FREE_PREV_BLOCK(next);
+818: 
+819:             b1 = MERGE_NEXT(mhe, tlsf, b1);
+820: 
+821:             INSERT_FREE_BLOCK(mhe, tlsf, b1);
+822:         }
+823:     }
+824: 
+825:     D({
+826:         bhdr_t *b2 = b;
+827:         while(b2 && GET_SIZE(b2))
+828:         {
+829:             nbug("[Kernel:TLSF] %s: bhdr %p, mem %p, size=%08x, flags=%x, prev=%p\n",
+830:                     __PRETTY_FUNCTION__, b2, &b2->mem[0], GET_SIZE(b2), GET_FLAGS(b2), b2->header.prev);
+831: 
+832:             b2 = GET_NEXT_BHDR(b2, GET_SIZE(b2));
+833:         }
+834:     });
+835: 
+836:     mhe->mhe_MemHeader.mh_Free = tlsf->free_size;
+837: 
+838:     if (((ULONG)(IPTR)mhe->mhe_MemHeader.mh_First) & MEMF_SEM_PROTECTED)
+839:         ReleaseSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
+840: 
+841:     return ptr;
+842: }
+843: 
+844: 
+845: void tlsf_freevec(struct MemHeaderExt * mhe, APTR ptr)

@@ -1,0 +1,10 @@
+{
+  "utc": "2027-01-01T23:14:57.582734+00:00",
+  "target": "aarch64",
+  "input_base_sha256": "a9df80c373b316bd611dff4a054e2fb74150214def45d62b7b9bd63d8d899393",
+  "prepared_sha256": "3d511446a27a865809460e8984c81aa8599177c8765e47308bdf465f5ccbfccd",
+  "startup_sha256": "24d9c6cfb67c83da1f5833d36aa9c5235ad36672c0409dd1f2ec4e5b3760b898",
+  "client_sha256": "e3f1987bf76c5aae1cc3d15bd3487d4e1f9cba31f0c26c03442f48e30fbafea1",
+  "source_sha256": "4cfa6129615a289bdcbcd099fb0e1cf54d989f11c070cfeb9d9cd61d28899618",
+  "elapsed_since_compile_start_seconds": 520.6933836936951
+}

@@ -1,0 +1,2310 @@
+FILE rom/exec/exec.conf SHA256 5134d163e235c28478c9a422e3eec86c35aaf0664158868e1808b5e9c9faecf1
+1: ##begin config
+2: version 51.22
+3: libbase SysBase
+4: libbasetype struct IntExecBase
+5: libbasetypeextern struct ExecBase
+6: options noresident, noautoinit, noautolib
+7: ##end config
+8: 
+9: ##begin cdef
+10: #include <exec/types.h>
+11: #include <exec/tasks.h>
+12: #include <exec/memory.h>
+13: #include <exec/ports.h>
+14: #include <exec/devices.h>
+15: #include <exec/io.h>
+16: #include <exec/semaphores.h>
+17: #include <exec/interrupts.h>
+18: #include <exec/pm.h>
+19: #include <exec/avl.h>
+20: 
+21: #include <dos/bptr.h>
+22: 
+23: #include <stdarg.h>
+24: 
+25: __BEGIN_DECLS
+26: 
+27: #ifndef NewRawDoFmt
+28: STRPTR NewRawDoFmt(CONST_STRPTR FormatString, VOID_FUNC PutChProc, APTR PutChData, ...);
+29: #endif
+30: 
+31: #ifdef __AROS_GIMME_DEPRECATED_STACKSWAP__
+32: 
+33: #ifdef __GNUC__
+34: 
+35: #if !defined(__EXEC_LIBAPI__) || (36 <= __EXEC_LIBAPI__)
+36: 
+37: static inline void __attribute__((__always_inline__)) __inline_Exec_StackSwap(struct StackSwapStruct * __arg1, APTR __SysBase)
+38: {
+39:     AROS_LC1NR(void, StackSwap,
+40:         AROS_LCA(struct StackSwapStruct *,(__arg1),A0),
+41:         struct ExecBase *, (__SysBase), 122, Exec
+42:     );
+43: }
+44: 
+45: #define StackSwap(arg1) \
+46:     __inline_Exec_StackSwap((arg1), (APTR)SysBase)
+47: 
+48: #endif /* !defined(__EXEC_LIBAPI__) || (36 <= __EXEC_LIBAPI__) */
+49: 
+50: #else
+51: 
+52: #error no StackSwap() support for your compiler 
+53: 
+54: #endif /* __GNUC__ */
+55: 
+56: #endif /* __AROS_GIMME_DEPRECATED_STACKSWAP__ */
+57: 
+58: __END_DECLS
+59: 
+60: ##end cdef
+61: 
+62: ##begin cdefprivate
+63: 
+64: #include "exec_intern.h"
+65: 
+66: ##end cdefprivate
+67: 
+68: ##begin functionlist
+69: struct ExecBase *open(ULONG version) (D0)
+70: .private
+71: BPTR close() ()
+72: .private
+73: .skip 2
+74: IPTR Supervisor(void *userFunction) (A5)
+75: VOID ExitIntr() ()
+76: .private
+77: VOID Schedule() ()
+78: .private
+79: void Reschedule() ()
+80: VOID Switch() ()
+81: .private
+82: VOID Dispatch() ()
+83: .private
+84: void Exception() ()
+85: void InitCode(ULONG startClass, ULONG version) (D0, D1)
+86: void InitStruct(CONST_APTR initTable, APTR memory, ULONG size) (A1, A2, D0)
+87: struct Library *MakeLibrary(CONST_APTR funcInit, CONST_APTR structInit, ULONG_FUNC libInit, ULONG dataSize, BPTR segList) (A0, A1, A2, D0, D1)
+88: ULONG MakeFunctions(APTR target, CONST_APTR functionArray, CONST_APTR funcDispBase) (A0, A1, A2)
+89: struct Resident *FindResident(const UBYTE *name) (A1)
+90: APTR InitResident(struct Resident *resident, BPTR segList) (A1, D1)
+91: void Alert(ULONG alertNum) (D7)
+92: void Debug(ULONG flags) (D0)
+93: void Disable() ()
+94: void Enable() ()
+95: void Forbid() ()
+96: void Permit() ()
+97: ULONG SetSR(ULONG newSR, ULONG mask) (D0, D1)
+98: APTR SuperState() ()
+99: void UserState(APTR sysStack) (D0)
+100: struct Interrupt *SetIntVector(ULONG intNumber, struct Interrupt *interrupt) (D0, A1)
+101: void AddIntServer(ULONG intNumber, struct Interrupt *interrupt) (D0, A1)
+102: void RemIntServer(ULONG intNumber, struct Interrupt *interrupt) (D0, A1)
+103: void Cause(struct Interrupt *softint) (A1)
+104: APTR Allocate(struct MemHeader *freeList, IPTR byteSize) (A0, D0)
+105: void Deallocate(struct MemHeader *freeList, APTR memoryBlock, IPTR byteSize) (A0, A1, D0)
+106: APTR AllocMem(IPTR byteSize, ULONG requirements) (D0, D1)
+107: APTR AllocAbs(IPTR byteSize, APTR location) (D0, A1)
+108: void FreeMem(APTR memoryBlock, IPTR byteSize) (A1, D0)
+109: IPTR AvailMem(ULONG attributes) (D1)
+110: struct MemList *AllocEntry(struct MemList *entry) (A0)
+111: void FreeEntry(struct MemList *entry) (A0)
+112: void Insert(struct List *list, struct Node *node, struct Node *pred) (A0, A1, A2)
+113: void AddHead(struct List *list, struct Node *node) (A0, A1)
+114: void AddTail(struct List *list, struct Node *node) (A0, A1)
+115: void Remove(struct Node *node) (A1)
+116: struct Node *RemHead(struct List *list) (A0)
+117: struct Node *RemTail(struct List *list) (A0)
+118: void Enqueue(struct List *list, struct Node *node) (A0, A1)
+119: struct Node *FindName(struct List *list, CONST_STRPTR name) (A0, A1)
+120: APTR AddTask(struct Task *task, APTR initialPC, APTR finalPC) (A1, A2, A3)
+121: void RemTask(struct Task *task) (A1)
+122: struct Task *FindTask(CONST_STRPTR name) (A1)
+123: BYTE SetTaskPri(struct Task *task, LONG priority) (A1, D0)
+124: ULONG SetSignal(ULONG newSignals, ULONG signalSet) (D0, D1)
+125: ULONG SetExcept(ULONG newSignals, ULONG signalSet) (D0, D1)
+126: ULONG Wait(ULONG signalSet) (D0)
+127: void Signal(struct Task *task, ULONG signalSet) (A1, D0)
+128: BYTE AllocSignal(LONG signalNum) (D0)
+129: void FreeSignal(LONG signalNum) (D0)
+130: LONG AllocTrap(long trapNum) (D0)
+131: void FreeTrap(long trapNum) (D0)
+132: void AddPort(struct MsgPort *port) (A1)
+133: void RemPort(struct MsgPort *port) (A1)
+134: void PutMsg(struct MsgPort *port, struct Message *message) (A0, A1)
+135: struct Message *GetMsg(struct MsgPort *port) (A0)
+136: void ReplyMsg(struct Message *message) (A1)
+137: struct Message *WaitPort(struct MsgPort *port) (A0)
+138: struct MsgPort *FindPort(CONST_STRPTR name) (A1)
+139: void AddLibrary(struct Library *library) (A1)
+140: void RemLibrary(struct Library *library) (A1)
+141: struct Library *OldOpenLibrary(UBYTE *libName) (A1)
+142: void CloseLibrary(struct Library *library) (A1)
+143: APTR SetFunction(struct Library *library, LONG funcOffset, APTR newFunction) (A1, A0, D0)
+144: void SumLibrary(struct Library *library) (A1)
+145: void AddDevice(struct Device *device) (A1)
+146: void RemDevice(struct Device *device) (A1)
+147: LONG OpenDevice(CONST_STRPTR devName, IPTR unitNumber, struct IORequest *iORequest, ULONG flags) (A0, D0, A1, D1)
+148: void CloseDevice(struct IORequest *iORequest) (A1)
+149: LONG DoIO(struct IORequest *iORequest) (A1)
+150: void SendIO(struct IORequest *iORequest) (A1)
+151: struct IORequest *CheckIO(struct IORequest *iORequest) (A1)
+152: LONG WaitIO(struct IORequest *iORequest) (A1)
+153: LONG AbortIO(struct IORequest *iORequest) (A1)
+154: void AddResource(APTR resource) (A1)
+155: void RemResource(APTR resource) (A1)
+156: APTR OpenResource(CONST_STRPTR resName) (A1)
+157: void RawIOInit() ()
+158: LONG RawMayGetChar() ()
+159: void RawPutChar(UBYTE chr) (D0)
+160: RAWARG RawDoFmt(CONST_STRPTR FormatString, RAWARG DataStream, VOID_FUNC PutChProc, APTR PutChData) (A0, A1, A2, A3)
+161: UWORD GetCC() ()
+162: ULONG TypeOfMem(APTR address) (A1)
+163: ULONG Procure(struct SignalSemaphore *sigSem, struct SemaphoreMessage *bidMsg) (A0, A1)
+164: void Vacate(struct SignalSemaphore *sigSem, struct SemaphoreMessage *bidMsg) (A0, A1)
+165: struct Library *OpenLibrary(CONST_STRPTR libName, ULONG version) (A1, D0)
+166: .version 33
+167: void InitSemaphore(struct SignalSemaphore *sigSem) (A0)
+168: void ObtainSemaphore(struct SignalSemaphore *sigSem) (A0)
+169: void ReleaseSemaphore(struct SignalSemaphore *sigSem) (A0)
+170: ULONG AttemptSemaphore(struct SignalSemaphore *sigSem) (A0)
+171: void ObtainSemaphoreList(struct List *sigSem) (A0)
+172: void ReleaseSemaphoreList(struct List *sigSem) (A0)
+173: struct SignalSemaphore *FindSemaphore(CONST_STRPTR name) (A1)
+174: void AddSemaphore(struct SignalSemaphore *sigSem) (A1)
+175: void RemSemaphore(struct SignalSemaphore *sigSem) (A1)
+176: ULONG SumKickData() ()
+177: void AddMemList(IPTR size, ULONG attributes, LONG pri, APTR base, STRPTR name) (D0, D1, D2, A0, A1)
+178: void CopyMem(CONST_APTR source, APTR dest, IPTR size) (A0, A1, D0)
+179: void CopyMemQuick(CONST_APTR source, APTR dest, IPTR size) (A0, A1, D0)
+180: .version 36
+181: void CacheClearU() ()
+182: void CacheClearE(APTR address, IPTR length, ULONG caches) (A0, D0, D1)
+183: ULONG CacheControl(ULONG cacheBits, ULONG cacheMask) (D0, D1)
+184: APTR CreateIORequest(struct MsgPort *ioReplyPort, ULONG size) (A0, D0)
+185: void DeleteIORequest(APTR iorequest) (A0)
+186: struct MsgPort *CreateMsgPort() ()
+187: void DeleteMsgPort(struct MsgPort *port) (A0)
+188: void ObtainSemaphoreShared(struct SignalSemaphore *sigSem) (A0)
+189: APTR AllocVec(IPTR byteSize, ULONG requirements) (D0, D1)
+190: void FreeVec(APTR memoryBlock) (A1)
+191: APTR CreatePool(ULONG requirements, IPTR puddleSize, IPTR threshSize) (D0, D1, D2)
+192: void DeletePool(APTR poolHeader) (A0)
+193: APTR AllocPooled(APTR poolHeader, IPTR memSize) (A0, D0)
+194: void FreePooled(APTR poolHeader, APTR memory, IPTR memSize) (A0, A1, D0)
+195: ULONG AttemptSemaphoreShared(struct SignalSemaphore *sigSem) (A0)
+196: void ColdReboot() ()
+197: void StackSwap(struct StackSwapStruct *sss) (A0)
+198: .private
+199: void ChildFree(ULONG tid) (D0)
+200: ULONG ChildOrphan(ULONG tid) (D0)
+201: ULONG ChildStatus(ULONG tid) (D0)
+202: IPTR ChildWait(ULONG tid) (D0)
+203: APTR CachePreDMA(APTR address, ULONG *length, ULONG flags) (A0, A1, D0)
+204: .novararg
+205: void CachePostDMA(APTR address, ULONG *length, ULONG flags) (A0, A1, D0)
+206: .novararg
+207: .version 39
+208: void AddMemHandler(struct Interrupt *memHandler) (A1)
+209: void RemMemHandler(struct Interrupt *memHandler) (A1)
+210: ULONG ObtainQuickVector(APTR interruptCode) (A0)
+211: .skip 1 # MorphOS: NewSetFunction()
+212: .skip 1 # MorphOS: NewCreateLibrary()
+213: IPTR NewStackSwap(struct StackSwapStruct *newStack, APTR function, struct StackSwapArgs *args) (A0, A1, A2)
+214: APTR TaggedOpenLibrary(LONG tag) (D0)
+215: ULONG ReadGayle() ()
+216: .version 50
+217: STRPTR VNewRawDoFmt(CONST_STRPTR FormatString, VOID_FUNC PutChProc, APTR PutChData, va_list VaListStream) (A0, A2, A3, A1)
+218: .version 45
+219: void NewMinList(struct MinList *ml) (A0)
+220: .skip 1 # MorphOS: CacheInvalidInstArea(APTR Address, ULONG Size) (A0, D0)
+221: .skip 1 # MorphOS: CacheInvalidDataArea(APTR Address, ULONG Size) (A0, D0)
+222: .skip 1 # MorphOS: CacheFlushDataInstArea(APTR Address, ULONG Size) (A0, D0)
+223: .version 45
+224: struct AVLNode *AVL_AddNode(struct AVLNode **root, struct AVLNode *node, AVLNODECOMP func) (A0, A1, A2)
+225: struct AVLNode *AVL_RemNodeByAddress(struct AVLNode **root, struct AVLNode *node) (A0, A1)
+226: struct AVLNode *AVL_RemNodeByKey(struct AVLNode **root, AVLKey key, AVLKEYCOMP func) (A0, A1, A2)
+227: struct AVLNode *AVL_FindNode(const struct AVLNode *root, AVLKey key, AVLKEYCOMP func) (A0, A1, A2)
+228: struct AVLNode *AVL_FindPrevNodeByAddress(const struct AVLNode *node) (A0)
+229: struct AVLNode *AVL_FindPrevNodeByKey(const struct AVLNode *root, AVLKey key, AVLKEYCOMP func) (A0, A1, A2)
+230: struct AVLNode *AVL_FindNextNodeByAddress(const struct AVLNode *node) (A0)
+231: struct AVLNode *AVL_FindNextNodeByKey(const struct AVLNode *node, AVLKey key, AVLKEYCOMP func) (A0, A1, A2)
+232: struct AVLNode *AVL_FindFirstNode(const struct AVLNode *root) (A0)
+233: struct AVLNode *AVL_FindLastNode(const struct AVLNode *root) (A0)
+234: .version 50
+235: .skip 1 # MorphOS: ULONG NewSetSystemAttrsA(APTR yData, ULONG Size, ULONG Type, struct TagItem *Tags ) (A0, D0, D1, A1)
+236: struct Task *NewCreateTaskA(struct TagItem *tags) (A0)
+237: .skip 1 # MorphOS: NewRawDoFmt()
+238: .skip 1 # MorphOS: APTR AllocateAligned(struct MemHeader *memHeader, ULONG byteSize, ULONG alignSize, ULONG alignOffset) (base,sysv)
+239: .skip 1 # MorphOS: APTR AllocMemAligned(ULONG byteSize, ULONG attributes, ULONG alignSize, ULONG alignOffset) (base,sysv)
+240: .skip 1 # MorphOS: APTR AllocVecAligned(ULONG byteSize, ULONG attributes, ULONG alignSize, ULONG alignOffset) (base,sysv)
+241: .skip 1 # MorphOS: AddExecNotify(struct Hook *hook) (base,sysv)
+242: .skip 1 # MorphOS: RemExecNotify(struct Hook *hook) (base,sysv)
+243: .skip 1 # MorphOS: struct Node *FindExecNode(ULONG type, CONST_STRPTR name) (D0, A0)
+244: .skip 1 # MorphOS: APTR AddExecNodeA(APTR innode, struct TagItem *Tags) (A0, A1)
+245: .skip 1 # MorphOS: APTR AllocVecDMA(ULONG byteSize, ULONG requirements) (D0, D1)
+246: .skip 1 # MorphOS: VOID FreeVecDMA(APTR memoryBlock) (A1)
+247: .skip 1 # MorphOS: APTR AllocPooledAligned(APTR poolHeader, ULONG byteSize, ULONG alignSize, ULONG alignOffset) (base,sysv)
+248: .skip 1 # MorphOS: LONG AddResident(struct Resident *resident) (base,sysv)
+249: struct Task *FindTaskByPID(ULONG processID) (D0)
+250: BOOL AddResetCallback(struct Interrupt *resetCallback) (A0)
+251: void RemResetCallback(struct Interrupt *resetCallback) (A0)
+252: APTR AllocVecPooled(APTR poolHeader, IPTR memSize) (A0, D0)
+253: void FreeVecPooled(APTR poolHeader, APTR memory) (A0, A1)
+254: .skip 1 # MorphOS: void DumpTaskState(struct Task *task) (A0)
+255: .skip 1 # MorphOS: void AddExecNotifyType(struct Hook *hook, LONG Type) (base,sysv)
+256: ULONG ShutdownA(ULONG action) (D0)
+257: .novararg
+258: struct MemList *NewAllocEntry(struct MemList *entry, ULONG *return_flags) (A0, A1)
+259: .skip 1 # MorphOS: ULONG AvailPool(APTR poolHeader, ULONG flags) (base,sysv)
+260: APTR NewAddTask(struct Task *task, APTR initialPC, APTR finalPC, struct TagItem *tagList) (A1, A2, A3, A4)
+261: # MorphOS functions follow:
+262: .skip 1 # void PutMsgHead(struct MsgPort *port, struct Message *message) (base,sysv)
+263: .skip 1 # ULONG NewGetTaskPIDAttrsA(ULONG pid, APTR data, ULONG dataSize, ULONG type, struct TagItem *tags) (D0, A0, D1, D2, A1)
+264: .skip 1 # ULONG NewGetTaskPIDAttrsA(ULONG pid, APTR data, ULONG dataSize, ULONG type, struct TagItem *tags) (D0, A0, D1, D2, A1)
+265: ##end functionlist
+FILE compiler/crt/posixc/posixc.conf SHA256 d164b20e715668179b2034f094fd9e48df0e7798c609cdaf46ea29b28c71e850
+1: ##begin config
+2: version 0.60
+3: basename PosixC
+4: libbasetypeextern struct PosixCBase
+5: libbasetype struct PosixCIntBase
+6: options pertaskbase,rellinklib
+7: ##end config
+8: 
+9: ##begin cdef
+10: 
+11: #include <aros/features.h>
+12: 
+13: #include <aros/types/mbstate_t.h>
+14: 
+15: #include <libraries/posixc.h>
+16: #include <stdlib.h>
+17: #include <grp.h>
+18: #include <time.h>
+19: #include <unistd.h>
+20: #include <stdio.h>
+21: #include <sys/stat.h>
+22: #include <dirent.h>
+23: #include <sys/resource.h>
+24: #include <sys/mount.h>
+25: #include <sys/time.h>
+26: #include <sys/times.h>
+27: #include <sys/statvfs.h>
+28: #include <signal.h>
+29: #include <regex.h>
+30: #include <sys/utsname.h>
+31: #include <termios.h>
+32: #include <utime.h>
+33: #include <sys/select.h>
+34: #include <wchar.h>
+35: #define POSIXC_NOINLINE_WCTYPE
+36: #define STDC_NOINLINE_WCTYPE
+37: #include <wctype.h>
+38: #include <locale.h>
+39: #include <langinfo.h>
+40: 
+41: #if !defined(__off64_t_defined)
+42: #define off64_t UQUAD
+43: #endif
+44: 
+45: #if !defined(__fpos64_t_defined)
+46: #define fpos64_t UQUAD
+47: #endif
+48: 
+49: #undef __assert /* We replace the aroscstddos __assert with our own */
+50: ##end cdef
+51: 
+52: ##begin cdefprivate
+53: #include "__posixc_intbase.h"
+54: ##end cdefprivate
+55: 
+56: ##begin startup
+57: #include "posixc_startup.c"
+58: ##end startup
+59: 
+60: ##begin functionlist
+61: # == internal functions ==
+62: int __posixc_nixmain(int (*main)(int argc, char *argv[]), int argc, char *argv[])
+63: # The calling thread's locale (uselocale()) for the <ctype.h> inlines and
+64: # MB_CUR_MAX (posixc.library 0.44)
+65: locale_t __crt_curlocale(void)
+66: int __crt_mb_cur_max(void)
+67: .skip 7
+68: #
+69: # == POSIX.1-2008 ==
+70: # * aio.h
+71: .skip 8
+72: #int aio_cancel(int, struct aiocb *)
+73: #int aio_error(const struct aiocb *)
+74: #int aio_fsync(int, struct aiocb *)
+75: #int aio_read(struct aiocb *)
+76: #ssize_t aio_return(struct aiocb *)
+77: #int aio_suspend(const struct aiocb *const [], int, const struct timespec *)
+78: #int aio_write(struct aiocb *)
+79: #int lio_listio(int, struct aiocb *__restrict const [__restrict], int, struct sigevent *__restrict)
+80: #
+81: # * arpa/inet.h
+82: .skip 8
+83: #uint32_t htonl(uint32_t)
+84: #uint16_t htons(uint16_t)
+85: #uint32_t ntohl(uint32_t)
+86: #uint16_t ntohs(uint16_t)
+87: #in_addr_t inet_addr(const char *)
+88: #char *inet_ntoa(struct in_addr)
+89: #const char  *inet_ntop(int, const void *__restrict, char *__restrict, socklen_t)
+90: #int inet_pton(int, const char *__restrict, void *__restrict)
+91: #
+92: # * assert.h
+93: void __posixc_assert(const char *expr, const char *file, unsigned int line)
+94: .alias __assert
+95: #
+96: # * complex.h: not implemented in posixc.library
+97: #
+98: # * cpio.h: no functions in cpio.h
+99: #
+100: # * ctype.h: Reserve the LVOs, we may want to provide our own implementation
+101: .skip 14
+102: #int isalnum_l(int, locale_t)
+103: #int isalpha_l(int, locale_t)
+104: #int isblank_l(int, locale_t)
+105: #int iscntrl_l(int, locale_t)
+106: #int isdigit_l(int, locale_t)
+107: #int isgraph_l(int, locale_t)
+108: #int islower_l(int, locale_t)
+109: #int isprint_l(int, locale_t)
+110: #int ispunct_l(int, locale_t)
+111: #int isspace_l(int, locale_t)
+112: #int isupper_l(int, locale_t)
+113: #int isxdigit_l(int, locale_t)
+114: #int tolower_l(int, locale_t)
+115: #int toupper_l(int, locale_t)
+116: #
+117: # * dirent.h
+118: int alphasort(const struct dirent **a, const struct dirent **b)
+119: int alphasort64(const struct dirent64 **a, const struct dirent64 **b)
+120: int closedir(DIR *dir)
+121: int dirfd(DIR *dir)
+122: DIR *fdopendir(int)
+123: DIR *opendir(const char *filename)
+124: struct dirent *readdir(DIR *dir)
+125: struct dirent64 *readdir64(DIR *dir)
+126: .skip 2
+127: #int readdir_r(DIR *__restrict, struct dirent *__restrict, struct dirent **__restrict)
+128: #int readdir64_r(DIR *__restrict, struct dirent64 *__restrict, struct dirent64 **__restrict)
+129: void rewinddir(DIR *dir)
+130: int scandir(const char *dir, struct dirent ***namelist, int (*select)(const struct dirent *), int (*compar)(const struct dirent **, const struct dirent **))
+131: int scandir64(const char *dir, struct dirent64 ***namelist, int (*select)(const struct dirent64 *), int (*compar)(const struct dirent64 **, const struct dirent64 **))
+132: void seekdir(DIR *dir, off_t loc)
+133: long telldir(DIR *dir)
+134: #
+135: # * dlfcn.h
+136: .skip 4
+137: #int dlclose(void *)
+138: #char *dlerror(void)
+139: #void *dlopen(const char *, int)
+140: #void *dlsym(void *__restrict, const char *__restrict)
+141: #
+142: # * errno.h: no functions in errno.h
+143: #
+144: # * fcntl.h
+145: int creat(const char * filename, int mode)
+146: int creat64(const char * filename, int mode)
+147: int fcntl(int fd, int cmd, ...)
+148: int open(const char * filename, int flags, ...)
+149: int openat(int dirfd, const char *__restrict pathname, int flags, ...)
+150: int posix_fadvise(int fd, off_t offset, off_t len, int advice)
+151: .skip 1
+152: #int posix_fallocate(int fd, off_t offset, size_t len)
+153: #
+154: # * fenv.h: not implemented in posixc.library
+155: #
+156: # * float.h: not implemented in posixc.library
+157: #
+158: # * fmtmsg.h
+159: .skip 1
+160: #int fmtmsg(long, const char *, int, const char *, const char *, const char *)
+161: #
+162: # * fnmatch.h
+163: .skip 1
+164: #int fnmatch(const char *, const char *, int)
+165: #
+166: # * ftw.h
+167: .skip 2
+168: #int ftw(const char *, int (*)(const char *, const struct stat *, int), int)
+169: #int nftw(const char *, int (*)(const char *, const struct stat *, int, struct FTW *), int, int)
+170: #
+171: # * glob.h
+172: .skip 2
+173: #int glob(const char *__restrict, int, int(*)(const char *, int), glob_t *__restrict)
+174: #void globfree(glob_t *)
+175: #
+176: # * grp.h
+177: void endgrent(void)
+178: struct group *getgrent(void)
+179: struct group *getgrgid(gid_t)
+180: int getgrgid_r(gid_t, struct group *, char *, size_t, struct group **)
+181: struct group *getgrnam(const char *name)
+182: int getgrnam_r(const char *, struct group *, char *, size_t , struct group **)
+183: void setgrent(void)
+184: #
+185: # * iconv.h
+186: .skip 3
+187: #size_t iconv(iconv_t, char **__restrict, size_t *__restrict, char **__restrict, size_t *__restrict)
+188: #int iconv_close(iconv_t)
+189: #iconv_t iconv_open(const char *, const char *)
+190: #
+191: # * inttypes.h:
+192: #
+193: # * iso646.h: no functions in iso646.h
+194: #
+195: # * langinfo.h
+196: char *nl_langinfo(nl_item)
+197: char *nl_langinfo_l(nl_item, locale_t)
+198: #
+199: # * libgen.h
+200: char *basename(char *filename)
+201: char *dirname(char *filename)
+202: #
+203: # * limits.h: no functions in limits.h
+204: #
+205: # * locale.h: Reserve the LVOs, we may want to provide our own implementation
+206: locale_t duplocale(locale_t)
+207: void freelocale(locale_t)
+208: .skip 1
+209: #struct lconv *localeconv(void)
+210: locale_t newlocale(int, const char *, locale_t)
+211: char *setlocale(int, const char *)
+212: locale_t uselocale (locale_t)
+213: #
+214: # * math.h: not implemented in posixc.library
+215: #
+216: # * monetary.h
+217: .skip 2
+218: #ssize_t strfmon(char *__restrict, size_t, const char *__restrict, ...)
+219: #ssize_t strfmon_l(char *__restrict, size_t, locale_t, const char *__restrict, ...)
+220: #
+221: # * mqueue.h
+222: .skip 10
+223: #int mq_close(mqd_t)
+224: #int mq_getattr(mqd_t, struct mq_attr *)
+225: #int mq_notify(mqd_t, const struct sigevent *)
+226: #mqd_t mq_open(const char *, int, ...)
+227: #ssize_t mq_receive(mqd_t, char *, size_t, unsigned *)
+228: #int mq_send(mqd_t, const char *, size_t, unsigned)
+229: #int mq_setattr(mqd_t, const struct mq_attr *__restrict, struct mq_attr *__restrict)
+230: #ssize_t mq_timedreceive(mqd_t, char *__restrict, size_t, unsigned *__restrict, const struct timespec *__restrict)
+231: #int mq_timedsend(mqd_t, const char *, size_t, unsigned, const struct timespec *)
+232: #int mq_unlink(const char *)
+233: #
+234: # * ndbm.h
+235: .skip 9
+236: #int dbm_clearerr(DBM *)
+237: #void dbm_close(DBM *)
+238: #int dbm_delete(DBM *, datum)
+239: #int dbm_error(DBM *)
+240: #datum dbm_fetch(DBM *, datum)
+241: #datum dbm_firstkey(DBM *)
+242: #datum dbm_nextkey(DBM *)
+243: #DBM *dbm_open(const char *, int, mode_t)
+244: #int dbm_store(DBM *, datum, datum, int)
+245: #
+246: # * net/if.h
+247: .skip 4
+248: #void if_freenameindex(struct if_nameindex *)
+249: #char *if_indextoname(unsigned, char *)
+250: #struct if_nameindex *if_nameindex(void)
+251: #unsigned if_nametoindex(const char *)
+252: #
+253: # * netdb.h
+254: .skip 22
+255: #void endhostent(void)
+256: #void endnetent(void)
+257: #void endprotoent(void)
+258: #void endservent(void)
+259: #void freeaddrinfo(struct addrinfo *)
+260: #const char *gai_strerror(int)
+261: #int getaddrinfo(const char *__restrict, const char *__restrict, const struct addrinfo *__restrict, struct addrinfo **__restrict)
+262: #struct hostent *gethostent(void)
+263: #int getnameinfo(const struct sockaddr *__restrict, socklen_t, char *__restrict, socklen_t, char *__restrict, socklen_t, int)
+264: #struct netent *getnetbyaddr(uint32_t, int)
+265: #struct netent *getnetbyname(const char *)
+266: #struct netent *getnetent(void)
+267: #struct protoent *getprotobyname(const char *)
+268: #struct protoent *getprotobynumber(int)
+269: #struct protoent *getprotoent(void)
+270: #struct servent *getservbyname(const char *, const char *)
+271: #struct servent *getservbyport(int, const char *)
+272: #struct servent *getservent(void)
+273: #void sethostent(int)
+274: #void setnetent(int)
+275: #void setprotoent(int)
+276: #void setservent(int)
+277: #
+278: # * netinit/in.h: no functions in netinet/in.h
+279: #
+280: # * netinit/tcp.h: no functions in netinet/tcp.h
+281: #
+282: # * nl_types.h
+283: .skip 3
+284: #int catclose(nl_catd)
+285: #char *catgets(nl_catd, int, int, const char *)
+286: #nl_catd catopen(const char *, int)
+287: #
+288: # * poll.h
+289: .skip 1
+290: #int poll(struct pollfd [], nfds_t, int)
+291: #
+292: # * pthread.h
+293: .skip 100
+294: #int pthread_atfork(void (*)(void), void (*)(void), void(*)(void))
+295: #int pthread_attr_destroy(pthread_attr_t *)
+296: #int pthread_attr_getdetachstate(const pthread_attr_t *, int *)
+297: #int pthread_attr_getguardsize(const pthread_attr_t *__restrict, size_t *__restrict)
+298: #int pthread_attr_getinheritsched(const pthread_attr_t *__restrict, int *__restrict)
+299: #int pthread_attr_getschedparam(const pthread_attr_t *__restrict, struct sched_param *__restrict)
+300: #int pthread_attr_getschedpolicy(const pthread_attr_t *__restrict, int *__restrict)
+301: #int pthread_attr_getscope(const pthread_attr_t *__restrict, int *__restrict)
+302: #int pthread_attr_getstack(const pthread_attr_t *__restrict, void **__restrict, size_t *__restrict)
+303: #int pthread_attr_getstacksize(const pthread_attr_t *__restrict, size_t *__restrict)
+304: #int pthread_attr_init(pthread_attr_t *)
+305: #int pthread_attr_setdetachstate(pthread_attr_t *, int)
+306: #int pthread_attr_setguardsize(pthread_attr_t *, size_t)
+307: #int pthread_attr_setinheritsched(pthread_attr_t *, int)
+308: #int pthread_attr_setschedparam(pthread_attr_t *__restrict, const struct sched_param *__restrict)
+309: #int pthread_attr_setschedpolicy(pthread_attr_t *, int)
+310: #int pthread_attr_setscope(pthread_attr_t *, int)
+311: #int pthread_attr_setstack(pthread_attr_t *, void *, size_t)
+312: #int pthread_attr_setstacksize(pthread_attr_t *, size_t)
+313: #int pthread_barrier_destroy(pthread_barrier_t *)
+314: #int pthread_barrier_init(pthread_barrier_t *__restrict, const pthread_barrierattr_t *__restrict, unsigned)
+315: #int pthread_barrier_wait(pthread_barrier_t *)
+316: #int pthread_barrierattr_destroy(pthread_barrierattr_t *)
+317: #int pthread_barrierattr_getpshared(const pthread_barrierattr_t *__restrict, int *__restrict)
+318: #int pthread_barrierattr_init(pthread_barrierattr_t *)
+319: #int pthread_barrierattr_setpshared(pthread_barrierattr_t *, int)
+320: #int pthread_cancel(pthread_t)
+321: #void pthread_cleanup_pop(int)
+322: #void pthread_cleanup_push(void (*)(void*), void *)
+323: #int pthread_cond_broadcast(pthread_cond_t *)
+324: #int pthread_cond_destroy(pthread_cond_t *)
+325: #int pthread_cond_init(pthread_cond_t *__restrict, const pthread_condattr_t *__restrict)
+326: #int pthread_cond_signal(pthread_cond_t *)
+327: #int pthread_cond_timedwait(pthread_cond_t *__restrict, pthread_mutex_t *__restrict, const struct timespec *__restrict)
+328: #int pthread_cond_wait(pthread_cond_t *__restrict, pthread_mutex_t *__restrict)
+329: #int pthread_condattr_destroy(pthread_condattr_t *)
+330: #int pthread_condattr_getclock(const pthread_condattr_t *__restrict, clockid_t *__restrict)
+331: #int pthread_condattr_getpshared(const pthread_condattr_t *__restrict, int *__restrict)
+332: #int pthread_condattr_init(pthread_condattr_t *)
+333: #int pthread_condattr_setclock(pthread_condattr_t *, clockid_t)
+334: #int pthread_condattr_setpshared(pthread_condattr_t *, int)
+335: #int pthread_create(pthread_t *__restrict, const pthread_attr_t *__restrict, void *(*)(void*), void *__restrict)
+336: #int pthread_detach(pthread_t)
+337: #int pthread_equal(pthread_t, pthread_t)
+338: #void pthread_exit(void *)
+339: #int pthread_getconcurrency(void)
+340: #int pthread_getcpuclockid(pthread_t, clockid_t *)
+341: #int pthread_getschedparam(pthread_t, int *__restrict, struct sched_param *__restrict)
+342: #void *pthread_getspecific(pthread_key_t)
+343: #int pthread_join(pthread_t, void **)
+344: #int pthread_key_create(pthread_key_t *, void (*)(void*))
+345: #int pthread_key_delete(pthread_key_t)
+346: #int pthread_mutex_consistent(pthread_mutex_t *)
+347: #int pthread_mutex_destroy(pthread_mutex_t *)
+348: #int pthread_mutex_getprioceiling(const pthread_mutex_t *__restrict, int *__restrict)
+349: #int pthread_mutex_init(pthread_mutex_t *__restrict, const pthread_mutexattr_t *__restrict)
+350: #int pthread_mutex_lock(pthread_mutex_t *)
+351: #int pthread_mutex_setprioceiling(pthread_mutex_t *__restrict, int, int *__restrict)
+352: #int pthread_mutex_timedlock(pthread_mutex_t *__restrict, const struct timespec *__restrict)
+353: #int pthread_mutex_trylock(pthread_mutex_t *)
+354: #int pthread_mutex_unlock(pthread_mutex_t *)
+355: #int pthread_mutexattr_destroy(pthread_mutexattr_t *)
+356: #int pthread_mutexattr_getprioceiling(const pthread_mutexattr_t *__restrict, int *__restrict)
+357: #int pthread_mutexattr_getprotocol(const pthread_mutexattr_t *__restrict, int *__restrict)
+358: #int pthread_mutexattr_getpshared(const pthread_mutexattr_t *__restrict, int *__restrict)
+359: #int pthread_mutexattr_getrobust(const pthread_mutexattr_t *__restrict, int *__restrict)
+360: #int pthread_mutexattr_gettype(const pthread_mutexattr_t *__restrict, int *__restrict)
+361: #int pthread_mutexattr_init(pthread_mutexattr_t *)
+362: #int pthread_mutexattr_setprioceiling(pthread_mutexattr_t *, int)
+363: #int pthread_mutexattr_setprotocol(pthread_mutexattr_t *, int)
+364: #int pthread_mutexattr_setpshared(pthread_mutexattr_t *, int)
+365: #int pthread_mutexattr_setrobust(pthread_mutexattr_t *, int)
+366: #int pthread_mutexattr_settype(pthread_mutexattr_t *, int)
+367: #int pthread_once(pthread_once_t *, void (*)(void))
+368: #int pthread_rwlock_destroy(pthread_rwlock_t *)
+369: #int pthread_rwlock_init(pthread_rwlock_t *__restrict, const pthread_rwlockattr_t *__restrict)
+370: #int pthread_rwlock_rdlock(pthread_rwlock_t *)
+371: #int pthread_rwlock_timedrdlock(pthread_rwlock_t *__restrict, const struct timespec *__restrict)
+372: #int pthread_rwlock_timedwrlock(pthread_rwlock_t *__restrict, const struct timespec *__restrict)
+373: #int pthread_rwlock_tryrdlock(pthread_rwlock_t *)
+374: #int pthread_rwlock_trywrlock(pthread_rwlock_t *)
+375: #int pthread_rwlock_unlock(pthread_rwlock_t *)
+376: #int pthread_rwlock_wrlock(pthread_rwlock_t *)
+377: #int pthread_rwlockattr_destroy(pthread_rwlockattr_t *)
+378: #int pthread_rwlockattr_getpshared(const pthread_rwlockattr_t *__restrict, int *__restrict)
+379: #int pthread_rwlockattr_init(pthread_rwlockattr_t *)
+380: #int pthread_rwlockattr_setpshared(pthread_rwlockattr_t *, int)
+381: #pthread_t pthread_self(void)
+382: #int pthread_setcancelstate(int, int *)
+383: #int pthread_setcanceltype(int, int *)
+384: #int pthread_setconcurrency(int)
+385: #int pthread_setschedparam(pthread_t, int, const struct sched_param *)
+386: #int pthread_setschedprio(pthread_t, int)
+387: #int pthread_setspecific(pthread_key_t, const void *)
+388: #int pthread_spin_destroy(pthread_spinlock_t *)
+389: #int pthread_spin_init(pthread_spinlock_t *, int)
+390: #int pthread_spin_lock(pthread_spinlock_t *)
+391: #int pthread_spin_trylock(pthread_spinlock_t *)
+392: #int pthread_spin_unlock(pthread_spinlock_t *)
+393: #void pthread_testcancel(void)
+394: #
+395: # * pwd.h
+396: void endpwent(void)
+397: struct passwd *getpwent(void)
+398: struct passwd *getpwnam(const char *name)
+399: int getpwnam_r(const char *, struct passwd *, char *, size_t, struct passwd **)
+400: struct passwd *getpwuid(uid_t uid);
+401: int getpwuid_r(uid_t, struct passwd *, char *, size_t, struct passwd **)
+402: void setpwent(void)
+403: #
+404: # * regex.h
+405: int regcomp(regex_t *preg, const char *pattern, int cflags)
+406: size_t regerror(int errcode, const regex_t *preg, char *errbuf, size_t errbuf_size)
+407: int regexec(const regex_t *preg, const char *string, size_t nmatch, regmatch_t pmatch[], int eflags)
+408: void regfree(regex_t *preg)
+409: #
+410: # * sched.h
+411: .skip 8
+412: #int sched_get_priority_max(int)
+413: #int sched_get_priority_min(int)
+414: #int sched_getparam(pid_t, struct sched_param *)
+415: #int sched_getscheduler(pid_t)
+416: #int sched_rr_get_interval(pid_t, struct timespec *)
+417: #int sched_setparam(pid_t, const struct sched_param *)
+418: #int sched_setscheduler(pid_t, int, const struct sched_param *)
+419: #int sched_yield(void)
+420: #
+421: # * search.h
+422: .skip 11
+423: #int hcreate(size_t)
+424: #void hdestroy(void)
+425: #ENTRY *hsearch(ENTRY, ACTION)
+426: #void insque(void *, void *)
+427: #void *lfind(const void *, const void *, size_t *, size_t, int (*)(const void *, const void *))
+428: #void *lsearch(const void *, void *, size_t *, size_t, int (*)(const void *, const void *))
+429: #void remque(void *)
+430: #void *tdelete(const void *__restrict, void **__restrict, int(*)(const void *, const void *))
+431: #void *tfind(const void *, void *const *, int(*)(const void *, const void *))
+432: #void *tsearch(const void *, void **, int(*)(const void *, const void *))
+433: #void twalk(const void *, void (*)(const void *, VISIT, int ))
+434: #
+435: # * semaphore.h
+436: .skip 10
+437: #int sem_close(sem_t *)
+438: #int sem_destroy(sem_t *)
+439: #int sem_getvalue(sem_t *__restrict, int *__restrict)
+440: #int sem_init(sem_t *, int, unsigned)
+441: #sem_t *sem_open(const char *, int, ...)
+442: #int sem_post(sem_t *)
+443: #int sem_timedwait(sem_t *__restrict, const struct timespec *__restrict)
+444: #int sem_trywait(sem_t *)
+445: #int sem_unlink(const char *)
+446: #int sem_wait(sem_t *)
+447: #
+448: # * setjmp.h: Only POSIX.1-2008 specific functions are included here
+449: void siglongjmp(sigjmp_buf env, int val)
+450: int sigsetjmp(sigjmp_buf env, int val)
+451: #
+452: # * signal.h: Also reserve LVO for C99 funcs, we may want to overload them later on
+453: int kill(pid_t pid, int sig)
+454: .skip 6
+455: #int killpg(pid_t, int)
+456: #void psiginfo(const siginfo_t *, const char *)
+457: #void psignal(int, const char *)
+458: #int pthread_kill(pthread_t, int)
+459: #int pthread_sigmask(int, const sigset_t *__restrict, sigset_t *__restrict)
+460: #int raise(int)
+461: int sigaction(int signum, const  struct  sigaction  *act, struct sigaction *oldact)
+462: int sigaddset(sigset_t * set, int signum)
+463: .skip 1
+464: #int sigaltstack(const stack_t *, stack_t *)
+465: int sigdelset(sigset_t * set, int signum)
+466: int sigemptyset(sigset_t * set)
+467: int sigfillset(sigset_t * set)
+468: .skip 3
+469: #int sighold(int)
+470: #int sigignore(int)
+471: #int siginterrupt(int)
+472: int sigismember(const sigset_t * set, int signum)
+473: .skip 2
+474: #void (*signal(int, void (*)(int)))(int)
+475: #int sigpause(int)
+476: int sigpending(sigset_t * set)
+477: int sigprocmask(int how, const sigset_t * set, sigset_t * oldset)
+478: .skip 3
+479: #int sigqueue(pid_t, int, const union sigval)
+480: #int sigrelse(int)
+481: #int sigset(__sighandler_t *, int)
+482: int sigsuspend(const sigset_t * set)
+483: .skip 3
+484: #int sigtimedwait(const sigset_t *, siginfo_t *, const struct timespec *)
+485: #int sigwait(const sigset_t *, int *)
+486: #int sigwaitinfo(const sigset_t *, siginfo_t *)
+487: #
+488: # * spawn.h
+489: .skip 21
+490: #int posix_spawn(pid_t *__restrict, const char *__restrict, const posix_spawn_file_actions_t *, const posix_spawnattr_t *__restrict, char *const [__restrict], char *const [__restrict])
+491: #int posix_spawn_file_actions_addclose(posix_spawn_file_actions_t *, int)
+492: #int posix_spawn_file_actions_adddup2(posix_spawn_file_actions_t *, int, int)
+493: #int posix_spawn_file_actions_addopen(posix_spawn_file_actions_t *__restrict, int, const char *__restrict, int, mode_t)
+494: #int posix_spawn_file_actions_destroy(posix_spawn_file_actions_t *)
+495: #int posix_spawn_file_actions_init(posix_spawn_file_actions_t *)
+496: #int posix_spawnattr_destroy(posix_spawnattr_t *)
+497: #int posix_spawnattr_getflags(const posix_spawnattr_t *__restrict, short *__restrict)
+498: #int posix_spawnattr_getpgroup(const posix_spawnattr_t *__restrict, pid_t *__restrict)
+499: #int posix_spawnattr_getschedparam(const posix_spawnattr_t *__restrict, struct sched_param *__restrict)
+500: #int posix_spawnattr_getschedpolicy(const posix_spawnattr_t *__restrict, int *__restrict)
+501: #int posix_spawnattr_getsigdefault(const posix_spawnattr_t *__restrict, sigset_t *__restrict)
+502: #int posix_spawnattr_getsigmask(const posix_spawnattr_t *__restrict, sigset_t *__restrict)
+503: #int posix_spawnattr_init(posix_spawnattr_t *)
+504: #int posix_spawnattr_setflags(posix_spawnattr_t *, short)
+505: #int posix_spawnattr_setpgroup(posix_spawnattr_t *, pid_t)
+506: #int posix_spawnattr_setschedparam(posix_spawnattr_t *__restrict, const struct sched_param *__restrict)
+507: #int posix_spawnattr_setschedpolicy(posix_spawnattr_t *, int)
+508: #int posix_spawnattr_setsigdefault(posix_spawnattr_t *__restrict, const sigset_t *__restrict)
+509: #int posix_spawnattr_setsigmask(posix_spawnattr_t *__restrict, const sigset_t *__restrict)
+510: #int posix_spawnp(pid_t *__restrict, const char *__restrict, const posix_spawn_file_actions_t *, const posix_spawnattr_t *__restrict, char *const [__restrict], char *const [__restrict])
+511: #
+512: # * stdarg.h: not implemented in posixc.library
+513: #
+514: # * stdbool.h: no functions in stdbool.h
+515: #
+516: # * stddef.h: not implemented in posixc.library
+517: #
+518: # * stdint.h: not implemented in posixc.library
+519: #
+520: # * stdio.h: Also reserve LVO for C99 funcs, we may want to overload them later on
+521: void clearerr(FILE *stream)
+522: .skip 1
+523: #char *ctermid(char *)
+524: int dprintf(int, const char *__restrict, ...)
+525: int fclose(FILE *stream)
+526: .alias __posixc_fclose
+527: FILE *fdopen(int filedes, const char *mode)
+528: int feof(FILE *stream)
+529: .alias __posixc_feof
+530: int ferror(FILE *stream)
+531: .alias __posixc_ferror
+532: int fflush(FILE *stream)
+533: .alias __posixc_fflush
+534: int fgetc(FILE *stream)
+535: .alias __posixc_fgetc
+536: .alias getc
+537: int fgetpos(FILE *__restrict stream, fpos_t *__restrict pos)
+538: .alias __posixc_fgetpos
+539: int fgetpos64(FILE *__restrict stream, fpos64_t *__restrict pos)
+540: char * fgets(char * buffer, int size, FILE * stream)
+541: .alias __posixc_fgets
+542: int fileno(FILE *stream)
+543: void flockfile(FILE *stream)
+544: .skip 1
+545: #FILE *fmemopen(void *__restrict, size_t, const char *__restrict)
+546: FILE * fopen(const char * pathname, const char * mode)
+547: .alias __posixc_fopen
+548: FILE *fopen64(const char *__restrict pathname, const char *__restrict mode)
+549: int fprintf(FILE * fh, const char * format, ...)
+550: .alias __posixc_fprintf
+551: int fputc(int c, FILE *stream)
+552: .alias __posixc_fputc
+553: .alias putc
+554: int fputs(const char * str, FILE * stream)
+555: .alias __posixc_fputs
+556: size_t fread(void * buf, size_t size, size_t nblocks, FILE * stream)
+557: .alias __posixc_fread
+558: FILE *freopen(const char * path, const char * mode, FILE * stream)
+559: .alias __posixc_freopen
+560: int fscanf(FILE * fh, const char * format, ...)
+561: .alias __posixc_fscanf
+562: int fseek(FILE * stream, long offset, int whence)
+563: .alias __posixc_fseek
+564: int fseeko(FILE * stream, off_t  offset, int    whence)
+565: int fseeko64(FILE * stream, off64_t offset, int whence)
+566: int fsetpos(FILE * stream, const fpos_t * pos)
+567: .alias __posixc_fsetpos
+568: int fsetpos64(FILE * stream, const fpos64_t * pos)
+569: long ftell(FILE *stream)
+570: .alias __posixc_ftell
+571: off_t ftello(FILE *stream)
+572: off64_t ftello64(FILE *stream)
+573: .skip 1
+574: #int ftrylockfile(FILE *stream)
+575: void funlockfile(FILE *stream)
+576: size_t fwrite(const void * __restrict buf, size_t size, size_t nblocks, FILE * __restrict stream)
+577: .alias __posixc_fwrite
+578: # getc alias from fgetc
+579: int getchar(void)
+580: .alias __posixc_getchar
+581: int getc_unlocked(FILE *stream)
+582: .skip 1
+583: #int getchar_unlocked(void)
+584: ssize_t getdelim(char **__restrict, size_t *__restrict, int, FILE *__restrict)
+585: ssize_t getline(char **__restrict, size_t *__restrict, FILE *__restrict)
+586: char *getpass(const char *prompt)
+587: char *gets(char *buffer)
+588: .alias __posixc_gets
+589: .skip 1
+590: #FILE *open_memstream(char **, size_t *)
+591: int pclose(FILE *stream)
+592: void perror(const char *string)
+593: FILE * popen(const char * command, const char * mode)
+594: int printf(const char * format, ...)
+595: .alias __posixc_printf
+596: # putc alias from fputc
+597: int putchar(int c)
+598: .alias __posixc_putchar
+599: .skip 2
+600: #int putc_unlocked(int, FILE *stream)
+601: #int putchar_unlocked(int)
+602: int puts(const char *str)
+603: .alias __posixc_puts
+604: int remove(const char * pathname)
+605: .alias __posixc_remove
+606: .alias unlink
+607: int rename(const char *oldpath, const char *newpath)
+608: .alias __posixc_rename
+609: .skip 1
+610: #int renameat(int, const char *, int, const char *)
+611: void rewind(FILE *stream)
+612: .alias __posixc_rewind
+613: int scanf(const char *__restrict format, ...)
+614: .alias __posixc_scanf
+615: void setbuf(FILE *stream, char *buf)
+616: .alias __posixc_setbuf
+617: int setvbuf(FILE *stream, char *buf, int mode, size_t size)
+618: .alias __posixc_setvbuf
+619: .skip 3
+620: #int snprintf(char *__restrict, size_t, const char *__restrict, ...)
+621: #int sprintf(char *__restrict, const char *__restrict, ...)
+622: #int sscanf(const char *__restrict, const char *__restrict, ...)
+623: char *tempnam(const char *dir, const char *pfx)
+624: FILE *tmpfile(void)
+625: .alias __posixc_tmpfile
+626: char *tmpnam(char *s)
+627: .alias __posixc_tmpnam
+628: int ungetc(int c, FILE *stream)
+629: .alias __posixc_ungetc
+630: int vdprintf(int, const char *__restrict, va_list args)
+631: int vfprintf(FILE * stream, const char * format, va_list args)
+632: .alias __posixc_vfprintf
+633: int vfscanf(FILE * stream, const char * format, va_list args)
+634: .alias __posixc_vfscanf
+635: int vprintf(const char *__restrict format, va_list args)
+636: .alias __posixc_vprintf
+637: int vscanf(const char *__restrict format, va_list args)
+638: .alias __posixc_vscanf
+639: .skip 3
+640: #int vsnprintf(char *__restrict, size_t, const char *__restrict, va_list args)
+641: #int vsprintf(char *__restrict, const char *__restrict, va_list args)
+642: #int vsscanf(const char *__restrict, const char *__restrict, va_list args)
+643: #
+644: # * stdlib.h: only POSIX.1-2008 specific functions and
+645: #             getenv(), system() overriding posixc.library version
+646: .skip 1
+647: #long a64l(const char *)
+648: double drand48(void)
+649: double erand48(unsigned short xseed[3])
+650: char *getenv(const char *name)
+651: .alias __posixc_getenv
+652: .skip 2
+653: #int getsubopt(char **, char *const *, char **)
+654: #int grantpt(int)
+655: char *initstate(unsigned seed, char * arg_state, int n)
+656: long int jrand48(unsigned short xseed[3])
+657: .skip 1
+658: #char *l64a(long)
+659: void lcong48(unsigned short p[7])
+660: long int lrand48(void)
+661: .skip 1
+662: #char *mkdtemp(char *)
+663: int mkstemp(char *template)
+664: char *mktemp(char *template)
+665: long int mrand48(void)
+666: long int nrand48(unsigned short xseed[3])
+667: int posix_memalign(void **memptr, size_t alignment, size_t size)
+668: .skip 2
+669: #int posix_openpt(int)
+670: #char *ptsname(int)
+671: int putenv(const char *string)
+672: int rand_r(unsigned int *)
+673: long random(void)
+674: char *realpath(const char *path, char *resolved_path)
+675: unsigned short int *seed48(unsigned short xseed[3])
+676: int setenv (const char *name, const char *value, int overwrite)
+677: .skip 1
+678: #void setkey(const char *)
+679: char *setstate(char *arg_state)
+680: void srand48(long seed)
+681: void srandom(unsigned x)
+682: int system(const char *string)
+683: .alias __posixc_system
+684: .skip 1
+685: #int unlockpt(int)
+686: int unsetenv(const char *name)
+687: int getloadavg(double loadavg[], int n)
+688: #
+689: # * string.h: POSIX string functions (the ISO C / BSD ones are in stdc.library)
+690: char *strerror(int n)
+691: .alias __posixc_strerror
+692: int strerror_r(int errnum, char *buf, size_t buflen)
+693: int strcoll_l(const char *s1, const char *s2, locale_t loc)
+694: size_t strxfrm_l(char *dest, const char *src, size_t n, locale_t loc)
+695: int strcoll(const char *s1, const char *s2)
+696: char *strtok_r(char *__restrict str, const char *__restrict sep, char **__restrict saveptr)
+697: #
+698: # * strings.h: reserve LVO for str(n)casecmp, we may want to overload them later
+699: .skip 4
+700: #int strcasecmp(const char *, const char *)
+701: #int strcasecmp_l(const char *, const char *, locale_t)
+702: #int strncasecmp(const char *, const char *, size_t)
+703: #int strncasecmp_l(const char *, const char *, size_t, locale_t)
+704: #
+705: # * stropts.h
+706: .skip 4
+707: #int fattach(int, const char *)
+708: #int fdetach(const char *)
+709: #int getmsg(int, struct strbuf *__restrict, struct strbuf *__restrict, int *__restrict)
+710: #int getpmsg(int, struct strbuf *__restrict, struct strbuf *__restrict, int *__restrict, int *__restrict)
+711: int ioctl(int fd, int request, ...)
+712: .skip 3
+713: #int isastream(int)
+714: #int putmsg(int, const struct strbuf *, const struct strbuf *, int)
+715: #int putpmsg(int, const struct strbuf *, const struct strbuf *, int, int)
+716: #
+717: # * sys/ipc.h
+718: .skip 1
+719: #key_t ftok(const char *, int)
+720: #
+721: # * sys/mman.h
+722: .skip 14
+723: #int mlock(const void *, size_t)
+724: #int mlockall(int)
+725: #void *mmap(void *, size_t, int, int, int, off_t)
+726: #int mprotect(void *, size_t, int)
+727: #int msync(void *, size_t, int)
+728: #int munlock(const void *, size_t)
+729: #int munlockall(void)
+730: #int munmap(void *, size_t)
+731: #int posix_madvise(void *, size_t, int)
+732: #int posix_mem_offset(const void *__restrict, size_t, off_t *__restrict, size_t *__restrict, int *__restrict)
+733: #int posix_typed_mem_get_info(int, struct posix_typed_mem_info *)
+734: #int posix_typed_mem_open(const char *, int, int)
+735: #int shm_open(const char *, int, mode_t)
+736: #int shm_unlink(const char *)
+737: #
+738: # * sys/msg.h
+739: .skip 4
+740: #int msgctl(int, int, struct msqid_ds *)
+741: #int msgget(key_t, int)
+742: #ssize_t msgrcv(int, void *, size_t, long, int)
+743: #int msgsnd(int, const void *, size_t, int)
+744: #
+745: # * sys/resource.h
+746: .skip 1
+747: #int getpriority(int, id_t)
+748: int getrlimit(int resource, struct rlimit *rlp)
+749: int getrusage(int who, struct rusage *usage)
+750: .skip 1
+751: #int setpriority(int, id_t, int)
+752: int setrlimit(int resource, const struct rlimit *rlp)
+753: #
+754: # * sys/select.h: Reserve also LVO for FD_xxx()
+755: .skip 5
+756: #void FD_CLR(int, fd_set *)
+757: #int FD_ISSET(int, fd_set *)
+758: #void FD_SET(int, fd_set *)
+759: #void FD_ZERO(fd_set *)
+760: int __posixc_waitselect(int nfds, fd_set *__restrict readfds, fd_set *__restrict writefds, fd_set *__restrict exceptfds, struct timeval *__restrict timeout, ULONG *sigmask)
+761: .skip 2
+762: #int pselect(int, fd_set *__restrict, fd_set *__restrict, fd_set *__restrict, const struct timespec *__restrict, const sigset_t *__restrict)
+763: #int select(int, fd_set *__restrict, fd_set *__restrict, fd_set *__restrict, struct timeval *__restrict)
+764: #
+765: # * sys/sem.h
+766: .skip 3
+767: #int semctl(int, int, int, ...)
+768: #int semget(key_t, int, int)
+769: #int semop(int, struct sembuf *, size_t)
+770: #
+771: # * sys/shm.h
+772: .skip 4
+773: #void *shmat(int, const void *, int)
+774: #int   shmctl(int, int, struct shmid_ds *)
+775: #int   shmdt(const void *)
+776: #int   shmget(key_t, size_t, int)
+777: #
+778: # * sys/socket.h: also reserve LVO for bsdsocket.library functions
+779: .skip 18
+780: #int accept(int, struct sockaddr *__restrict, socklen_t *__restrict)
+781: #int bind(int, const struct sockaddr *, socklen_t)
+782: #int connect(int, const struct sockaddr *, socklen_t)
+783: #int getpeername(int, struct sockaddr *__restrict, socklen_t *__restrict)
+784: #int getsockname(int, struct sockaddr *__restrict, socklen_t *__restrict)
+785: #int getsockopt(int, int, int, void *__restrict, socklen_t *__restrict)
+786: #int listen(int, int)
+787: #ssize_t recv(int, void *, size_t, int)
+788: #ssize_t recvfrom(int, void *__restrict, size_t, int, struct sockaddr *__restrict, socklen_t *__restrict)
+789: #ssize_t recvmsg(int, struct msghdr *, int)
+790: #ssize_t send(int, const void *, size_t, int)
+791: #ssize_t sendmsg(int, const struct msghdr *, int)
+792: #ssize_t sendto(int, const void *, size_t, int, const struct sockaddr *, socklen_t)
+793: #int setsockopt(int, int, int, const void *, socklen_t)
+794: #int shutdown(int, int)
+795: #int sockatmark(int)
+796: #int socket(int, int, int)
+797: #int socketpair(int, int, int, int [2])
+798: #
+799: # * sys/stat.h
+800: int chmod(const char *path, mode_t mode)
+801: int fchmod(int fildes, mode_t mode)
+802: int fchmodat(int dirfd, const char *__restrict pathname, mode_t mode, int flags)
+803: int fstat(int fd, struct stat *sb)
+804: int fstat64(int fd, struct stat64 *sb)
+805: int fstatat(int dirfd, const char *path, struct stat *buf, int flags)
+806: .skip 1
+807: #int futimens(int, const struct timespec [2])
+808: int lstat(const char * __restrict path, struct stat * __restrict sb)
+809: int lstat64(const char * __restrict path, struct stat64 * __restrict sb)
+810: int mkdir(const char *path, mode_t mode)
+811: .skip 3
+812: #int mkdirat(int, const char *, mode_t)
+813: #int mkfifo(const char *path, mode_t mode)
+814: #int mkfifoat(int, const char *, mode_t)
+815: int mknod(const char *path, mode_t mode, dev_t dev)
+816: .skip 1
+817: #int mknodat(int, const char *, mode_t, dev_t)
+818: int stat(const char * __restrict path, struct stat * __restrict sb)
+819: int stat64(const char * __restrict path, struct stat64 * __restrict sb)
+820: mode_t umask(mode_t numask)
+821: .skip 1
+822: #int utimensat(int, const char *, const struct timespec [2], int)
+823: #
+824: # * sys/statvfs.h
+825: int fstatvfs(int fd, struct statvfs *buf)
+826: int statvfs(const char *__restrict path, struct statvfs *__restrict buf)
+827: #
+828: # * sys/time.h
+829: .skip 1
+830: #int getitimer(int which, struct itimerval *)
+831: int gettimeofday(struct timeval * __restrict tv, struct timezone * __restrict tz)
+832: .skip 2
+833: #int setitimer(int which, const struct itimerval * __restrict, struct itimerval * __restrict)
+834: #int select(int, fd_set *__restrict, fd_set *__restrict, fd_set *__restrict, struct timeval *__restrict)
+835: int utimes(const char * file, const struct timeval tvp[2])
+836: #
+837: # * sys/times.h
+838: clock_t times(struct tms *tms)
+839: #
+840: # * sys/types.h: no functions in sys/types.h
+841: #
+842: # * sys/uio.h
+843: .skip 2
+844: #ssize_t readv(int, const struct iovec *, int)
+845: #ssize_t writev(int, const struct iovec *, int)
+846: #
+847: # * sys/un.h: no functions in sys/un.h
+848: #
+849: # * sys/utsname.h
+850: int uname(struct utsname *name)
+851: #
+852: # * sys/wait.h
+853: pid_t wait(int *status)
+854: .skip 1
+855: #int waitid(idtype_t, id_t, siginfo_t *, int)
+856: pid_t waitpid(pid_t pid, int *status, int options)
+857: #
+858: # <syslog.h>
+859: .skip 4
+860: #void closelog(void)
+861: #void openlog(const char *, int, int)
+862: #int setlogmask(int)
+863: #void syslog(int, const char *, ...)
+864: #
+865: # * tar.h: no functions in tar.h
+866: #
+867: # * termios.h
+868: speed_t cfgetispeed(const struct termios *__termios_p)
+869: speed_t cfgetospeed(const struct termios *__termios_p)
+870: int cfsetispeed(struct termios *__termios_p, speed_t speed)
+871: int cfsetospeed(struct termios *__termios_p, speed_t speed)
+872: .skip 3
+873: #int tcdrain(int)
+874: #int tcflow(int, int)
+875: #int tcflush(int, int)
+876: int tcgetattr(int fd, struct termios * t)
+877: .skip 2
+878: #pid_t tcgetsid(int)
+879: #int tcsendbreak(int, int)
+880: int tcsetattr(int fd, int opt, const struct termios * t)
+881: #
+882: # * tgmath.h: not implemented in posixc.library
+883: #
+884: # * time.h: Also reserve LVO for C99 funcs that may depend on locale
+885: .skip 1
+886: #char *asctime(const struct tm *)
+887: char *asctime_r(const struct tm * tm, char * buf)
+888: char *ctime_r(const time_t * tt, char * buf)
+889: struct tm *gmtime_r(const time_t * tt, struct tm * tm)
+890: .skip 2
+891: #clock_t clock(void)
+892: #int clock_getcpuclockid(pid_t, clockid_t *)
+893: int clock_getres(clockid_t clk_id, struct timespec *res)
+894: int clock_gettime(clockid_t clk_id, struct timespec *tp)
+895: .skip 4
+896: #int clock_nanosleep(clockid_t, int, const struct timespec *, struct timespec *)
+897: #int clock_settime(clockid_t, const struct timespec *)
+898: #struct tm *getdate(const char *)
+899: #struct tm *localtime(const time_t *)
+900: struct tm *localtime_r(const time_t * tt, struct tm * tm)
+901: int nanosleep(const struct timespec * req, struct timespec *rem)
+902: size_t strftime_l(char *__restrict, size_t, const char *__restrict, const struct tm *__restrict, locale_t)
+903: char *strptime(const char *s, const char *format, struct tm *tm)
+904: .skip 6
+905: #int timer_create(clockid_t, struct sigevent *, timer_t *)
+906: #int timer_delete(timer_t)
+907: #int timer_getoverrun(timer_t)
+908: #int timer_gettime(timer_t, struct itimerspec *)
+909: #int timer_settime(timer_t, int, const struct itimerspec *, struct itimerspec *)
+910: #void tzset(void)
+911: #
+912: # * trace.h
+913: .skip 50
+914: #int posix_trace_attr_destroy(trace_attr_t *)
+915: #int posix_trace_attr_getclockres(const trace_attr_t *, struct timespec *)
+916: #int posix_trace_attr_getcreatetime(const trace_attr_t *, struct timespec *)
+917: #int posix_trace_attr_getgenversion(const trace_attr_t *, char *)
+918: #int posix_trace_attr_getinherited(const trace_attr_t *__restrict, int *__restrict)
+919: #int posix_trace_attr_getlogfullpolicy(const trace_attr_t *__restrict, int *__restrict)
+920: #int posix_trace_attr_getlogsize(const trace_attr_t *__restrict, size_t *__restrict)
+921: #int posix_trace_attr_getmaxdatasize(const trace_attr_t *__restrict, size_t *__restrict)
+922: #int posix_trace_attr_getmaxsystemeventsize(const trace_attr_t *__restrict, size_t *__restrict)
+923: #int posix_trace_attr_getmaxusereventsize(const trace_attr_t *__restrict, size_t, size_t *__restrict)
+924: #int posix_trace_attr_getname(const trace_attr_t *, char *)
+925: #int posix_trace_attr_getstreamfullpolicy(const trace_attr_t *__restrict, int *__restrict)
+926: #int posix_trace_attr_getstreamsize(const trace_attr_t *__restrict, size_t *__restrict)
+927: #int posix_trace_attr_init(trace_attr_t *)
+928: #int posix_trace_attr_setinherited(trace_attr_t *, int)
+929: #int posix_trace_attr_setlogfullpolicy(trace_attr_t *, int)
+930: #int posix_trace_attr_setlogsize(trace_attr_t *, size_t)
+931: #int posix_trace_attr_setmaxdatasize(trace_attr_t *, size_t)
+932: #int posix_trace_attr_setname(trace_attr_t *, const char *)
+933: #int posix_trace_attr_setstreamfullpolicy(trace_attr_t *, int)
+934: #int posix_trace_attr_setstreamsize(trace_attr_t *, size_t)
+935: #int posix_trace_clear(trace_id_t)
+936: #int posix_trace_close(trace_id_t)
+937: #int posix_trace_create(pid_t, const trace_attr_t *__restrict, trace_id_t *__restrict)
+938: #int posix_trace_create_withlog(pid_t, const trace_attr_t *__restrict, int, trace_id_t *__restrict)
+939: #void posix_trace_event(trace_event_id_t, const void *__restrict, size_t)
+940: #int posix_trace_eventid_equal(trace_id_t, trace_event_id_t, trace_event_id_t)
+941: #int posix_trace_eventid_get_name(trace_id_t, trace_event_id_t, char *)
+942: #int posix_trace_eventid_open(const char *__restrict, trace_event_id_t *__restrict)
+943: #int posix_trace_eventset_add(trace_event_id_t, trace_event_set_t *)
+944: #int posix_trace_eventset_del(trace_event_id_t, trace_event_set_t *)
+945: #int posix_trace_eventset_empty(trace_event_set_t *)
+946: #int posix_trace_eventset_fill(trace_event_set_t *, int)
+947: #int posix_trace_eventset_ismember(trace_event_id_t, const trace_event_set_t *__restrict, int *__restrict)
+948: #int posix_trace_eventtypelist_getnext_id(trace_id_t, trace_event_id_t *__restrict, int *__restrict)
+949: #int posix_trace_eventtypelist_rewind(trace_id_t)
+950: #int posix_trace_flush(trace_id_t)
+951: #int posix_trace_get_attr(trace_id_t, trace_attr_t *)
+952: #int posix_trace_get_filter(trace_id_t, trace_event_set_t *)
+953: #int posix_trace_get_status(trace_id_t, struct posix_trace_status_info *)
+954: #int posix_trace_getnext_event(trace_id_t, struct posix_trace_event_info *__restrict, void *__restrict, size_t, size_t *__restrict, int *__restrict)
+955: #int posix_trace_open(int, trace_id_t *)
+956: #int posix_trace_rewind(trace_id_t)
+957: #int posix_trace_set_filter(trace_id_t, const trace_event_set_t *, int)
+958: #int posix_trace_shutdown(trace_id_t)
+959: #int posix_trace_start(trace_id_t)
+960: #int posix_trace_stop(trace_id_t)
+961: #int posix_trace_timedgetnext_event(trace_id_t, struct posix_trace_event_info *__restrict, void *__restrict, size_t, size_t *__restrict, int *__restrict, const struct timespec *__restrict)
+962: #int posix_trace_trid_eventid_open(trace_id_t, const char *__restrict, trace_event_id_t *__restrict)
+963: #int posix_trace_trygetnext_event(trace_id_t, struct posix_trace_event_info *__restrict, void *__restrict, size_t, size_t *__restrict, int *__restrict)
+964: #
+965: # * ulimit.h
+966: .skip 1
+967: #long ulimit(int, ...)
+968: #
+969: # * unistd.h
+970: int access(const char *path, int mode)
+971: .skip 1
+972: #unsigned alarm(unsigned)
+973: int chdir(const char *path)
+974: int chown(const char *path, uid_t owner, gid_t group)
+975: int close(int fd)
+976: .skip 3
+977: #size_t confstr(int, char *, size_t)
+978: #char *crypt(const char *, const char *)
+979: #char *ctermid(char *)
+980: int dup(int oldfd)
+981: int dup2(int oldfd, int newfd)
+982: .skip 2
+983: #void _exit(int) ; is alias from _Exit in stdc.library
+984: #void encrypt(char [64], int)
+985: int execl(const char *path, const char *arg, ...)
+986: .skip 1
+987: #int execle(const char *path, const char *arg, ...)
+988: int execlp(const char *path, const char *arg, ...)
+989: int execv(const char *path, char *const argv[])
+990: int execve(const char *path, char *const argv[], char *const envp[])
+991: int execvp(const char *path, char *const argv[])
+992: .skip 1
+993: #int faccessat(int, const char *, int, int)
+994: int fchdir(int fd)
+995: int fchown(int fd, uid_t owner, gid_t group)
+996: .skip 5
+997: #int fchownat(int, const char *, uid_t, gid_t, int)
+998: #int fdatasync(int)
+999: #long fpathconf(int fd, int name)
+1000: #int fexecve(int, char *const [], char *const [])
+1001: #pid_t fork(void)
+1002: int fsync(int fd)
+1003: int ftruncate(int fd, off_t length)
+1004: char *getcwd(char *buf, size_t size)
+1005: gid_t getegid(void)
+1006: uid_t geteuid(void)
+1007: gid_t getgid(void)
+1008: int getgroups(int gidsetlen, gid_t *gidset)
+1009: .skip 2
+1010: #long gethostid(void)
+1011: #int gethostname(char *name, size_t namelen)
+1012: char *getlogin(void)
+1013: .skip  2
+1014: #int getlogin_r(char *, size_t)
+1015: #int getopt(int argc, char * const argv[], const char *optstring)
+1016: pid_t getpgid(pid_t)
+1017: pid_t getpgrp(void)
+1018: pid_t getpid(void)
+1019: pid_t getppid(void)
+1020: .skip 1
+1021: #pid_t getsid(pid_t pid)
+1022: uid_t getuid(void)
+1023: int isatty(int fd)
+1024: .skip 1
+1025: #int lchown(const char *path, uid_t owner, gid_t group)
+1026: int link(const char *name1, const char *name2)
+1027: .skip 2
+1028: #int linkat(int, const char *, int, const char *, int)
+1029: #int lockf(int filedes, int function, off_t size)
+1030: off_t lseek(int filedes, off_t offset, int whence)
+1031: off64_t lseek64(int filedes, off64_t offset, int whence)
+1032: .skip 1
+1033: #int nice(int incr)
+1034: long pathconf(const char *path, int name)
+1035: .skip 1
+1036: #int pause(void)
+1037: int pipe(int filedes[2])
+1038: ssize_t pread(int d, void *buf, size_t nbytes, off_t offset)
+1039: ssize_t pread64(int d, void *buf, size_t nbytes, off64_t offset)
+1040: .skip 2
+1041: #ssize_t pwrite(int d, const void *buf, size_t nbytes, off_t offset)
+1042: #ssize_t pwrite64(int d, const void *buf, size_t nbytes, off64_t offset)
+1043: ssize_t read(int d, void *buf, size_t nbytes)
+1044: ssize_t readlink(const char * __restrict path, char * __restrict buf, size_t bufsize)
+1045: .skip 1
+1046: #ssize_t readlinkat(int, const char *__restrict, char *__restrict, size_t)
+1047: int rmdir(const char *path)
+1048: int setegid(gid_t egid)
+1049: int seteuid(uid_t euid)
+1050: int setgid(gid_t gid)
+1051: .skip 4
+1052: #int setpgid(pid_t pid, pid_t pgrp)
+1053: #int setpgrp(pid_t pid, pid_t pgrp)
+1054: #int setregid(gid_t rgid, gid_t egid)
+1055: #int setreuid(uid_t ruid, uid_t euid)
+1056: pid_t setsid(void)
+1057: int setuid(uid_t uid)
+1058: unsigned sleep(unsigned)
+1059: void swab(const void * __restrict src, void * __restrict dst, size_t len)
+1060: int symlink(const char *name1, const char *name2)
+1061: .skip 1
+1062: #int symlinkat(const char *, int, const char *)
+1063: void sync(void)
+1064: long sysconf(int name)
+1065: pid_t tcgetpgrp(int fd)
+1066: .skip 1
+1067: #int tcsetpgrp(int fd, pid_t pgrp_id)
+1068: int truncate(const char *path, off_t length)
+1069: char *ttyname(int fd)
+1070: .skip 2
+1071: #int ttyname_r(int fd, char *buf, size_t len)
+1072: #int unlink(const char *) ; alias of remove()
+1073: int unlinkat(int, const char *, int)
+1074: ssize_t write(int fd, const void *buf, size_t nbytes)
+1075: #
+1076: # <utime.h>
+1077: int utime(const char *filename, const struct utimbuf *buf)
+1078: #
+1079: # * utmpx.h
+1080: .skip 6
+1081: #void endutxent(void)
+1082: #struct utmpx *getutxent(void)
+1083: #struct utmpx *getutxid(const struct utmpx *)
+1084: #struct utmpx *getutxline(const struct utmpx *)
+1085: #struct utmpx *pututxline(const struct utmpx *)
+1086: #void setutxent(void)
+1087: #
+1088: # * wchar.h: Reserve LVOs, we may want to provide own implementation
+1089: size_t mbsnrtowcs(wchar_t *__restrict, const char **__restrict, size_t, size_t, mbstate_t *__restrict)
+1090: .skip 3
+1091: #FILE *open_wmemstream(wchar_t **, size_t *)
+1092: #int wcscasecmp(const wchar_t *, const wchar_t *)
+1093: #int wcscasecmp_l(const wchar_t *, const wchar_t *, locale_t)
+1094: int wcscoll_l(const wchar_t *, const wchar_t *, locale_t)
+1095: .skip 3
+1096: #size_t wcsftime(wchar_t *__restrict, size_t, const wchar_t *__restrict, const struct tm *__restrict)
+1097: #int wcsncasecmp(const wchar_t *, const wchar_t *, size_t)
+1098: #int wcsncasecmp_l(const wchar_t *, const wchar_t *, size_t, locale_t)
+1099: size_t wcsnrtombs(char *__restrict, const wchar_t **__restrict, size_t, size_t, mbstate_t *__restrict)
+1100: int wcswidth(const wchar_t *pwcs, size_t n)
+1101: size_t wcsxfrm_l(wchar_t *__restrict, const wchar_t *__restrict, size_t, locale_t);
+1102: int wcwidth(wchar_t wc)
+1103: #
+1104: # * wctype.h: Reserve LVOs, we may want to provide own implementation
+1105: int iswalnum_l(wint_t wc, locale_t locale)
+1106: int iswalpha_l(wint_t wc, locale_t locale)
+1107: int iswblank_l(wint_t wc, locale_t locale)
+1108: int iswcntrl_l(wint_t wc, locale_t locale)
+1109: int iswctype_l(wint_t wc, wctype_t desc, locale_t locale)
+1110: int iswdigit_l(wint_t wc, locale_t locale)
+1111: int iswgraph_l(wint_t wc, locale_t locale)
+1112: int iswlower_l(wint_t wc, locale_t locale)
+1113: int iswprint_l(wint_t wc, locale_t locale)
+1114: int iswpunct_l(wint_t wc, locale_t locale)
+1115: int iswspace_l(wint_t wc, locale_t locale)
+1116: int iswupper_l(wint_t wc, locale_t locale)
+1117: int iswxdigit_l(wint_t wc, locale_t locale)
+1118: wint_t towctrans_l(wint_t wc, wctrans_t desc, locale_t locale)
+1119: wint_t towlower_l(wint_t wc, locale_t locale)
+1120: wint_t towupper_l(wint_t wc, locale_t locale)
+1121: wctrans_t wctrans_l(const char *property, locale_t locale)
+1122: wctype_t wctype_l(const char *property, locale_t locale)
+1123: wchar_t *wcswcs(const wchar_t *, const wchar_t *)
+1124: #
+1125: # * wordexp.h
+1126: .skip 2
+1127: #int wordexp(const char *__restrict, wordexp_t *__restrict, int)
+1128: #void wordfree(wordexp_t *)
+1129: #
+1130: # == Extensions ==
+1131: # * stdio.h: amiga/AROS specific
+1132: void updatestdio(void)
+1133: int __get_default_file(int file_descriptor, long * file_handle)
+1134: #
+1135: # * sys/file.h: BSD
+1136: int flock(int fd, int operation)
+1137: #
+1138: # * sys/mount.h: BSD
+1139: int getfsstat(struct statfs *buf, long bufsize, int flags)
+1140: int statfs(const char *path, struct statfs *buf)
+1141: .skip 3
+1142: #
+1143: #useconds_t ualarm(useconds_t, useconds_t)
+1144: int usleep(useconds_t microseconds)
+1145: pid_t vfork(void)
+1146: #
+1147: struct lconv *localeconv_l(locale_t loc)
+1148: .skip 4
+1149: long strtol_l(const char * __restrict nptr, char ** __restrict endptr, int base, locale_t loc)
+1150: unsigned long strtoul_l(const char * __restrict nptr, char ** __restrict endptr, int base, locale_t loc)
+1151: float strtof_l(const char * __restrict nptr, char ** __restrict endptr, locale_t loc)
+1152: double strtod_l(const char * __restrict nptr, char ** __restrict endptr, locale_t loc)
+1153: long double strtold_l(const char * __restrict nptr, char ** __restrict endptr, locale_t loc)
+1154: long long strtoll_l(const char * __restrict nptr, char ** __restrict endptr, int base, locale_t loc)
+1155: unsigned long long strtoull_l(const char * __restrict nptr, char ** __restrict endptr, int base, locale_t loc)
+1156: #
+1157: .skip 2
+1158: int getentropy(void *buffer, size_t length)
+1159: void _exit(int code)
+1160: .alias __posixc__exit
+1161: int ftruncate64(int fd, off64_t length)
+1162: #
+1163: # Wide character I/O on posixc streams (stdcio's work only on stdcio
+1164: # streams; appended at the end to keep the existing LVO numbering stable)
+1165: wint_t fgetwc(FILE *stream)
+1166: .alias __posixc_fgetwc
+1167: wchar_t *fgetws(wchar_t *ws, int n, FILE *stream)
+1168: .alias __posixc_fgetws
+1169: wint_t fputwc(wint_t wc, FILE *stream)
+1170: .alias __posixc_fputwc
+1171: wint_t fputws(const wchar_t *ws, FILE *stream)
+1172: .alias __posixc_fputws
+1173: int fwide(FILE *stream, int mode)
+1174: .alias __posixc_fwide
+1175: wint_t getwc(FILE *stream)
+1176: .alias __posixc_getwc
+1177: wint_t putwc(wchar_t wc, FILE *stream)
+1178: .alias __posixc_putwc
+1179: wint_t ungetwc(wint_t wc, FILE *stream)
+1180: .alias __posixc_ungetwc
+1181: wint_t getwchar(void)
+1182: .alias __posixc_getwchar
+1183: wint_t putwchar(wchar_t wc)
+1184: .alias __posixc_putwchar
+1185: int vfwprintf(FILE *stream, const wchar_t *format, va_list arg)
+1186: .alias __posixc_vfwprintf
+1187: int fwprintf(FILE *stream, const wchar_t *format, ...)
+1188: .alias __posixc_fwprintf
+1189: int vwprintf(const wchar_t *format, va_list arg)
+1190: .alias __posixc_vwprintf
+1191: int wprintf(const wchar_t *format, ...)
+1192: .alias __posixc_wprintf
+1193: int vfwscanf(FILE *stream, const wchar_t *format, va_list arg)
+1194: .alias __posixc_vfwscanf
+1195: int fwscanf(FILE *stream, const wchar_t *format, ...)
+1196: .alias __posixc_fwscanf
+1197: int vwscanf(const wchar_t *format, va_list arg)
+1198: .alias __posixc_vwscanf
+1199: int wscanf(const wchar_t *format, ...)
+1200: .alias __posixc_wscanf
+1201: ##end functionlist
+FILE workbench/system/VMM/vmm.lib/vmm.conf SHA256 50a20e8c11d7cf99f9cf16fbcbcca24f5e8bd4e82299594dac2367291c20c29f
+1: ##begin config
+2: basename VMM
+3: libbasetype struct VMMBase
+4: version 3.0
+5: seglist_field VM_LIB_SEGLIST
+6: residentpri -126
+7: ##end config
+8: 
+9: ##begin cdefprivate
+10: #include "vmm_intern.h"
+11: ##end cdefprivate
+12: 
+13: ##begin functionlist
+14: .version 40
+15: APTR AllocVMem(ULONG size, ULONG attributes) (D0,D1)
+16: void FreeVMem(APTR block, ULONG size) (A1,D0)
+17: ULONG AvailVMem(ULONG attributes) (D1)
+18: APTR AllocVVec(ULONG size, ULONG attributes) (D0,D1)
+19: void FreeVVec(APTR block) (A1)
+20: ##end functionlist
+FILE workbench/libs/m68kjit/m68kjit_engine.c SHA256 cd9fe5fb93b8b25520e56d398a9df1e0a5d0bdad36d69da0743e44420be99eff
+1: /*
+2:     Copyright (C) 2026, The AROS Development Team. All rights reserved.
+3: 
+4:     m68kjit engine: the operations of the interface of
+5:     m68kemu.library for an engine (m68kemu_engine.h and ENGINE.md in
+6:     rom/m68kemu), with their checks in the contract's order, the guest
+7:     memory map and the counters. The translation itself is in
+8:     m68kjit_translate.c.
+9: */
+10: 
+11: #include <string.h>
+12: #include "m68kjit_intern.h"
+13: #include "m68kjit_backend.h"
+14: #include "m68kjit_platform.h"
+15: 
+16: /* ---- allocation ------------------------------------------------------- */
+17: 
+18: #ifdef M68KJIT_TEST_SEAMS
+19: long m68kjit_test_fail_alloc_at, m68kjit_test_allocs_live, m68kjit_test_exec_live;
+20: 
+21: int mj_test_fail_next(void)
+22: {
+23:     return m68kjit_test_fail_alloc_at > 0 && --m68kjit_test_fail_alloc_at == 0;
+24: }
+25: #endif
+26: 
+27: void *mj_alloc(size_t size)
+28: {
+29:     void *p;
+30: 
+31: #ifdef M68KJIT_TEST_SEAMS
+32:     if (mj_test_fail_next())
+33:         return NULL;
+34: #endif
+35:     p = m68kjit_plat_alloc(size);
+36: #ifdef M68KJIT_TEST_SEAMS
+37:     if (p)
+38:         m68kjit_test_allocs_live++;
+39: #endif
+40:     return p;
+41: }
+42: 
+43: void mj_free(void *p, size_t size)
+44: {
+45:     (void)size;
+46:     if (!p)
+47:         return;
+48: #ifdef M68KJIT_TEST_SEAMS
+49:     m68kjit_test_allocs_live--;
+50: #endif
+51:     m68kjit_plat_free(p);
+52: }
+53: 
+54: /* ---- counters ----------------------------------------------------------- */
+55: 
+56: void mj_count(uint64_t *counter, uint64_t n)
+57: {
+58:     *counter = *counter > UINT64_MAX - n ? UINT64_MAX : *counter + n;
+59: }
+60: 
+61: static ULONG mj_sat32(uint64_t v)
+62: {
+63:     return v > 0xFFFFFFFFu ? 0xFFFFFFFFu : (ULONG)v;
+64: }
+65: 
+66: #ifdef M68KJIT_TEST_SEAMS
+67: void m68kjit_test_preset_counters(struct M68KEngDomain *dom, uint64_t counts, uint64_t retired)
+68: {
+69:     dom->counters.blocks = dom->counters.insns = dom->counters.runs = counts;
+70:     dom->counters.invalidations = dom->counters.code_resets = counts;
+71:     dom->counters.retired = retired;
+72: }
+73: #endif
+74: 
+75: /* ---- the map ------------------------------------------------------------- */
+76: 
+77: /* The contents rule of the contract: base, size at least 0x1000, at most
+78:    M68KENG_MAX_RANGES ranges, each non-empty, inside memory, with known flags
+79:    and at least one, sorted and disjoint. */
+80: static int mj_map_valid(const struct M68KEngMap *map)
+81: {
+82:     ULONG i;
+83: 
+84:     if (!map->base || map->size < 0x1000 || map->num_ranges > M68KENG_MAX_RANGES)
+85:         return 0;
+86:     for (i = 0; i < map->num_ranges; i++)
+87:     {
+88:         const struct M68KEngRange *r = &map->ranges[i];
+89: 
+90:         if (r->lo >= r->hi || r->hi > map->size)
+91:             return 0;
+92:         if (!(r->flags & (M68KENG_RANGE_READ_HOST | M68KENG_RANGE_WRITE_HOST)) ||
+93:             (r->flags & ~(M68KENG_RANGE_READ_HOST | M68KENG_RANGE_WRITE_HOST)))
+94:             return 0;
+95:         if (i && r->lo < map->ranges[i - 1].hi)
+96:             return 0;
+97:     }
+98:     return 1;
+99: }
+100: 
+101: /* Takes a valid map whose base and size are the domain's: the ranges, and
+102:    the flags of every page a range touches. */
+103: static void mj_map_take(struct M68KEngDomain *dom)
+104: {
+105:     const struct M68KEngMap *map = dom->map;
+106:     ULONG i, p;
+107: 
+108:     dom->map_generation = map->generation;
+109:     dom->num_ranges = map->num_ranges;
+110:     memcpy(dom->ranges, map->ranges, sizeof(dom->ranges[0]) * map->num_ranges);
+111:     memset(dom->pages, 0, dom->npages);
+112:     for (i = 0; i < map->num_ranges; i++)
+113:     {
+114:         const struct M68KEngRange *r = &map->ranges[i];
+115:         UBYTE flag = (UBYTE)(((r->flags & M68KENG_RANGE_READ_HOST) ? M68KJIT_PAGE_READ_HOST : 0) |
+116:                              ((r->flags & M68KENG_RANGE_WRITE_HOST) ? M68KJIT_PAGE_WRITE_HOST : 0));
+117: 
+118:         for (p = r->lo >> M68KJIT_PAGE_SHIFT; p <= (r->hi - 1) >> M68KJIT_PAGE_SHIFT; p++)
+119:             dom->pages[p] |= flag;
+120:     }
+121: }
+122: 
+123: /* ---- the operations --------------------------------------------------------- */
+124: 
+125: static const struct M68KEngOps mj_ops;
+126: 
+127: static LONG mj_domain_create(const struct M68KEngHost *host, APTR host_domain,
+128:                              struct M68KEngMap *map, ULONG required_caps,
+129:                              struct M68KEngDomain **domain)
+130: {
+131:     struct M68KEngDomain *dom;
+132:     LONG rc;
+133: 
+134:     if (domain)
+135:         *domain = NULL;
+136:     if (!host || !map || !domain)
+137:         return M68KENG_ERR_ARG;
+138:     if (host->size_of < M68KENG_V1_SIZE_HOST)
+139:         return M68KENG_ERR_SIZE;
+140:     if (host->abi_major != M68KENG_ABI_MAJOR)
+141:         return M68KENG_ERR_VERSION;
+142:     if (!host->read || !host->write)
+143:         return M68KENG_ERR_ARG;
+144:     if (map->size_of < M68KENG_V1_SIZE_MAP)
+145:         return M68KENG_ERR_SIZE;
+146:     if (!mj_map_valid(map))
+147:         return M68KENG_ERR_ARG;
+148:     if (required_caps & M68KENG_CAP_FPU)
+149:     {
+150:         if (host->abi_minor < M68KENG_ABI_MINOR_FPU)
+151:             return M68KENG_ERR_VERSION;
+152:         if (host->size_of < M68KENG_V11_SIZE_HOST)
+153:             return M68KENG_ERR_SIZE;
+154:         if (!(required_caps & M68KENG_CAP_BASE) || host->fpu_profile == M68KENG_FPU_PROFILE_NONE ||
+155:             host->fpu_profile != mj_ops.fpu_profile)
+156:             return M68KENG_ERR_CAPS;
+157:     }
+158:     if (required_caps & M68KENG_CAP_FPU_EXC)
+159:     {
+160:         if (host->abi_minor < M68KENG_ABI_MINOR_FPU_EXC)
+161:             return M68KENG_ERR_VERSION;
+162:         if (!(required_caps & M68KENG_CAP_FPU))
+163:             return M68KENG_ERR_CAPS;
+164:     }
+165:     if (required_caps & ~mj_ops.caps)
+166:         return M68KENG_ERR_CAPS;
+167:     if (!mj_tr_runs())
+168:         return M68KENG_ERR_NOHOST;
+169: 
+170:     dom = mj_alloc(sizeof(*dom));
+171:     if (!dom)
+172:         return M68KENG_ERR_NOMEM;
+173:     dom->host = host;
+174:     dom->host_domain = host_domain;
+175:     dom->fpu_enabled = (required_caps & M68KENG_CAP_FPU) != 0;
+176:     dom->fpu_exc = (required_caps & M68KENG_CAP_FPU_EXC) != 0;
+177:     dom->map = map;
+178:     dom->base = map->base;
+179:     dom->size = map->size;
+180:     dom->npages = (ULONG)(((uint64_t)map->size + (1u << M68KJIT_PAGE_SHIFT) - 1) >> M68KJIT_PAGE_SHIFT);
+181:     dom->pages = mj_alloc(dom->npages);
+182:     if (!dom->pages)
+183:     {
+184:         mj_free(dom, sizeof(*dom));
+185:         return M68KENG_ERR_NOMEM;
+186:     }
+187:     mj_map_take(dom);
+188:     rc = mj_tr_domain_create(dom);
+189:     if (rc != M68KENG_OK)
+190:     {
+191:         mj_free(dom->pages, dom->npages);
+192:         mj_free(dom, sizeof(*dom));
+193:         return rc;
+194:     }
+195:     *domain = dom;
+196:     return M68KENG_OK;
+197: }
+198: 
+199: static LONG mj_domain_destroy(struct M68KEngDomain *dom)
+200: {
+201:     if (!dom)
+202:         return M68KENG_ERR_ARG;
+203:     if (dom->busy || dom->cpus)
+204:         return M68KENG_ERR_STATE;
+205:     mj_tr_domain_destroy(dom);
+206:     mj_free(dom->pages, dom->npages);
+207:     mj_free(dom, sizeof(*dom));
+208:     return M68KENG_OK;
+209: }
+210: 
+211: /* Recheck all blocks lazily, even for a range past the top of memory. */
+212: static LONG mj_invalidate(struct M68KEngDomain *dom, ULONG addr, ULONG size)
+213: {
+214:     (void)addr;
+215:     if (!dom)
+216:         return M68KENG_ERR_ARG;
+217:     if (dom->busy)
+218:         return M68KENG_ERR_STATE;
+219:     if (size == 0)
+220:         return M68KENG_OK;
+221:     mj_tr_invalidate(dom);
+222:     mj_count(&dom->counters.invalidations, 1);
+223:     return M68KENG_OK;
+224: }
+225: 
+226: static LONG mj_cpu_create(struct M68KEngDomain *dom, APTR host_cpu, struct M68KEngCPU **cpu)
+227: {
+228:     struct M68KEngCPU *c;
+229:     LONG rc;
+230: 
+231:     if (cpu)
+232:         *cpu = NULL;
+233:     if (!dom || !cpu)
+234:         return M68KENG_ERR_ARG;
+235:     if (dom->busy)
+236:         return M68KENG_ERR_STATE;
+237:     c = mj_alloc(sizeof(*c));
+238:     if (!c)
+239:         return M68KENG_ERR_NOMEM;
+240:     c->domain = dom;
+241:     c->host_cpu = host_cpu;
+242:     /* mj_alloc zeroes the internal payload length and the reset-state
+243:        flag. The FP registers start with the image of a null FRESTORE. */
+244:     c->fpu.size_of = sizeof(c->fpu);
+245:     c->fpu.version = M68KENG_FPU_STATE_V1;
+246:     c->fpu.internal_version = M68KENG_FPU_INTERNAL_V1;
+247:     mj_fpu_reset(&c->fpu);
+248:     rc = mj_tr_cpu_create(c);
+249:     if (rc != M68KENG_OK)
+250:     {
+251:         mj_free(c, sizeof(*c));
+252:         return rc;
+253:     }
+254:     dom->cpus++;
+255:     *cpu = c;
+256:     return M68KENG_OK;
+257: }
+258: 
+259: static LONG mj_cpu_destroy(struct M68KEngCPU *c)
+260: {
+261:     if (!c)
+262:         return M68KENG_ERR_ARG;
+263:     if (c->domain->busy)
+264:         return M68KENG_ERR_STATE;
+265:     mj_tr_cpu_destroy(c);
+266:     c->domain->cpus--;
+267:     mj_free(c, sizeof(*c));
+268:     return M68KENG_OK;
+269: }
+270: 
+271: static LONG mj_get_reg(struct M68KEngCPU *c, ULONG reg, ULONG *value)
+272: {
+273:     if (!c || !value || reg >= M68KENG_REG_COUNT)
+274:         return M68KENG_ERR_ARG;
+275:     if (c->domain->busy)
+276:         return M68KENG_ERR_STATE;
+277:     *value = mj_tr_get_reg(c, reg);
+278:     return M68KENG_OK;
+279: }
+280: 
+281: static LONG mj_set_reg(struct M68KEngCPU *c, ULONG reg, ULONG value)
+282: {
+283:     if (!c || reg >= M68KENG_REG_COUNT)
+284:         return M68KENG_ERR_ARG;
+285:     if (c->domain->busy)
+286:         return M68KENG_ERR_STATE;
+287:     return mj_tr_set_reg(c, reg, value);
+288: }
+289: 
+290: static LONG mj_fpu_get_state(struct M68KEngCPU *c, struct M68KEngFPUState *state)
+291: {
+292:     const size_t from = offsetof(struct M68KEngFPUState, version);
+293: 
+294:     if (!c || !state)
+295:         return M68KENG_ERR_ARG;
+296:     if (state->size_of < M68KENG_FPU_V1_SIZE_STATE)
+297:         return M68KENG_ERR_SIZE;
+298:     if (c->domain->busy)
+299:         return M68KENG_ERR_STATE;
+300:     memcpy((UBYTE *)state + from, (const UBYTE *)&c->fpu + from,
+301:            M68KENG_FPU_V1_SIZE_STATE - from);
+302:     return M68KENG_OK;
+303: }
+304: 
+305: static LONG mj_fpu_set_state(struct M68KEngCPU *c, const struct M68KEngFPUState *state)
+306: {
+307:     const size_t from = offsetof(struct M68KEngFPUState, fp_significand);
+308: 
+309:     if (!c || !state)
+310:         return M68KENG_ERR_ARG;
+311:     if (state->size_of < M68KENG_FPU_V1_SIZE_STATE)
+312:         return M68KENG_ERR_SIZE;
+313:     if (state->version != M68KENG_FPU_STATE_V1 || state->internal_version != M68KENG_FPU_INTERNAL_V1)
+314:         return M68KENG_ERR_VERSION;
+315:     if (state->internal_size != 0)
+316:         return M68KENG_ERR_SIZE;
+317:     if (c->domain->busy)
+318:         return M68KENG_ERR_STATE;
+319:     memcpy((UBYTE *)&c->fpu + from, (const UBYTE *)state + from,
+320:            M68KENG_FPU_V1_SIZE_STATE - from);
+321:     c->fpu_frame_size = 0;
+322:     c->fpu_pending = 0;
+323:     /* An imported state is live FP state: a later FSAVE writes an idle
+324:        frame, so the guest's save and restore keep it. */
+325:     c->fpu_live = 1;
+326:     return M68KENG_OK;
+327: }
+328: 
+329: /* A changed map is checked again: base and size must stay
+330:    those of domain_create and the contents must be valid, or the call is
+331:    M68KENG_ERR_ARG with nothing run (an implementation rule the contract does
+332:    not state yet). A valid new generation drops every translation of the
+333:    domain, so the instruction fetches of this run and of every other CPU
+334:    of the domain follow the new map; the host needs no invalidate. */
+335: static LONG mj_prepare_map(struct M68KEngDomain *dom)
+336: {
+337:     if (dom->map->generation != dom->map_generation)
+338:     {
+339:         if (dom->map->base != dom->base || dom->map->size != dom->size || !mj_map_valid(dom->map))
+340:             return M68KENG_ERR_ARG;
+341:         mj_map_take(dom);
+342:         mj_tr_map_changed(dom);
+343:     }
+344:     return M68KENG_OK;
+345: }
+346: 
+347: /* Minimum bytes an FPU step instruction occupies before the decoder reads
+348:    step->extension. Non-frame opcodes carry a 16-bit command or displacement
+349:    word (4 bytes); FSAVE/FRESTORE only have EA extension words for modes 5..7
+350:    (4 bytes for displacement, index or abs.w, 6 for abs.l). */
+351: static ULONG mj_fpu_step_bytes(UWORD opcode)
+352: {
+353:     unsigned mode, reg;
+354: 
+355:     if (!mj_fpu_frame(opcode))
+356:         return 4;
+357:     mode = (opcode >> 3) & 7u;
+358:     reg = opcode & 7u;
+359:     if (mode < 5u)
+360:         return 2;
+361:     if (mode == 7u && reg == 1u)
+362:         return 6;
+363:     return 4;
+364: }
+365: 
+366: static LONG mj_fpu_step(struct M68KEngCPU *c, struct M68KEngFPUStep *step)
+367: {
+368:     struct M68KEngDomain *dom;
+369:     ULONG need;
+370:     LONG err;
+371: 
+372:     if (!c || !step)
+373:         return M68KENG_ERR_ARG;
+374:     if (step->size_of < M68KENG_FPU_V1_SIZE_STEP)
+375:         return M68KENG_ERR_SIZE;
+376:     if (step->pc & 1)
+377:         return M68KENG_ERR_ARG;
+378:     dom = c->domain;
+379:     if (dom->busy)
+380:         return M68KENG_ERR_STATE;
+381:     if (!dom->fpu_enabled || !mj_fpu_candidate(step->opcode))
+382:         return M68KENG_ERR_UNSUPPORTED;
+383:     need = mj_fpu_step_bytes(step->opcode);
+384:     /* A deliverable held exception needs only the opcode. Frame
+385:        instructions still need room for their effective address words. */
+386:     if (!mj_fpu_frame(step->opcode) && c->fpu_pending && dom->fpu_exc &&
+387:         step->size_of >= M68KENG_FPU_V12_SIZE_STEP)
+388:         need = 2;
+389:     if (dom->size < need || step->pc > dom->size - need)
+390:         return M68KENG_ERR_UNSUPPORTED;
+391:     err = mj_prepare_map(dom);
+392:     if (err != M68KENG_OK)
+393:         return err;
+394:     dom->busy = 1;
+395:     err = mj_tr_fpu_step_prefetched(c, step);
+396:     dom->busy = 0;
+397:     return err;
+398: }
+399: 
+400: static LONG mj_run(struct M68KEngCPU *c, ULONG budget, struct M68KEngExit *exit)
+401: {
+402:     struct M68KEngExit out;
+403:     struct M68KEngDomain *dom;
+404:     const size_t from = offsetof(struct M68KEngExit, reason);
+405:     int tail;
+406:     LONG err;
+407: 
+408:     if (!c || !exit)
+409:         return M68KENG_ERR_ARG;
+410:     if (exit->size_of < M68KENG_V1_SIZE_EXIT)
+411:         return M68KENG_ERR_SIZE;
+412:     if (budget == 0 || budget > M68KENG_MAX_BUDGET)
+413:         return M68KENG_ERR_ARG;
+414:     tail = exit->size_of >= M68KENG_V12_SIZE_EXIT;
+415:     dom = c->domain;
+416:     if (dom->busy)
+417:         return M68KENG_ERR_STATE;
+418:     err = mj_prepare_map(dom);
+419:     if (err != M68KENG_OK)
+420:         return err;
+421:     memset(&out, 0, sizeof(out));
+422:     dom->busy = 1;
+423:     mj_tr_invalidate(dom);
+424:     mj_tr_run(c, budget, &out, dom->fpu_exc && tail);
+425:     dom->busy = 0;
+426:     mj_count(&dom->counters.runs, 1);
+427:     mj_count(&dom->counters.retired, out.retired);
+428:     /* the version 1 members, and the 1.2 tail when the caller has room
+429:        for it: size_of and anything after stay the caller's */
+430:     memcpy((UBYTE *)exit + from, (const UBYTE *)&out + from, M68KENG_V1_SIZE_EXIT - from);
+431:     if (tail)
+432:     {
+433:         exit->format = out.format;
+434:         exit->ea = out.ea;
+435:     }
+436:     return M68KENG_OK;
+437: }
+438: 
+439: static LONG mj_get_stats(struct M68KEngDomain *dom, struct M68KEngStats *stats)
+440: {
+441:     struct M68KEngStats s;
+442:     const size_t from = offsetof(struct M68KEngStats, cpus);
+443: 
+444:     if (!dom || !stats)
+445:         return M68KENG_ERR_ARG;
+446:     if (stats->size_of < M68KENG_V1_SIZE_STATS)
+447:         return M68KENG_ERR_SIZE;
+448:     if (dom->busy)
+449:         return M68KENG_ERR_STATE;
+450:     memset(&s, 0, sizeof(s));
+451:     s.cpus = dom->cpus;
+452:     s.blocks_translated = mj_sat32(dom->counters.blocks);
+453:     s.insns_translated = mj_sat32(dom->counters.insns);
+454:     s.runs = mj_sat32(dom->counters.runs);
+455:     s.invalidations = mj_sat32(dom->counters.invalidations);
+456:     s.code_resets = mj_sat32(dom->counters.code_resets);
+457:     s.code_bytes = mj_tr_code_bytes(dom);
+458:     s.retired = dom->counters.retired;
+459:     memcpy((UBYTE *)stats + from, (const UBYTE *)&s + from, M68KENG_V1_SIZE_STATS - from);
+460:     return M68KENG_OK;
+461: }
+462: 
+463: static const struct M68KEngOps mj_ops =
+464: {
+465:     sizeof(struct M68KEngOps), M68KENG_ABI_MAJOR, M68KENG_ABI_MINOR,
+466:     M68KENG_CAP_BASE | M68KENG_CAP_FPU | M68KENG_CAP_FPU_EXC,
+467:     M68KJIT_BLOCK_INSNS, (CONST_STRPTR)hjb_engine_name,
+468:     mj_domain_create, mj_domain_destroy, mj_invalidate, mj_cpu_create, mj_cpu_destroy,
+469:     mj_get_reg, mj_set_reg, mj_run, mj_get_stats, M68KENG_FPU_PROFILE_68040,
+470:     mj_fpu_get_state, mj_fpu_set_state, mj_fpu_step
+471: };
+472: 
+473: const struct M68KEngOps *M68KJit_GetEngineTable(ULONG abi_major)
+474: {
+475:     return abi_major == M68KENG_ABI_MAJOR ? &mj_ops : NULL;
+476: }
+FILE workbench/libs/m68kjit/m68kjit_intern.h SHA256 f7c08a09203f25cb090b0552a88960a1fbaa946db7a2c8324937a9f7194509ff
+1: /*
+2:     Copyright (C) 2026, The AROS Development Team. All rights reserved.
+3: 
+4:     m68kjit engine: the private interface between the operations of
+5:     the interface (m68kjit_engine.c) and the translator (m68kjit_translate.c).
+6:     Nothing here is part of the interface with m68kemu.library.
+7: */
+8: 
+9: #ifndef M68KJIT_INTERN_H
+10: #define M68KJIT_INTERN_H
+11: 
+12: #include <stddef.h>
+13: #include <stdint.h>
+14: #include "m68kemu_engine.h"         /* the interface, in rom/m68kemu */
+15: 
+16: /* The translator's state of a domain (code memory, glue, blocks) and of a
+17:    CPU (registers, page flags); m68kjit_translate.c defines them. */
+18: struct HJBackend;
+19: struct HJCpu;
+20: 
+21: /* The inline access check works on 4 KiB pages of guest memory. */
+22: #define M68KJIT_PAGE_SHIFT      12
+23: #define M68KJIT_PAGE_READ_HOST  0x01u   /* a READ_HOST range touches the page */
+24: #define M68KJIT_PAGE_WRITE_HOST 0x02u   /* WRITE_HOST or translated code */
+25: 
+26: /* The translator's largest block, which the engine declares as
+27:    max_block_insns. */
+28: #define M68KJIT_BLOCK_INSNS 64
+29: 
+30: /* Cumulative counts, 64 bits, saturating; get_stats saturates them again
+31:    to the widths of struct M68KEngStats. */
+32: struct M68KJitCounters
+33: {
+34:     uint64_t blocks, insns, runs, invalidations, code_resets, retired;
+35: };
+36: 
+37: struct M68KEngDomain
+38: {
+39:     const struct M68KEngHost *host;
+40:     APTR host_domain;
+41:     struct M68KEngMap *map;
+42:     /* The map as last checked. base and size are those of domain_create
+43:        for the whole life of the domain. */
+44:     ULONG map_generation;
+45:     UBYTE *base;
+46:     ULONG size;
+47:     ULONG num_ranges;
+48:     struct M68KEngRange ranges[M68KENG_MAX_RANGES];
+49:     UBYTE *pages;                 /* M68KJIT_PAGE_* of each 4 KiB page */
+50:     ULONG npages;
+51:     uint32_t epoch;               /* last possible change to translated code */
+52: #ifdef M68KJIT_TEST_SEAMS
+53:     unsigned long comparisons;    /* saved intervals compared on stale hits */
+54: #endif
+55:     ULONG cpus;                   /* live CPU objects */
+56:     int busy;                     /* inside run() or fpu_step() */
+57:     int fpu_enabled;              /* the FPU profile: domain_create for BASE | FPU, or the host tests */
+58:     /* Set only by host tests: run() reports an enabled arithmetic FP
+59:        exception after its effects. Without it run() declines such an
+60:        instruction before any effect, as the prefetched step does. */
+61:     int fpu_traps;
+62:     /* M68KENG_CAP_FPU_EXC: an enabled exception of a move out is reported
+63:        after its store, in run() and in the step; one of a register
+64:        destination is held and reported at the next FP instruction. */
+65:     int fpu_exc;
+66:     struct M68KJitCounters counters;
+67:     struct HJBackend *code;
+68: };
+69: 
+70: /* Experimental MC68040 revision $41 internal state. */
+71: #define MJ_FPU_SHORT_FRAME 52
+72: #define MJ_FPU_BUSY_FRAME 100
+73: 
+74: struct MJFPUTrap;
+75: 
+76: struct M68KEngCPU
+77: {
+78:     struct M68KEngDomain *domain;
+79:     APTR host_cpu;
+80:     struct HJCpu *tr;
+81:     struct M68KEngFPUState fpu;
+82:     unsigned fpu_frame_size;
+83:     UWORD fpu_frame[MJ_FPU_BUSY_FRAME / 2];
+84:     /* Clear while the FPU is in its reset state: on a new CPU and after
+85:        FRESTORE of a null frame. Any other FP instruction, or a snapshot
+86:        import, sets it. FSAVE then writes an idle frame, not a null one. */
+87:     int fpu_live;
+88:     /* The vector of an enabled exception of a register destination, held
+89:        for the next FP instruction other than FSAVE and FRESTORE; 0 for
+90:        none. FSAVE, FRESTORE and a snapshot import clear it. */
+91:     unsigned fpu_pending;
+92: };
+93: 
+94: /* The reset image of the 68040 FPU: FP0 through FP7 quiet NaNs with all
+95:    significand bits set, FPCR, FPSR and FPIAR zero. A new CPU starts with
+96:    it and FRESTORE of a null frame returns to it. */
+97: static inline void mj_fpu_reset(struct M68KEngFPUState *fpu)
+98: {
+99:     for (unsigned i = 0; i < 8; i++)
+100:     {
+101:         fpu->fp_sign_exp[i] = 0x7FFF;
+102:         fpu->fp_significand[i] = UINT64_MAX;
+103:     }
+104:     fpu->fpcr = fpu->fpsr = fpu->fpiar = 0;
+105: }
+106: 
+107: #ifdef __cplusplus
+108: extern "C" {
+109: #endif
+110: 
+111: /* The engine's table for an ABI major, or NULL: what the library function
+112:    M68KJit_GetEngine (LVO -30) returns on AROS; host builds call it directly. */
+113: const struct M68KEngOps *M68KJit_GetEngineTable(ULONG abi_major);
+114: 
+115: /* m68kjit_engine.c */
+116: void *mj_alloc(size_t size);            /* zeroed; NULL on failure */
+117: void mj_free(void *p, size_t size);     /* NULL is ignored */
+118: void mj_count(uint64_t *counter, uint64_t n);
+119: /* Coprocessor ID 1, save and restore have no command word. */
+120: static inline int mj_fpu_frame(UWORD opcode)
+121: {
+122:     return (opcode & 0xFF80u) == 0xF300u;
+123: }
+124: 
+125: /* Coprocessor ID 1, general, conditional, save and restore classes. */
+126: static inline int mj_fpu_candidate(UWORD opcode)
+127: {
+128:     return (opcode & 0xFF00u) == 0xF200u || mj_fpu_frame(opcode);
+129: }
+130: 
+131: /* m68kjit_translate.c: the translator as the engine uses it */
+132: LONG mj_tr_fpu_step(struct M68KEngCPU *cpu, struct M68KEngFPUStep *step, struct MJFPUTrap *trap);
+133: /* fpu_step() of the interface, after its checks: the caller's step */
+134: LONG mj_tr_fpu_step_prefetched(struct M68KEngCPU *cpu, struct M68KEngFPUStep *step);
+135: int mj_tr_runs(void);
+136: #ifdef M68KJIT_TEST_SEAMS
+137: unsigned long m68kjit_test_slow_accesses(const struct M68KEngDomain *dom);
+138: const char *mj_tr_exec_memory_kind(void);       /* for a line of the host checks */
+139: int mj_tr_encoder_self_test(char *message, unsigned long size);
+140: #endif
+141: LONG mj_tr_domain_create(struct M68KEngDomain *dom);   /* M68KENG_OK, ERR_NOHOST, ERR_NOMEM */
+142: void mj_tr_domain_destroy(struct M68KEngDomain *dom);
+143: ULONG mj_tr_code_bytes(const struct M68KEngDomain *dom);
+144: LONG mj_tr_cpu_create(struct M68KEngCPU *cpu);          /* M68KENG_OK, ERR_NOMEM */
+145: void mj_tr_cpu_destroy(struct M68KEngCPU *cpu);
+146: ULONG mj_tr_get_reg(const struct M68KEngCPU *cpu, ULONG reg);
+147: LONG mj_tr_set_reg(struct M68KEngCPU *cpu, ULONG reg, ULONG value);
+148: void mj_tr_invalidate(struct M68KEngDomain *dom);
+149: /* After a new map generation is taken: drops every translation of the
+150:    domain, whatever its guest bytes. */
+151: void mj_tr_map_changed(struct M68KEngDomain *dom);
+152: /* Writes every version 1 member of exit but size_of, which the caller has
+153:    zeroed; the map and the pages are current. */
+154: void mj_tr_run(struct M68KEngCPU *cpu, ULONG budget, struct M68KEngExit *exit, int deliver);
+155: 
+156: #ifdef M68KJIT_TEST_SEAMS
+157: /* Host test build only: the n-th allocation from now (mj_alloc or the
+158:    executable memory) fails, 0 for none; live counts; a counter preset. */
+159: extern long m68kjit_test_fail_alloc_at;
+160: extern long m68kjit_test_allocs_live;
+161: extern long m68kjit_test_exec_live;
+162: int mj_test_fail_next(void);
+163: void m68kjit_test_preset_counters(struct M68KEngDomain *dom, uint64_t counts, uint64_t retired);
+164: static inline void m68kjit_test_enable_fpu(struct M68KEngDomain *dom)
+165: {
+166:     dom->fpu_enabled = 1;
+167:     dom->fpu_traps = 1;
+168: }
+169: #endif
+170: 
+171: #ifdef __cplusplus
+172: }
+173: #endif
+174: 
+175: #endif /* M68KJIT_INTERN_H */
+FILE workbench/libs/m68kjit/m68kjit_platform.h SHA256 7443d8fb9b3601603b8b43344aae7eb21f436ff4e837ceea42a8264b6ab9c156
+1: /*
+2:     Copyright (C) 2026, The AROS Development Team. All rights reserved.
+3: 
+4:     m68kjit engine: what the engine asks of the system it runs on.
+5:     m68kjit_platform.c answers for AROS and is built into the library. The host
+6:     checks in developer/debug/test/m68kjit_host have their own file.
+7: */
+8: 
+9: #ifndef M68KJIT_PLATFORM_H
+10: #define M68KJIT_PLATFORM_H
+11: 
+12: #include <stddef.h>
+13: #include <stdint.h>
+14: 
+15: /* 1 where code the translator writes can be run. A build for a host says
+16:    so itself. Without that this is AROS: hosted AROS has another contract
+17:    for executable memory, so only the standalone flavour runs code. */
+18: #ifndef M68KJIT_PLAT_RUNS
+19: #include <aros/config.h>
+20: #define M68KJIT_PLAT_RUNS (AROS_FLAVOUR == AROS_FLAVOUR_STANDALONE)
+21: #endif
+22: 
+23: void *m68kjit_plat_alloc(size_t size);             /* zeroed memory, or NULL */
+24: void  m68kjit_plat_free(void *p);
+25: 
+26: /* memory that code is written to and run from, or NULL */
+27: void *m68kjit_plat_code_alloc(size_t size);
+28: void  m68kjit_plat_code_free(void *code, size_t size);
+29: /* around every write into it. After write_end the len bytes at start are
+30:    what the processor executes. */
+31: void  m68kjit_plat_code_write_begin(void *code, size_t size);
+32: void  m68kjit_plat_code_write_end(void *code, size_t size, void *start, size_t len);
+33: #ifdef M68KJIT_TEST_SEAMS
+34: const char *m68kjit_plat_code_method(void);        /* how that memory is made, for a line of the checks */
+35: #endif
+36: 
+37: void  m68kjit_plat_dead_end(void);                 /* the engine found itself wrong; does not return */
+38: 
+39: #endif /* M68KJIT_PLATFORM_H */
+FILE arch/aarch64-native/exec/cachepredma.c SHA256 44925de45b2a258f777464adab7c750b7693471199e514c4d76e45d6550101a5
+1: /*
+2:     Copyright (C) 1995-2026, The AROS Development Team. All rights reserved.
+3: 
+4:     Desc: CachePreDMA() - Do what is necessary for DMA (AArch64).
+5: */
+6: 
+7: #define DEBUG 0
+8: 
+9: #include <aros/debug.h>
+10: #include <exec/types.h>
+11: #include <aros/libcall.h>
+12: #include <proto/kernel.h>
+13: 
+14: #include "exec_intern.h"
+15: 
+16: /* See rom/exec/cachepredma.c for documentation */
+17: 
+18: #include <proto/exec.h>
+19: 
+20: AROS_LH3(APTR, CachePreDMA,
+21:     AROS_LHA(APTR,    address, A0),
+22:     AROS_LHA(ULONG *, length,  A1),
+23:     AROS_LHA(ULONG,   flags,  D0),
+24:     struct ExecBase *, SysBase, 127, Exec)
+25: {
+26:     AROS_LIBFUNC_INIT
+27: 
+28:     void *addr = KrnVirtualToPhysical(address);
+29: 
+30:     D(bug("[exec] CachePreDMA(%08x, %d, %c) = %08x\n", address, *length, flags & DMA_ReadFromRAM ? 'R':'W', addr));
+31: 
+32:     /* At PreDMA stage only data caches need to be flushed */
+33:     CacheClearE(address, *length, CACRF_ClearD);
+34: 
+35:     return addr;
+36: 
+37:     AROS_LIBFUNC_EXIT
+38: } /* CachePreDMA() */
+FILE rom/exec/cachepredma.c SHA256 4007b2aab65fe4d3d88660913e988e81cb30c7ea98a817a09ac0a867b0b859f4
+1: /*
+2:     Copyright (C) 1995-2010, The AROS Development Team. All rights reserved.
+3: 
+4:     Desc: CachePreDMA() - Do what is necessary for DMA.
+5: */
+6: 
+7: #define DEBUG 0
+8: 
+9: #include <aros/debug.h>
+10: #include <exec/types.h>
+11: #include <aros/libcall.h>
+12: 
+13: /*****************************************************************************
+14: 
+15:     NAME */
+16: #include <proto/exec.h>
+17: 
+18:         AROS_NTLH3(APTR, CachePreDMA,
+19: 
+20: /*  SYNOPSIS */
+21:         AROS_LHA(APTR,    address, A0),
+22:         AROS_LHA(ULONG *, length,  A1),
+23:         AROS_LHA(ULONG,   flags,  D0),
+24: 
+25: /*  LOCATION */
+26:         struct ExecBase *, SysBase, 127, Exec)
+27: 
+28: /*  FUNCTION
+29:         Do everything necessary to make CPU caches aware that a DMA
+30:         will happen. Virtual memory systems will make it possible
+31:         that your memory is not at one block and not at the address
+32:         you thought. This function gives you all the information
+33:         you need to split the DMA request up and to convert virtual
+34:         to physical addresses.
+35: 
+36:     INPUTS
+37:         address - Virtual address of memory affected by the DMA
+38:         *length - Number of bytes affected
+39:         flags   - DMA_Continue    - This is a call to continue a
+40:                                     request that was broken up.
+41:                   DMA_ReadFromRAM - Indicate that the DMA goes from
+42:                                     RAM to the device. Set this bit
+43:                                     in both calls.
+44: 
+45:     RESULT
+46:         The physical address in memory.
+47:         *length contains the number of contiguous bytes in physical
+48:         memory. On ESP32-P4, *length is the contiguous prefix actually
+49:         prepared for DMA. A return of NULL and a length of zero means that
+50:         no transfer can start at this address.
+51: 
+52:     NOTES
+53:         DMA must follow a call to CachePreDMA() and must be followed
+54:         by a call to CachePostDMA().
+55: 
+56:         On ESP32-P4, transfers that write to RAM require exclusive
+57:         ownership of whole cache lines: 64-byte alignment and granularity
+58:         in SRAM, and 128-byte alignment and granularity in PSRAM. Keep the
+59:         CPU off those lines until CachePostDMA() has finished. Use only
+60:         the returned length, including on DMA_Continue. If no bytes can
+61:         be prepared, stop the transfer or use a suitably aligned buffer.
+62:         Pass the full prepared extent to CachePostDMA(), even if the device
+63:         wrote fewer bytes.
+64: 
+65:     EXAMPLE
+66: 
+67:     BUGS
+68: 
+69:     SEE ALSO
+70:         CachePostDMA()
+71: 
+72:     INTERNALS
+73:         This function should be replaced by a function in $(KERNEL).
+74: 
+75: ******************************************************************************/
+76: {
+77:     AROS_LIBFUNC_INIT
+78: 
+79:     /*
+80:      * Due to the strong cache coherency of x86 systems this function
+81:      * is actually not needed. CPU snoops the address lines and
+82:      * invalidate all cache which is out-of-date. It is valid for both
+83:      * D and I caches). Even a BM-DMA transfer are perfectly safe here.
+84:      */
+85:     return address;
+86: 
+87:     AROS_LIBFUNC_EXIT
+88: } /* CachePreDMA() */

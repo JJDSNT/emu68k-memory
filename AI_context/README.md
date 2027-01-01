@@ -1,5 +1,24 @@
 # Research handoff
 
+2027-01-01 A2 resumed by owner for native elasticity prerequisites; latest
+[report](../results/A2/2027-01-01-native-elastic-primitives/RESULTS.md) and
+[alternative matrix](../results/A2/2027-01-01-native-elastic-primitives/DESIGN-COMPARISON.md).
+Existing native environments inventoried first; no OS/toolchain build. Only
+original C probes and missing PC m68kjit module compiled within a new explicit
+600s phase; old clocks/evidence untouched. Four native boots/target completed,
+140alias/unmap/free/reback cycles each, including35forced distinct-physical-page
+replacements with an old-page reuse witness.12KiB backing blocks returned to
+Exec/reused; first8KiB page-table cost retained,0additional cycle drift.
+MEMF_VIRTUAL is not unbacked reservation; generic vtop returns alias VA rather
+than donor. Native JIT23checks x4boots pass each target (PC actual high span).
+Configured VA widths48/39bits; no actual4GiB sparse window or full m68kemu
+elastic integration. Key gaps: global VA ownership, alias-aware native/DMA
+translation, capacity/endpoint and provider/lifetime integration. Alternatives
+include smaller initial arenas and segmented/hybrid views; no winner selected.
+Four-boot and compile budgets are consumed/expired; no more experiments in this
+bounded phase. Publish final evidence/remote receipt and stop before R2 for
+owner evaluation. The earlier handoffs below remain historical scope.
+
 2027-01-01 native A2: actual standalone x86_64 and AArch64 probes executed;
 see [results index](../results/README.md). PC kernel/BSP/base/FS/shell are pinned
 d96306948f; mixed experimental FAT libraries explicitly limited. PC ordinary
