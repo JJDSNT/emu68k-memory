@@ -128,6 +128,9 @@ PC smpmmap separately tests two concurrent CPUs. This extension does not qualify
 arbitrary concurrent AArch64 table edits, hardware timing, actual host residency,
 fault-driven commitment, OOM rollback across large mappings or all native drivers.
 Ticks in analysis are descriptive TCG observations, not a winner-selection benchmark.
+The map_us field sums the two initial4KiB association calls; unmap_us and
+reback_us each time one call. Identity prewarm/restoration and marker scans are
+outside those fields. These are elapsed call observations, not compiler CPU time.
 
 Inventory avoided an OS/toolchain rebuild. C fixtures reused both SDKs; the
 previously absent PC JIT needed only its original module target (about59s wall
