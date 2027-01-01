@@ -16,8 +16,9 @@ elastic integration. Key gaps: global VA ownership, alias-aware native/DMA
 translation, capacity/endpoint and provider/lifetime integration. Alternatives
 include smaller initial arenas and segmented/hybrid views; no winner selected.
 Four-boot and compile budgets are consumed/expired; no more experiments in this
-bounded phase. Publish final evidence/remote receipt and stop before R2 for
-owner evaluation. The earlier handoffs below remain historical scope.
+bounded phase. Results/matrix/checksums are published at248a863; the verified
+publication receipt is57df287. Both native workspaces are registered closed,
+no VM remains. Next step is owner evaluation, with R2 still unauthorized. The earlier handoffs below remain historical scope.
 
 2027-01-01 native A2: actual standalone x86_64 and AArch64 probes executed;
 see [results index](../results/README.md). PC kernel/BSP/base/FS/shell are pinned
