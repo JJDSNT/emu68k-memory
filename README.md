@@ -31,7 +31,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The current work order is [A2 — native memory capabilities and placement qualification](docs/agent-execution-plan-a2.md), informed by independent review of [A1](docs/agent-execution-plan.md). Its primary question is whether stable virtual addresses can coexist with incremental, natively accounted backing. A2 is planned, not yet executed. See [results](results/README.md) for measured A1 outcomes and subsequent evidence; follow [AGENTS.md](AGENTS.md). Owner review is required before any R2 elastic-memory implementation.
+The current work order is [A2 — native memory capabilities and placement qualification](docs/agent-execution-plan-a2.md), informed by independent review of [A1](docs/agent-execution-plan.md). Its primary question is whether stable virtual addresses can coexist with incremental, natively accounted backing. A2 hosted partial experiments are published; the [native-reference amendment](docs/a2-native-reference-amendment.md) prioritizes standalone x86_64 and AArch64 for architectural qualification. Hosted remains complementary. Native runtime qualification is pending. See [results](results/README.md) for measured A1 outcomes and subsequent evidence; follow [AGENTS.md](AGENTS.md). Owner review is required before any R2 elastic-memory implementation.
 
 ## Documents
 
@@ -40,6 +40,7 @@ The current work order is [A2 — native memory capabilities and placement quali
 - [R0.5 guest address-space independence](docs/r0-address-space-independence.md)
 - [Research hypotheses and alternative designs](docs/research-hypotheses.md)
 - [Host memory capabilities and integration](docs/host-memory-capabilities.md)
+- [A2 native-reference amendment and native MMU audit](docs/a2-native-reference-amendment.md)
 - [Evaluation plan and acceptance principles](docs/evaluation-criteria.md)
 - [Research operating rules](AGENTS.md)
 
