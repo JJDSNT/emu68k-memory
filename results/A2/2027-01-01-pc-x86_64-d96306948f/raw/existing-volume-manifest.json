@@ -1,0 +1,16 @@
+{
+  "utc": "2027-01-01T22:29:27.091507+00:00",
+  "source": "$HOME/aros-crt/.work/pc/disk-k0.img",
+  "source_sha256": "2c2b3d8352c3b48410f671229d043e0f3eeea5958478d9772b316de67ea9eb1a",
+  "source_bytes": 209715200,
+  "prepared_owned_path": "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/references/pc-k0-prepared.img",
+  "prepared_sha256": "2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596",
+  "startup_sha256": "78e0135c3e70547ae0209dbdfbb7449e4053f6d5d25a6887dc2fd415cdf99d57",
+  "status": "existing experimental native FAT volume; not a qualified central reference; original unchanged",
+  "kernel_rule": "Keep own d96306948f native kernel/BSP/base/FS/shell inputs; only the data volume is reused",
+  "programs": {
+    "A2PowerOff": "65f9aa879f51d1c25663c693a701681ca1e5c11e8af1bacc60fe6f672c12dd97",
+    "A2Native": "1da878ee382c6d8e76f72f7d95cce2a8ee2ba0327f317a5130493ac3a3c72b9d",
+    "smpmmap": "a1245d5e80625494a4eff3012704980c1f5652fe36355248cf85afc4113359ac"
+  }
+}

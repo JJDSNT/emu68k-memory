@@ -52,3 +52,22 @@ The native Exec/MMU/allocator code is unchanged. No USB/network peripheral is
 needed for the owned CD volume, serial evidence and memory probes. Qualify only
 this explicit minimal configuration; USB and the complete default image remain
 unqualified. This target selection is not a fix or inference about mapping APIs.
+
+## Existing-volume refinement, before boot two
+
+Boot one timed out at300s with no serial/probe markers; preserve raw038 and
+classify environment BLOCKED, not a memory verdict. Existing experimental
+native images were subsequently located; see EXISTING-IMAGES.md. Replace the
+owned ISO with a qcow2 overlay on one owned read-only prepared FAT snapshot.
+Keep our pinned native kernel modules. Use the locally supported
+pc-i440fx-8.2,max-ram-below-4g=256M machine and known native recipe
+`vesa=640x480x8 ATA=32bit nomonitors debug=serial`, with the same2vCPUs,
+768MiB, TCG and300s bound. This changes the boot fixture before measurements;
+it is not a paired performance comparison.
+
+The prepared startup runs the5-cycle ordinary allocation pilot, then30cycles
+only if the pilot returns success, then the unchanged upstream smpmmap test.
+No native timing noninferiority claim is made from these within-boot cycles.
+All original images remain untouched. The five-boot ceiling and expired
+one-hour compilation budget remain in force; no further build is authorized by
+this refinement. Native C++ linkage failed and remains unqualified.
