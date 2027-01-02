@@ -2,7 +2,7 @@
 
 An independent research project on memory efficiency and integration between the native AROS environment and emulated Amiga 68k applications.
 
-**Status as of 2 January 2027.** The owner accepted the A2 experimental extension. Standalone AROS in QEMU/TCG demonstrated stable virtual offsets across backing replacement and return of backing to Exec on x86_64 and AArch64. Independent virtual reservation remains the open system contract. The architectural proposal is ready for owner review. [A2 results](results/A2/2027-01-01-native-elastic-primitives/RESULTS.md) · [Native virtual reservation proposal](docs/native-virtual-memory-proposal.md)
+**Status as of 2 January 2027.** A3 demonstrated independent virtual reservation and elastic backing in a private PC SMP kernel fixture. The results are ready for owner review. The accepted A2 evidence from standalone x86_64 and AArch64 remains the baseline. [A3 results](results/A3/2027-01-02-native-x86_64/RESULTS.md) · [A2 results](results/A2/2027-01-01-native-elastic-primitives/RESULTS.md)
 
 ## Motivation
 
@@ -31,7 +31,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The owner approved the architectural direction and authorized A3 on native x86_64. A3 tests virtual reservation, accounted TLSF backing, growth and contraction without moving live addresses, and infrastructure costs. The revised design keeps Chip RAM dense and adds independent Fast RAM extents when adjacent addresses are occupied. [Roadmap](docs/roadmap.md) · [A3 plan](results/A3/2027-01-02-native-x86_64/PLAN.md) · [Revised design](docs/dynamic-guest-address-space.md)
+The bounded A3 experiment on native x86_64 demonstrated reservation without equivalent physical backing, accounted TLSF backing, in-place growth and trim, and a separate extent when adjacent addresses were occupied. Functional results are ready for owner evaluation. Performance, concurrency, and resource costs are qualified only to the scope described in the report. [Roadmap](docs/roadmap.md) · [A3 results](results/A3/2027-01-02-native-x86_64/RESULTS.md) · [Revised design](docs/dynamic-guest-address-space.md)
 
 A1 and A2 remain the evidence base. Standalone x86_64 and AArch64 are the architectural reference, with hosted results providing complementary evidence. Follow the research operating rules. Kernel implementation, R2 and upstream PRs require separate owner authorization. [Evidence index](results/README.md) · [A2 work order](docs/agent-execution-plan-a2.md) · [Native-reference amendment](docs/a2-native-reference-amendment.md) · [AGENTS.md](AGENTS.md)
 

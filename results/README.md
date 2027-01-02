@@ -1,5 +1,10 @@
 # Research campaign results
 
+[A3 native x86_64 results](A3/2027-01-02-native-x86_64/RESULTS.md) cover virtual
+reservation, accounted TLSF backing, in-place growth and trim, and a separate
+extent after an adjacency collision. Functional gates passed in the bounded
+fixture. Performance and concurrency qualification remain partial.
+
 This is the evidence index. A plan is not a runtime result. Keep completed, partial, inconclusive, failed and blocked campaigns visible.
 
 Latest A2 continuation: [native elastic-memory prerequisite results](A2/2027-01-01-native-elastic-primitives/RESULTS.md) and [alternative matrix](A2/2027-01-01-native-elastic-primitives/DESIGN-COMPARISON.md). The [earlier review handoff](A2/REVIEW.md) is preserved.

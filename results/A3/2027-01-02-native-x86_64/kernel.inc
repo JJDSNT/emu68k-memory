@@ -19,7 +19,7 @@ static int a3_execute(struct A3Request *req, struct KernelBase *KernelBase)
 {
     if (!arena_ready) {
         if (!__KernBootPrivate->MMU.mmu_PML4 ||
-            __KernBootPrivate->MMU.mmu_PML4[A3_SLOT].p)
+            ((struct PML4E *)__KernBootPrivate->MMU.mmu_PML4)[A3_SLOT].p)
             return A3_COLLISION;
         arena_ready = 1;
     }

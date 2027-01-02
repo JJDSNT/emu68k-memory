@@ -1,0 +1,18 @@
+COMMAND ["bash", "$HOME/aros-sdk/tools/disk-check.sh", "$HOME/emu68k-memory/.work/a2-native-x86_64-codex", "10"]
+COMMAND ["$HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc", "--sysroot=$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer", "-O2", "-mcmodel=large", "-static", "-m64", "-mno-red-zone", "-mno-ms-bitfields", "$HOME/emu68k-memory/results/A3/2027-01-02-native-x86_64/probe.c", "-o", "$HOME/emu68k-memory/.work/a2-native-x86_64-codex/a3/A3Probe"]
+$HOME/emu68k-memory/results/A3/2027-01-02-native-x86_64/probe.c:13:13: error: static declaration of 'KernelBase' follows non-static declaration
+   13 | static APTR KernelBase;
+      |             ^~~~~~~~~~
+In file included from $HOME/emu68k-memory/results/A3/2027-01-02-native-x86_64/probe.c:8:
+$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/kernel.h:20:17: note: previous declaration of 'KernelBase' was here
+   20 |     extern APTR KernelBase;
+      |                 ^~~~~~~~~~
+Traceback (most recent call last):
+  File "$HOME/emu68k-memory/results/A3/2027-01-02-native-x86_64/run.py", line 36, in <module>
+    call(work/'toolchain/x86_64-aros-gcc','--sysroot='+str(sdk),'-O2','-mcmodel=large',
+  File "$HOME/emu68k-memory/results/A3/2027-01-02-native-x86_64/run.py", line 25, in call
+    return subprocess.run(['rtk','proxy',*args],check=True,**kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['rtk', 'proxy', '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/toolchain/x86_64-aros-gcc', '--sysroot=$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer', '-O2', '-mcmodel=large', '-static', '-m64', '-mno-red-zone', '-mno-ms-bitfields', '$HOME/emu68k-memory/results/A3/2027-01-02-native-x86_64/probe.c', '-o', '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/a3/A3Probe']' returned non-zero exit status 1.

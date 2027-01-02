@@ -1,0 +1,447 @@
+make: Entering directory '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build'
+[MMAKE] Read vars...
+
+[MMAKE] Scanning dirs...
+..........................................................................................................................................................................
+
+[MMAKE] Scanning makefiles...
+..........................................................................................................................................................................
+[MMAKE] Collecting targets...
+[MMAKE] Making acpica-fetch in arch/all-native/acpica
+Fetching   acpica-unix-20260930 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/acpica-unix-20260930.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/acpica/acpica-unix-20260930-aros.diff...
+[MMAKE] Making compiler-boost-fetch in compiler/boost
+Fetching   boost_1_92_0 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/boost_1_92_0.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/boost/boost_1_92_0-aros.diff...
+[MMAKE] Making compiler-boost-geninc-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/gen/include/boost'
+[MMAKE] Making compiler-boost-includes-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/AROS/Developer/include/boost'
+[MMAKE] Making external-bzip2-fetch in external/bz2
+Fetching   bzip2-1.0.8 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/bzip2-1.0.8.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/bzip2/bzip2-1.0.8-aros.diff...
+[MMAKE] Making external-openurl-includes in external/openurl/developer
+Copying    directory 'external/openurl/developer/C/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-codesets-fetch in workbench/libs/codesets
+Fetching   6.22 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/codesets/6.22.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/codesets/6.22-aros.diff...
+[MMAKE] Making workbench-libs-codesets-includes in workbench/libs/codesets
+Copying    directory 'bin/pc-x86_64-smp/Ports/codesets/libcodesets-6.22/developer/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making jpeg-fetch in workbench/libs/jpeg
+Fetching   jpegsrc.v9f ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/jpegsrc.v9f.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/jpeg/jpegsrc.v9f-aros.diff...
+[MMAKE] Making mbedtls-fetch in workbench/libs/mbedtls
+Fetching   mbedtls-3.6.7 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mbedtls-3.6.7.tar.bz2...
+[MMAKE] Making workbench-libs-zstd-fetch in workbench/libs/zstd
+Fetching   zstd-1.6.0 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zstd-1.6.0.tar.gz...
+[MMAKE] Making workbench-libs-expat-fetch in workbench/libs/expat
+Fetching   expat-2.10.0 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/expat-2.10.0.tar.bz2...
+[MMAKE] Making freetype2-fetch in workbench/libs/freetype2
+Fetching   freetype-2.15.0 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/freetype-2.15.0.tar.xz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/freetype2/freetype-2.15.0-aros.diff...
+[MMAKE] Making workbench-libs-glu-fetch in workbench/libs/glu
+Fetching   glu-9.0.3 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/glu-9.0.3.tar.xz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/glu/glu-9.0.3-aros.diff...
+[MMAKE] Making libssh-fetch in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making libssh-genversion in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making workbench-libs-libssh-includes-copy in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making xz-fetch in workbench/libs/lzma
+Fetching   xz-5.8.4 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/xz-5.8.4.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/xz/xz-5.8.4-aros.diff...
+[MMAKE] Making mesa3d-fetch in workbench/libs/mesa
+Fetching   mesa-26.3.0 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mesa-26.3.0.tar.xz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/mesa/mesa-26.3.0-aros.diff...
+[MMAKE] Making workbench-libs-utf8proc-fetch in workbench/libs/utf8proc
+Fetching   v2.12.0 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/utf8proc/v2.12.0.tar.gz...
+[MMAKE] Making libpng-fetch in workbench/libs/png
+Fetching   libpng-1.6.59 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libpng-1.6.59.tar.gz...
+[MMAKE] Making libtiff-fetch in workbench/libs/tiff
+Fetching   tiff-4.7.2 ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/tiff-4.7.2.tar.xz...
+[MMAKE] Making zlib-fetch in workbench/libs/z
+Fetching   zlib ...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zlib.tar.gz...
+Trying     $HOME/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/zlib/zlib-aros.diff...
+[MMAKE] Making kernel-unixio-fd in arch/all-unix/hidd/unixio
+Generating AROS/Developer/SDK/fd/unixio_lib.fd
+[MMAKE] Making kernel-hidd-bus-fd in rom/hidds/base/bus
+Generating AROS/Developer/SDK/fd/bus_lib.fd
+[MMAKE] Making kernel-hidd-storage-fd in rom/hidds/base/storage
+Generating AROS/Developer/SDK/fd/storage_lib.fd
+[MMAKE] Making kernel-hidd-fd in rom/hidds/hidd
+Generating AROS/Developer/SDK/fd/hiddclass_lib.fd
+[MMAKE] Making kernel-hidd-gfx-fd in rom/hidds/gfx
+Generating AROS/Developer/SDK/fd/gfx_lib.fd
+[MMAKE] Making kernel-hidd-input-fd in rom/hidds/input
+Generating AROS/Developer/SDK/fd/inputclass_lib.fd
+[MMAKE] Making kernel-hidd-kbd-fd in rom/hidds/kbd
+Generating AROS/Developer/SDK/fd/keyboard_lib.fd
+[MMAKE] Making kernel-hidd-mouse-fd in rom/hidds/mouse
+Generating AROS/Developer/SDK/fd/mouse_lib.fd
+[MMAKE] Making kernel-hidd-pci-fd in rom/hidds/pci
+Generating AROS/Developer/SDK/fd/pci_lib.fd
+[MMAKE] Making kernel-bestcomm-chrp-ppc-efika-fd in arch/ppc-chrp/efika/bestcomm
+Generating AROS/Developer/SDK/fd/bestcomm_lib.fd
+[MMAKE] Making workbench-datatypes-jpeg-fd in workbench/classes/datatypes/jpeg
+Generating AROS/Developer/SDK/fd/jpeg_lib.fd
+[MMAKE] Making kernel-kernel-pc-x86_64 in arch/x86_64-pc/kernel
+Makedepend  arch/x86_64-pc/kernel/mapglobal.c ...
+Compiling  arch/x86_64-pc/kernel/mapglobal.c 
+Compiling  arch/x86_64-pc/kernel/setprotection.c 
+[MMAKE] Making kernel-kernel-pc in arch/all-pc/kernel
+Compiling  arch/all-pc/kernel/apic.c 
+Compiling  arch/all-pc/kernel/apic_ia32.c 
+Compiling  arch/all-pc/kernel/apic_msi.c 
+Compiling  arch/all-pc/kernel/apic_heartbeat.c 
+Compiling  arch/all-pc/kernel/apic_error.c 
+Compiling  arch/all-pc/kernel/cpu_freq.c 
+Compiling  arch/all-pc/kernel/acpi.c 
+Compiling  arch/all-pc/kernel/acpi_pm.c 
+Compiling  arch/all-pc/kernel/acpi_apic.c 
+Compiling  arch/all-pc/kernel/acpi_ioapic.c 
+Compiling  arch/all-pc/kernel/acpi_set.c 
+Compiling  arch/all-pc/kernel/smp.c 
+Compiling  arch/all-pc/kernel/syscall.c 
+Compiling  arch/all-pc/kernel/cpu_intr.c 
+Compiling  arch/all-pc/kernel/cpu_traps.c 
+Compiling  arch/all-pc/kernel/pic_i8259a.c 
+Compiling  arch/all-pc/kernel/ictl.c 
+Compiling  arch/all-pc/kernel/smp_exec.c 
+Compiling  arch/all-pc/kernel/kernel_mmap.c 
+Compiling  arch/all-pc/kernel/kernel_scheduler.c 
+Compiling  arch/all-pc/kernel/kernel_timer.c 
+Compiling  arch/all-pc/kernel/_displayalert.c 
+Compiling  arch/all-pc/kernel/_bug.c 
+Compiling  arch/all-pc/kernel/platform_post.c 
+Compiling  arch/all-pc/kernel/kernel_ipi.c 
+Compiling  arch/all-pc/kernel/bug.c 
+Compiling  arch/all-pc/kernel/maygetchar.c 
+Compiling  arch/all-pc/kernel/allocirq.c 
+Compiling  arch/all-pc/kernel/addirqhandler.c 
+Compiling  arch/all-pc/kernel/remirqhandler.c 
+Compiling  arch/all-pc/kernel/getirq.c 
+Compiling  arch/all-pc/kernel/modifyirq.c 
+Compiling  arch/all-pc/kernel/exitinterrupt.c 
+Compiling  arch/all-pc/kernel/displayalert.c 
+Compiling  arch/all-pc/kernel/fmtalertinfo.c 
+Compiling  arch/all-pc/kernel/getcpucount.c 
+Compiling  arch/all-pc/kernel/getcpunumber.c 
+Compiling  arch/all-pc/kernel/alloccpumask.c 
+Compiling  arch/all-pc/kernel/clearcpumask.c 
+Compiling  arch/all-pc/kernel/freecpumask.c 
+Compiling  arch/all-pc/kernel/getcpumask.c 
+Compiling  arch/all-pc/kernel/cpuinmask.c 
+Compiling  arch/all-pc/kernel/schedulecpu.c 
+Compiling  arch/all-pc/kernel/getsystemattr.c 
+Compiling  arch/all-pc/kernel/getcpuattr.c 
+Compiling  arch/all-pc/kernel/timestamp.c 
+Compiling  arch/all-pc/kernel/obtaininput.c 
+[MMAKE] Making kernel-kernel-x86_64 in arch/x86_64-all/kernel
+Compiling  arch/x86_64-all/kernel/cpu_init.c 
+Compiling  arch/x86_64-all/kernel/createcontext.c 
+Compiling  arch/x86_64-all/kernel/backtracefromframe.c 
+[MMAKE] Making kernel-kernel-kobj in rom/kernel
+Generating resource support files for kernel module
+Makedepend  rom/kernel/printbacktrace.c ...
+Makedepend  rom/kernel/unregistersymresolver.c ...
+Makedepend  rom/kernel/registersymresolver.c ...
+Makedepend  rom/kernel/registerclocksource.c ...
+Makedepend  rom/kernel/prepareexecbase.c ...
+Makedepend  rom/kernel/allockernelbase.c ...
+Makedepend  rom/kernel/statmemory.c ...
+Makedepend  rom/kernel/initmemory.c ...
+Makedepend  rom/kernel/formatstr.c ...
+Makedepend  rom/kernel/freepages.c ...
+Makedepend  rom/kernel/allocpages.c ...
+Makedepend  rom/kernel/putchar.c ...
+Makedepend  rom/kernel/releaseinput.c ...
+Makedepend  rom/kernel/virtualtophysical.c ...
+Makedepend  rom/kernel/switch.c ...
+Makedepend  rom/kernel/setscheduler.c ...
+Makedepend  rom/kernel/getscheduler.c ...
+Makedepend  rom/kernel/schedule.c ...
+Makedepend  rom/kernel/remexceptionhandler.c ...
+Makedepend  rom/kernel/getbootinfo.c ...
+Makedepend  rom/kernel/dispatch.c ...
+Makedepend  rom/kernel/deletecontext.c ...
+Makedepend  rom/kernel/cause.c ...
+Makedepend  rom/kernel/modifyirqhandler.c ...
+Makedepend  rom/kernel/freeirq.c ...
+Makedepend  rom/kernel/addexceptionhandler.c ...
+Makedepend  rom/kernel/spinunlock.c ...
+Makedepend  rom/kernel/spinlock.c ...
+Makedepend  rom/kernel/spintrylock.c ...
+Makedepend  rom/kernel/spinislocked.c ...
+Makedepend  rom/kernel/spininit.c ...
+Makedepend  rom/kernel/mm_linear.c ...
+Makedepend  rom/kernel/kernel_mm.c ...
+Makedepend  rom/kernel/tlsf.c ...
+Makedepend  rom/kernel/kernel_ipicall.c ...
+Makedepend  rom/kernel/kernel_globals.c ...
+Makedepend  rom/kernel/kernel_romtags.c ...
+Makedepend  rom/kernel/kernel_memory.c ...
+Makedepend  rom/kernel/kernel_interruptcontroller.c ...
+Makedepend  rom/kernel/kernel_intr.c ...
+Makedepend  rom/kernel/kernel_panic.c ...
+Makedepend  rom/kernel/kernel_init.c ...
+Makedepend  bin/pc-x86_64-smp/gen/rom/kernel/kernel/kernel_end.c ...
+Makedepend  bin/pc-x86_64-smp/gen/rom/kernel/kernel/kernel_start.c ...
+Compiling  bin/pc-x86_64-smp/gen/rom/kernel/kernel/kernel_start.c 
+Compiling  rom/kernel/kernel_init.c 
+Compiling  rom/kernel/kernel_panic.c 
+Compiling  rom/kernel/kernel_intr.c 
+Compiling  rom/kernel/kernel_interruptcontroller.c 
+Compiling  rom/kernel/kernel_memory.c 
+Compiling  rom/kernel/kernel_romtags.c 
+Compiling  rom/kernel/kernel_globals.c 
+Compiling  rom/kernel/kernel_ipicall.c 
+Compiling  rom/kernel/tlsf.c 
+Compiling  rom/kernel/kernel_mm.c 
+Compiling  rom/kernel/mm_linear.c 
+Compiling  rom/kernel/spininit.c 
+Compiling  rom/kernel/spinislocked.c 
+Compiling  rom/kernel/spintrylock.c 
+Compiling  rom/kernel/spinlock.c 
+Compiling  rom/kernel/spinunlock.c 
+Compiling  rom/kernel/addexceptionhandler.c 
+Compiling  rom/kernel/freeirq.c 
+Compiling  rom/kernel/modifyirqhandler.c 
+Compiling  rom/kernel/cause.c 
+Compiling  rom/kernel/deletecontext.c 
+Compiling  rom/kernel/dispatch.c 
+Compiling  rom/kernel/getbootinfo.c 
+Compiling  rom/kernel/remexceptionhandler.c 
+Compiling  rom/kernel/schedule.c 
+Compiling  rom/kernel/getscheduler.c 
+Compiling  rom/kernel/setscheduler.c 
+Compiling  rom/kernel/switch.c 
+Compiling  rom/kernel/virtualtophysical.c 
+Compiling  rom/kernel/releaseinput.c 
+Compiling  rom/kernel/putchar.c 
+Compiling  rom/kernel/allocpages.c 
+Compiling  rom/kernel/freepages.c 
+Compiling  rom/kernel/formatstr.c 
+Compiling  rom/kernel/initmemory.c 
+Compiling  rom/kernel/statmemory.c 
+Compiling  rom/kernel/allockernelbase.c 
+Compiling  rom/kernel/prepareexecbase.c 
+Compiling  rom/kernel/registerclocksource.c 
+Compiling  rom/kernel/registersymresolver.c 
+Compiling  rom/kernel/unregistersymresolver.c 
+Compiling  rom/kernel/printbacktrace.c 
+Compiling  bin/pc-x86_64-smp/gen/rom/kernel/kernel/kernel_end.c 
+Linking    gen/kobjs/kernel_resource.o
+[MMAKE] Making kernel-exec-pc in arch/all-pc/exec
+Compiling  arch/all-pc/exec/platform_init.c 
+Compiling  arch/all-pc/exec/powerstate_handlers.c 
+Compiling  arch/all-pc/exec/exec_idle.c 
+Compiling  arch/all-pc/exec/intserver_vblank.c 
+Compiling  arch/all-pc/exec/exec_vlog.c 
+Compiling  arch/all-pc/exec/stackprobe.c 
+[MMAKE] Making kernel-exec-x86_64 in arch/x86_64-all/exec
+Compiling  arch/x86_64-all/exec/alert_cpu.c 
+Compiling  arch/x86_64-all/exec/preparecontext.c 
+[MMAKE] Making kernel-exec-kobj in rom/exec
+Compiling  bin/pc-x86_64-smp/gen/rom/exec/exec/exec_start.c 
+Compiling  rom/exec/exec_init.c 
+Compiling  rom/exec/prepareexecbase.c 
+Compiling  rom/exec/adddevice.c 
+Compiling  rom/exec/addintserver.c 
+Compiling  rom/exec/addlibrary.c 
+Compiling  rom/exec/addmemhandler.c 
+Compiling  rom/exec/addmemlist.c 
+Compiling  rom/exec/addport.c 
+Compiling  rom/exec/addresource.c 
+Compiling  rom/exec/addsemaphore.c 
+Compiling  rom/exec/addtask.c 
+Compiling  rom/exec/alert.c 
+Compiling  rom/exec/alertstrings.c 
+Compiling  rom/exec/allocabs.c 
+Compiling  rom/exec/allocate.c 
+Compiling  rom/exec/allocentry.c 
+Compiling  rom/exec/allocmem.c 
+Compiling  rom/exec/allocpooled.c 
+Compiling  rom/exec/allocsignal.c 
+Compiling  rom/exec/alloctrap.c 
+Compiling  rom/exec/allocvec.c 
+Compiling  rom/exec/attemptsemaphore.c 
+Compiling  rom/exec/attemptsemaphoreshared.c 
+Compiling  rom/exec/availmem.c 
+Compiling  rom/exec/cause.c 
+Compiling  rom/exec/childfree.c 
+Compiling  rom/exec/childorphan.c 
+Compiling  rom/exec/childstatus.c 
+Compiling  rom/exec/childwait.c 
+Compiling  rom/exec/coldreboot.c 
+Compiling  rom/exec/createiorequest.c 
+Compiling  rom/exec/createmsgport.c 
+Compiling  rom/exec/createpool.c 
+Compiling  rom/exec/deallocate.c 
+Compiling  rom/exec/debug.c 
+Compiling  rom/exec/deleteiorequest.c 
+Compiling  rom/exec/deletepool.c 
+Compiling  rom/exec/disable.c 
+Compiling  rom/exec/dispatch.c 
+Compiling  rom/exec/enable.c 
+Compiling  rom/exec/exception.c 
+Compiling  rom/exec/exitintr.c 
+Compiling  rom/exec/findname.c 
+Compiling  rom/exec/findport.c 
+Compiling  rom/exec/findresident.c 
+Compiling  rom/exec/findsemaphore.c 
+Compiling  rom/exec/findtask.c 
+Compiling  rom/exec/findtaskbypid.c 
+Compiling  rom/exec/forbid.c 
+Compiling  rom/exec/freeentry.c 
+Compiling  rom/exec/freemem.c 
+Compiling  rom/exec/freepooled.c 
+Compiling  rom/exec/freesignal.c 
+Compiling  rom/exec/freetrap.c 
+Compiling  rom/exec/freevec.c 
+Compiling  rom/exec/getmsg.c 
+Compiling  rom/exec/initcode.c 
+Compiling  rom/exec/initresident.c 
+Compiling  rom/exec/initsemaphore.c 
+Compiling  rom/exec/initstruct.c 
+Compiling  rom/exec/obtainquickvector.c 
+Compiling  rom/exec/obtainsemaphore.c 
+Compiling  rom/exec/obtainsemaphorelist.c 
+Compiling  rom/exec/obtainsemaphoreshared.c 
+Compiling  rom/exec/oldopenlibrary.c 
+Compiling  rom/exec/opendevice.c 
+Compiling  rom/exec/openlibrary.c 
+Compiling  rom/exec/openresource.c 
+Compiling  rom/exec/permit.c 
+Compiling  rom/exec/procure.c 
+Compiling  rom/exec/putmsg.c 
+Compiling  rom/exec/rawdofmt.c 
+Compiling  rom/exec/rawmaygetchar.c 
+Compiling  rom/exec/rawputchar.c 
+Compiling  rom/exec/readgayle.c 
+Compiling  rom/exec/releasesemaphore.c 
+Compiling  rom/exec/releasesemaphorelist.c 
+Compiling  rom/exec/remintserver.c 
+Compiling  rom/exec/remmemhandler.c 
+Compiling  rom/exec/remport.c 
+Compiling  rom/exec/remresource.c 
+Compiling  rom/exec/remsemaphore.c 
+Compiling  rom/exec/remtask.c 
+Compiling  rom/exec/replymsg.c 
+Compiling  rom/exec/reschedule.c 
+Compiling  rom/exec/schedule.c 
+Compiling  rom/exec/setexcept.c 
+Compiling  rom/exec/setfunction.c 
+Compiling  rom/exec/setintvector.c 
+Compiling  rom/exec/setsignal.c 
+Compiling  rom/exec/settaskpri.c 
+Compiling  rom/exec/signal.c 
+Compiling  rom/exec/sumkickdata.c 
+Compiling  rom/exec/sumlibrary.c 
+Compiling  rom/exec/superstate.c 
+Compiling  rom/exec/switch.c 
+Compiling  rom/exec/taggedopenlibrary.c 
+Compiling  rom/exec/vacate.c 
+Compiling  rom/exec/wait.c 
+Compiling  rom/exec/waitio.c 
+Compiling  rom/exec/waitport.c 
+Compiling  rom/exec/allocvecpooled.c 
+Compiling  rom/exec/freevecpooled.c 
+Compiling  rom/exec/newallocentry.c 
+Compiling  rom/exec/newaddtask.c 
+Compiling  rom/exec/vnewrawdofmt.c 
+Compiling  rom/exec/shutdowna.c 
+Compiling  rom/exec/useralert.c 
+Compiling  rom/exec/addresetcallback.c 
+Compiling  rom/exec/remresetcallback.c 
+Compiling  rom/exec/doresetcallbacks.c 
+Compiling  rom/exec/newcreatetaska.c 
+Compiling  rom/exec/alertextra.c 
+Compiling  rom/exec/systemalert.c 
+Compiling  rom/exec/initkicktags.c 
+Compiling  rom/exec/intservers.c 
+Compiling  rom/exec/memory.c 
+Compiling  rom/exec/memory_nommu.c 
+Compiling  rom/exec/mungwall.c 
+Compiling  rom/exec/semaphores.c 
+Compiling  rom/exec/service.c 
+Compiling  rom/exec/traphandler.c 
+Compiling  rom/exec/debug_internal.c 
+Compiling  rom/exec/exec_util.c 
+Compiling  rom/exec/exec_locks.c 
+Compiling  rom/exec/supervisoralert.c 
+Compiling  bin/pc-x86_64-smp/gen/rom/exec/exec/exec_end.c 
+Linking    gen/kobjs/exec_library.o
+[MMAKE] Making kernel-task-kobj in rom/task
+Compiling  bin/pc-x86_64-smp/gen/rom/task/task/task_start.c 
+Compiling  rom/task/task_init.c 
+Compiling  rom/task/task_execfuncs.c 
+Compiling  rom/task/task_support.c 
+Compiling  rom/task/LockTaskList.c 
+Compiling  rom/task/UnLockTaskList.c 
+Compiling  rom/task/NextTaskEntry.c 
+Compiling  rom/task/QueryTaskTagList.c 
+Compiling  rom/task/InitTaskHooks.c 
+Compiling  rom/task/AddTaskHook.c 
+Compiling  rom/task/RunTaskHooks.c 
+Compiling  rom/task/AllocTaskStorageSlot.c 
+Compiling  rom/task/FreeTaskStorageSlot.c 
+Compiling  rom/task/SaveTaskStorage.c 
+Compiling  rom/task/RestoreTaskStorage.c 
+Compiling  rom/task/SetTaskStorageSlot.c 
+Compiling  rom/task/GetTaskStorageSlot.c 
+Compiling  rom/task/GetParentTaskStorageSlot.c 
+Compiling  rom/task/AddTaskNotifyHook.c 
+Compiling  rom/task/RemTaskNotifyHook.c 
+Compiling  rom/task/SetTaskAffinity.c 
+Compiling  bin/pc-x86_64-smp/gen/rom/task/task/task_end.c 
+Linking    gen/kobjs/task_resource.o
+[MMAKE] Making kernel-pc-x86_64-kernel in arch/x86_64-pc/boot
+Kickstart  AROS/boot/pc-smp/kernel...
+[MMAKE] Making kernel-pc-x86_64-kernel-compress-genbin in arch/x86_64-pc/boot
+Compressing AROS/boot/pc-smp/kernel...
+>> AROS/boot/pc-smp/kernel.xz (-74%)
+make: Leaving directory '$HOME/emu68k-memory/.work/a2-native-x86_64-codex/build'

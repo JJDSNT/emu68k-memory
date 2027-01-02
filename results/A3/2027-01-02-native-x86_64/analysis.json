@@ -1,0 +1,299 @@
+{
+  "baseline-1": {
+    "stages": {},
+    "events": {
+      "BEGIN": {
+        "candidate": 0,
+        "hz": 1193180,
+        "cpus": 2
+      },
+      "DONE": {
+        "failures": 0
+      }
+    },
+    "ordinary_calls": 4608,
+    "ordinary_us_per_pair_median": 250.3944291724635,
+    "ordinary_pre_us_per_pair_median": 256.0974140532024,
+    "ordinary_post_us_per_pair_median": 244.4459082032887,
+    "ordinary_largest_bytes_pre": 530382816,
+    "ordinary_largest_bytes_post": 530382816
+  },
+  "baseline-2": {
+    "stages": {},
+    "events": {
+      "BEGIN": {
+        "candidate": 0,
+        "hz": 1193180,
+        "cpus": 2
+      },
+      "DONE": {
+        "failures": 0
+      }
+    },
+    "ordinary_calls": 4608,
+    "ordinary_us_per_pair_median": 239.53682334182605,
+    "ordinary_pre_us_per_pair_median": 238.24202970214048,
+    "ordinary_post_us_per_pair_median": 242.93995352754823,
+    "ordinary_largest_bytes_pre": 530382816,
+    "ordinary_largest_bytes_post": 530382816
+  },
+  "baseline-3": {
+    "stages": {},
+    "events": {
+      "BEGIN": {
+        "candidate": 0,
+        "hz": 1193180,
+        "cpus": 2
+      },
+      "DONE": {
+        "failures": 0
+      }
+    },
+    "ordinary_calls": 4608,
+    "ordinary_us_per_pair_median": 238.94753672957978,
+    "ordinary_pre_us_per_pair_median": 245.63102905680617,
+    "ordinary_post_us_per_pair_median": 237.40065937243332,
+    "ordinary_largest_bytes_pre": 530382816,
+    "ordinary_largest_bytes_post": 530382816
+  },
+  "candidate-1": {
+    "stages": {
+      "A3.1": {
+        "PASS": 9,
+        "FAIL": 0
+      },
+      "A3.2": {
+        "PASS": 5,
+        "FAIL": 0
+      },
+      "A3.3": {
+        "PASS": 21,
+        "FAIL": 0
+      },
+      "A3.4": {
+        "PASS": 8,
+        "FAIL": 0
+      }
+    },
+    "events": {
+      "BEGIN": {
+        "candidate": 1,
+        "hz": 1193180,
+        "cpus": 2
+      },
+      "INFO": {
+        "static_bytes": 4488,
+        "free": 792287520,
+        "native_total": 804741169
+      },
+      "RESERVE": {
+        "capacities": [
+          8192,
+          67108864,
+          2147483648
+        ],
+        "ticks": 2191,
+        "before": 792287520,
+        "after": 792287520
+      },
+      "BACKING": {
+        "before": 792287520,
+        "cold": 792254752,
+        "warm": 792246560,
+        "decommit": 792254752,
+        "cold_ticks": 4175,
+        "warm_ticks": 744
+      },
+      "END": {
+        "before": 792287520,
+        "after": 792262944,
+        "retained": 24576,
+        "extent_capacity": 20480,
+        "largest_gap_between_blocker_and_alternate": 12288
+      },
+      "CHURN": {
+        "n": 30,
+        "ticks": 14601,
+        "before": 792262944,
+        "after": 792262944,
+        "largest_before": 530358192,
+        "largest_after": 530358192
+      },
+      "TASK": {
+        "ready": 1,
+        "caller_cpu": 0,
+        "worker_cpu": 1
+      },
+      "DONE": {
+        "failures": 0
+      }
+    },
+    "ordinary_calls": 4608,
+    "ordinary_us_per_pair_median": 244.59650367086272,
+    "ordinary_pre_us_per_pair_median": 254.7027690708862,
+    "ordinary_post_us_per_pair_median": 241.55185617425704,
+    "ordinary_largest_bytes_pre": 530382816,
+    "ordinary_largest_bytes_post": 530358192,
+    "paired_change_pct": -2.3155169708697354
+  },
+  "candidate-2": {
+    "stages": {
+      "A3.1": {
+        "PASS": 9,
+        "FAIL": 0
+      },
+      "A3.2": {
+        "PASS": 5,
+        "FAIL": 0
+      },
+      "A3.3": {
+        "PASS": 21,
+        "FAIL": 0
+      },
+      "A3.4": {
+        "PASS": 8,
+        "FAIL": 0
+      }
+    },
+    "events": {
+      "BEGIN": {
+        "candidate": 1,
+        "hz": 1193180,
+        "cpus": 2
+      },
+      "INFO": {
+        "static_bytes": 4488,
+        "free": 792287552,
+        "native_total": 804741169
+      },
+      "RESERVE": {
+        "capacities": [
+          8192,
+          67108864,
+          2147483648
+        ],
+        "ticks": 1605,
+        "before": 792287552,
+        "after": 792287552
+      },
+      "BACKING": {
+        "before": 792287552,
+        "cold": 792254784,
+        "warm": 792246592,
+        "decommit": 792254784,
+        "cold_ticks": 3251,
+        "warm_ticks": 662
+      },
+      "END": {
+        "before": 792287552,
+        "after": 792262976,
+        "retained": 24576,
+        "extent_capacity": 20480,
+        "largest_gap_between_blocker_and_alternate": 12288
+      },
+      "CHURN": {
+        "n": 30,
+        "ticks": 16246,
+        "before": 792262976,
+        "after": 792262976,
+        "largest_before": 530358224,
+        "largest_after": 530358224
+      },
+      "TASK": {
+        "ready": 1,
+        "caller_cpu": 0,
+        "worker_cpu": 1
+      },
+      "DONE": {
+        "failures": 0
+      }
+    },
+    "ordinary_calls": 4608,
+    "ordinary_us_per_pair_median": 253.09041542349019,
+    "ordinary_pre_us_per_pair_median": 243.50959725271963,
+    "ordinary_post_us_per_pair_median": 264.44891487453697,
+    "ordinary_largest_bytes_pre": 530382848,
+    "ordinary_largest_bytes_post": 530358224,
+    "paired_change_pct": 5.658249906037516
+  },
+  "candidate-3": {
+    "stages": {
+      "A3.1": {
+        "PASS": 9,
+        "FAIL": 0
+      },
+      "A3.2": {
+        "PASS": 5,
+        "FAIL": 0
+      },
+      "A3.3": {
+        "PASS": 21,
+        "FAIL": 0
+      },
+      "A3.4": {
+        "PASS": 8,
+        "FAIL": 0
+      }
+    },
+    "events": {
+      "BEGIN": {
+        "candidate": 1,
+        "hz": 1193180,
+        "cpus": 2
+      },
+      "INFO": {
+        "static_bytes": 4488,
+        "free": 792287520,
+        "native_total": 804741169
+      },
+      "RESERVE": {
+        "capacities": [
+          8192,
+          67108864,
+          2147483648
+        ],
+        "ticks": 1825,
+        "before": 792287520,
+        "after": 792287520
+      },
+      "BACKING": {
+        "before": 792287520,
+        "cold": 792254752,
+        "warm": 792246560,
+        "decommit": 792254752,
+        "cold_ticks": 5230,
+        "warm_ticks": 1160
+      },
+      "END": {
+        "before": 792287520,
+        "after": 792262944,
+        "retained": 24576,
+        "extent_capacity": 20480,
+        "largest_gap_between_blocker_and_alternate": 12288
+      },
+      "CHURN": {
+        "n": 30,
+        "ticks": 17903,
+        "before": 792262944,
+        "after": 792262944,
+        "largest_before": 530358192,
+        "largest_after": 530358192
+      },
+      "TASK": {
+        "ready": 1,
+        "caller_cpu": 0,
+        "worker_cpu": 1
+      },
+      "DONE": {
+        "failures": 0
+      }
+    },
+    "ordinary_calls": 4608,
+    "ordinary_us_per_pair_median": 249.1552903794901,
+    "ordinary_pre_us_per_pair_median": 243.6569189057812,
+    "ordinary_post_us_per_pair_median": 252.14264612212742,
+    "ordinary_largest_bytes_pre": 530382816,
+    "ordinary_largest_bytes_post": 530358192,
+    "paired_change_pct": 4.27196437746189
+  }
+}

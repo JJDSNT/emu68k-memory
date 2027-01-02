@@ -1,5 +1,14 @@
 # Research handoff
 
+2027-01-02 A3 native PC SMP is ready for owner review. Three baseline and three
+private candidate boots completed. Reservation without payload, accounted TLSF
+commit/decommit, stable extension and trim, and separate extent fallback passed.
+The first fresh hierarchy retained 24 KiB per candidate boot. Concurrency and
+timings are bounded observations. The local owned source branch
+`codex/a3-native` and candidate build contain the private experimental patch.
+Reuse its immutable A2 boot inputs for the baseline. A4, R2 and R3 remain
+subject to a new decision. [A3 report](../results/A3/2027-01-02-native-x86_64/RESULTS.md)
+
 The current architectural review covers dynamic VA capacity and physical
 backing, growth beyond adjacent address collisions, and explicit sharing
 among related guest execution contexts. The revised design supersedes the
