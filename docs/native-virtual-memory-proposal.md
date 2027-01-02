@@ -1,5 +1,11 @@
 # Native virtual address reservation with accounted backing
 
+The [revised design](dynamic-guest-address-space.md) supersedes this document's
+fixed creation-time capacity and single-window requirement. It specifies
+dynamic range growth and contraction, a fallback for adjacent VA collisions,
+and an explicitly shared guest address space. This document retains the
+original proposal and its underlying native service contracts for reference.
+
 Date: 2027-01-02 UTC. Status: **architectural proposal for review by Jaime Dias**.
 The owner accepted the A2 experimental extension and requested this design
 study. Authorization for kernel implementation, R2, SDK changes, changes to

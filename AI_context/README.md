@@ -1,5 +1,11 @@
 # Research handoff
 
+The current architectural review covers dynamic VA capacity and physical
+backing, growth beyond adjacent address collisions, and explicit sharing
+among related guest execution contexts. The revised design supersedes the
+fixed-capacity and single-window choices. The A2 evidence remains the baseline
+and the next step is owner review. [Revised design](../docs/dynamic-guest-address-space.md)
+
 2027-01-02. The owner accepted the experimental extension of A2 and requested
 an architectural proposal. The proposal covers a generic native reservation
 service over Exec/TLSF and the existing MMUs, its Chip/Fast composition, and

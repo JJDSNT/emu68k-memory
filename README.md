@@ -31,7 +31,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The current review concerns a generic AROS service that owns virtual ranges and obtains backing through Exec and TLSF. The proposal compares a single native window with dense Chip RAM and elastic Fast RAM against segmented Fast RAM. It covers mapping and reclamation, interpreter and JIT access, and native buffer lifetime. [Proposal and comparison](docs/native-virtual-memory-proposal.md)
+The current review covers guest RAM that can grow and shrink in both virtual capacity and physical backing. The revised proposal keeps Chip RAM dense, extends the primary Fast RAM window when possible, and adds independent extents when adjacent addresses are occupied. Related execution contexts can explicitly share one guest address space. The proposal compares translation and buffer costs with software segmentation. [Revised design and comparison](docs/dynamic-guest-address-space.md) · [Native service background](docs/native-virtual-memory-proposal.md)
 
 A1 and A2 remain the evidence base. Standalone x86_64 and AArch64 are the architectural reference, with hosted results providing complementary evidence. Follow the research operating rules. Kernel implementation, R2 and upstream PRs require separate owner authorization. [Evidence index](results/README.md) · [A2 work order](docs/agent-execution-plan-a2.md) · [Native-reference amendment](docs/a2-native-reference-amendment.md) · [AGENTS.md](AGENTS.md)
 
