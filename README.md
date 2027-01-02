@@ -2,7 +2,7 @@
 
 An independent research project on memory efficiency and integration between the native AROS environment and emulated Amiga 68k applications.
 
-**Status as of 2 January 2027.** The owner accepted A3.1–A3.3. The A3.4 extension completed 17 standalone x86_64 boots and is ready for review. Aligned TLSF backing reduced the charge per 4 KiB payload page from 8 KiB to 4 KiB. Empty page tables retained 264 KiB across 16 sparse regions. [A3.4 results](results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md) · [A3 functional results](results/A3/2027-01-02-native-x86_64/RESULTS.md)
+**Status as of 2 January 2027.** The owner accepted A3.1–A3.4. A3.5 completed nine standalone x86_64 boots and is ready for review. In the guarded experimental slot, it halved the charge per table from 8 KiB to 4 KiB and recovered the 264 KiB previously retained across 16 sparse regions. Direct TLSF placement used aligned holes too small for the previous staging request. [A3.5 results](results/A3/2027-01-02-native-x86_64-recovery/RESULTS.md) · [A3.4 results](results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md)
 
 ## Motivation
 
@@ -34,8 +34,8 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 | Area | Original | A3 experiment |
 | --- | --- | --- |
 | Capacity | The current emulator requests 32 MiB per context. | The standalone kernel fixture grows and trims virtual capacity in place, and can reserve a separate extent if adjacency is unavailable. Guest integration is a future stage. |
-| Physical backing | Native allocation and MMU primitives qualified in A2. | Commits and returns accounted TLSF pages independently of reserved capacity. Aligned backing halves the live page charge. The temporary contiguous request and retained page tables still matter. |
-| Native coexistence | Ordinary allocation and mixed lifetimes recovered free and largest counters in all control boots. | Same outcomes under the tested loads, including concurrent elastic callers under bounded pressure. The timing signal after elastic activity remains unresolved. |
+| Physical backing | Native allocation and MMU primitives qualified in A2. | Commits and returns accounted TLSF pages independently of reserved capacity. In A3.5, the guarded slot returns empty table pages after synchronous invalidation and uses a direct TLSF fit without a staging allocation. |
+| Native coexistence | Ordinary allocation and mixed lifetimes recovered free and largest counters in all control boots. | Same outcomes under the tested loads, including concurrent elastic callers under bounded pressure. TCG timing differences remain inconclusive. |
 
 The roadmap covers AArch64 and the 1 GiB Raspberry Pi 3B profile, then interpreter and JIT integration, then optional shared Amiga environments. Future guest `AvailMem()`, `AllocMem()` and `FreeMem()` must reflect resources AROS can actually provide within guest constraints. A4, R2, R3 and upstream work require separate owner authorization. [Roadmap](docs/roadmap.md) · [Evidence index](results/README.md) · [Revised design](docs/dynamic-guest-address-space.md) · [Research rules](AGENTS.md)
 

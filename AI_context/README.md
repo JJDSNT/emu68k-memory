@@ -1,5 +1,14 @@
 # Research handoff
 
+2027-01-02 A3.5 completed nine standalone PC boots using original AROS,
+frozen A3.4 and the recovery candidate. A3.5 returned all empty table
+storage in the guarded slot, halved the table allocation charge and used
+4 KiB aligned fits without staging. Two CPU-pinned callers and live
+neighbor checks passed under the scoped workloads. The observed timings
+are descriptive. The owned workspace retains the private
+`codex/a35-native` overlay and COW evidence. Owner review determines A4.
+[A3.5 evidence](../results/A3/2027-01-02-native-x86_64-recovery/RESULTS.md)
+
 2027-01-02 A3.4 extension is complete for owner review. The 17 standalone PC
 boots include nine primary boots, two under overlapping pressure and
 concurrency, and six matched conventional-only boots. Aligned TLSF payload

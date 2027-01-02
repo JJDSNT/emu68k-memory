@@ -15,8 +15,8 @@ arena nor a mandatory 4 GiB reservation per context.
 | A3.1 | Reserve different virtual capacities independently of payload and check competing mappings. | Functional result accepted. |
 | A3.2 | Incrementally map and unmap accounted TLSF backing and verify its return. | Functional result accepted. |
 | A3.3 | Extend and trim without moving live addresses and test a separate extent when adjacency is blocked. | Functional result accepted. |
-| A3.4 | Qualify aligned backing, metadata growth, contention, partial failure, fragmentation under mixed lifetimes, and conventional allocation behavior. | Extension complete for review. Warm backing charge halved. Table reclamation and performance qualification remain open. |
-| A3.5 | Recover empty page tables, reduce their backing cost, and qualify TLSF aligned placement under fragmentation in native x86_64. | Authorized after acceptance of the bounded A3.4 results. |
+| A3.4 | Qualify aligned backing, metadata growth, contention, partial failure, fragmentation under mixed lifetimes, and conventional allocation behavior. | Owner accepted the bounded results. |
+| A3.5 | Recover empty page tables, reduce their backing cost, and qualify TLSF aligned placement under fragmentation in native x86_64. | Complete for owner review. Empty private tables recovered and aligned placement passed the controlled fragmentation probe. General reclamation and native performance remain unqualified. |
 | A4 | Replicate on native AArch64, including Raspberry Pi 3B with 1 GiB. Measure physical and metadata costs, fragmentation, performance, and MMU differences. Reuse generic mechanisms across ports. | Separate approval required. |
 | R2.1 | Integrate the interpreter. Preserve chipset-specific Chip RAM and grow or shrink Fast RAM under the guest and native resource contracts. | Separate approval required. |
 | R2.2 | Qualify dynamic maps, direct translation, additional segments, translated-code validity, invalidation, and synchronization in the JIT. Demonstrate real 68k applications in both interpreter and JIT and compare with the original. | Separate approval required. |
@@ -37,6 +37,7 @@ comparison is the intended central argument of the project README.
 
 [A3 results](../results/A3/2027-01-02-native-x86_64/RESULTS.md) ·
 [A3.4 extension](../results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md) ·
+[A3.5 recovery and efficiency](../results/A3/2027-01-02-native-x86_64-recovery/RESULTS.md) ·
 [A3 plan and acceptance gates](../results/A3/2027-01-02-native-x86_64/PLAN.md) ·
 [Dynamic guest memory design](dynamic-guest-address-space.md) ·
 [Evidence index](../results/README.md)

@@ -1,0 +1,14 @@
+PC SMP mapglobal.o, nm -S (address, size, type, name)
+0000000000001a04 0000000000000004 b arena_ready
+0000000000000080 0000000000001980 b regions
+0000000000001a00 0000000000000004 b registry_busy
+
+Uncompressed kernel object byte lengths
+454712 original pinned control
+459752 frozen A3.4
+464800 A3.5
+
+Source diff from A3.4 (unified diff, added/deleted)
+82 16 arch/x86_64-pc/kernel/mapglobal.c
+9 2 arch/x86_64-pc/kernel/unmapglobal.c
+118 1 rom/kernel/tlsf.c

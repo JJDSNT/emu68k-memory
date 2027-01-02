@@ -19,9 +19,9 @@ reference images are read-only.
 ## Active research assignment
 
 Follow the [consolidated roadmap](docs/roadmap.md) and preserve A1, A2 and the
-accepted A3.1–A3.3 artifacts. Standalone x86_64 and AArch64 are the primary
+accepted A3.1–A3.4 artifacts. Standalone x86_64 and AArch64 are the primary
 architectural targets. The frozen hosted results provide complementary evidence.
 Maintain the [results index](results/README.md) and record negative findings
-and blockers. The [A3.4 extension](results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md)
+and blockers. The [A3.5 experiment](results/A3/2027-01-02-native-x86_64-recovery/RESULTS.md)
 has reached its stop point for owner review. Further experiments, A4, R2, R3,
 production kernel changes and upstream PRs require explicit owner authorization.
