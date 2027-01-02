@@ -1,0 +1,38 @@
+{
+  "stage": "experimental",
+  "native_base_sha256": "2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596",
+  "probe_sha256": "261f11324f41b38ba976b355eb20dad74c48df1cfc6a423838d7d38af079c86e",
+  "probe_source_sha256": "3b46705b621291d6fc5dd998b5cd8ca30af7c0f86c13c3827b83068a6e48c197",
+  "memory_source_sha256": "a758d3a03e94f533e0dc9a8d2b87d63117874aeb6d97c5c010bed2ae9d6fa398",
+  "guest_sha256": "241883ee91c1749e6baf2405ee54494efb2a4bff1923d5799df9b1e8c1221e9e",
+  "guest_fixtures": {
+    "R2Stack": "1d883e54f20de798d4b48272c08ac2b635bc1d7549d702062311df4ade439191",
+    "R2File": "dd37d6143fcc958954c1fb9268a3a9df278b351a3b23ce8ef68396fa534aca74"
+  },
+  "candidate_kernel_sha256": "6cf4133d908667c847c7022ffa8f31dd422be882ef0b78729d32d52c8fb16d9d",
+  "libs": {
+    "m68kemu.library": "bdf7cf43698f5cced8ec58e0391123611a87ac2711b3c502d8d7397a1dbe8f93",
+    "m68kjit.library": "1a8fe0235a551ae7322ebab7f732775d498ac974f037c2265a0753a4be8b31e1"
+  },
+  "runtime_libs": {
+    "asl.library": "9213db889834c7e07be38f304ebc06dc6b66b24794896329782ce68b416043d9",
+    "commodities.library": "3e0716333f03f2dc9fca61d230c61d5b6c4fd995617aee5e225d7da887bf35e5",
+    "coolimages.library": "cec8172a90a5ec30fef53c2b065e617a1402e5c659f26d725047f8df68428476",
+    "cybergraphics.library": "8060b5bb22098df694b2417f350be15b0bc0597f221965f17a7b7b8a0ac671bb",
+    "datatypes.library": "0948e133d949b5b89a6f4542acbe4b59d18dae1f11a740693970fe5de8709c84",
+    "diskfont.library": "c11a34c5439acc43120c9ad8bd98d5abb248a722508caa2b13078c771dac4480",
+    "icon.library": "c6cf37c0b34b582fe3d14ffc5b816fba53a0654b9dfa2df0f6b2f2b7c3068a61",
+    "iffparse.library": "9778c40d70d7a40af6aad7af887f53bc64fb254bce30f8d45dd9593e261c659c",
+    "locale.library": "14706762ad716c384dc691dfd3a9f6623ffc6e30259cc3b1bdf62f76d2d1fe0d",
+    "workbench.library": "2bab5d67b5f3c86ee47dfd2d926b7432e1cbb39399eed9d6815da3e29c091456"
+  },
+  "applications": {
+    "GNUMake": "8a8b0a34ce50657681eec76d38990ccb7fd5d4188e98e29a52f382968eac1802",
+    "MakeInfo": "6d8b27013dc83bf0b6b4efe02ce7c9b6cdbd5a686d51dc8f6eaa5f8019c97f23",
+    "R2Makefile": "9dc14ae01d6b6ff309b22a8737578cfd5c7d55d1845c0027ba66fe798e505a54",
+    "R2Manual": "5f0e45458753e87a7afb14f7b1c15338a0216bc3c66cda31a5c72e8488c6923a"
+  },
+  "application": "make-ram",
+  "experimental-interpreter": "e609fa151d903270007941a9b7ac50e18f9a6ea3991362b0367b9a3926dd0ad8",
+  "experimental-jit": "f4a0cd0378a697735cfe099bc033634401ee49f33607a22f8c8a6fe0225cba68"
+}

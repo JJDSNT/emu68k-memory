@@ -1,0 +1,846 @@
+make: Entering directory '/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build'
+[MMAKE] Read vars...
+
+[MMAKE] Scanning dirs...
+...[MMAKE] Read vars...
+
+[MMAKE] Scanning dirs...
+.............................................................................................................................................................................................................................................................................................................................................
+
+[MMAKE] Scanning makefiles...
+................
+
+[MMAKE] Scanning makefiles...
+........................................................................................................................................................................................................................................................................................................................................
+[MMAKE] Collecting targets...
+[MMAKE] Making acpica-fetch in arch/all-native/acpica
+Fetching   acpica-unix-20260930 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/acpica-unix-20260930.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/acpica/acpica-unix-20260930-aros.diff...
+[MMAKE] Making compiler-boost-fetch in compiler/boost
+Fetching   boost_1_92_0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/boost_1_92_0.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/boost/boost_1_92_0-aros.diff...
+[MMAKE] Making compiler-boost-geninc-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/gen/include/boost'
+[MMAKE] Making compiler-boost-includes-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/AROS/Developer/include/boost'
+[MMAKE] Making external-bzip2-fetch in external/bz2
+Fetching   bzip2-1.0.8 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/bzip2-1.0.8.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/bzip2/bzip2-1.0.8-aros.diff...
+[MMAKE] Making external-openurl-includes in external/openurl/developer
+Copying    directory 'external/openurl/developer/C/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-codesets-fetch in workbench/libs/codesets
+Fetching   6.22 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/codesets/6.22.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/codesets/6.22-aros.diff...
+[MMAKE] Making workbench-libs-codesets-includes in workbench/libs/codesets
+Copying    directory 'bin/pc-x86_64-smp/Ports/codesets/libcodesets-6.22/developer/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-expat-fetch in workbench/libs/expat
+Fetching   expat-2.10.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/expat-2.10.0.tar.bz2...
+[MMAKE] Making freetype2-fetch in workbench/libs/freetype2
+Fetching   freetype-2.15.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/freetype-2.15.0.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/freetype2/freetype-2.15.0-aros.diff...
+[MMAKE] Making workbench-libs-glu-fetch in workbench/libs/glu
+Fetching   glu-9.0.3 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/glu-9.0.3.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/glu/glu-9.0.3-aros.diff...
+[MMAKE] Making jpeg-fetch in workbench/libs/jpeg
+Fetching   jpegsrc.v9f ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/jpegsrc.v9f.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/jpeg/jpegsrc.v9f-aros.diff...
+[MMAKE] Making libssh-fetch in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making libssh-genversion in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making workbench-libs-libssh-includes-copy in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making xz-fetch in workbench/libs/lzma
+Fetching   xz-5.8.4 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/xz-5.8.4.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/xz/xz-5.8.4-aros.diff...
+[MMAKE] Making mesa3d-fetch in workbench/libs/mesa
+Fetching   mesa-26.3.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mesa-26.3.0.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/mesa/mesa-26.3.0-aros.diff...
+[MMAKE] Making libpng-fetch in workbench/libs/png
+Fetching   libpng-1.6.59 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libpng-1.6.59.tar.gz...
+[MMAKE] Making libtiff-fetch in workbench/libs/tiff
+Fetching   tiff-4.7.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/tiff-4.7.2.tar.xz...
+[MMAKE] Making workbench-li
+[MMAKE] Collecting targets...
+[MMAKE] Making acpica-fetch in arch/all-native/acpica
+Fetching   acpica-unix-20260930 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/acpica-unix-20260930.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/acpica/acpica-unix-20260930-aros.diff...
+[MMAKE] Making compiler-boost-fetch in compiler/boost
+Fetching   boost_1_92_0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/boost_1_92_0.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/boost/boost_1_92_0-aros.diff...
+[MMAKE] Making compiler-boost-geninc-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/gen/include/boost'
+[MMAKE] Making compiler-boost-includes-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/AROS/Developer/include/boost'
+[MMAKE] Making external-bzip2-fetch in external/bz2
+Fetching   bzip2-1.0.8 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/bzip2-1.0.8.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/bzip2/bzip2-1.0.8-aros.diff...
+[MMAKE] Making external-openurl-includes in external/openurl/developer
+Copying    directory 'external/openurl/developer/C/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-codesets-fetch in workbench/libs/codesets
+Fetching   6.22 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/codesets/6.22.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/codesets/6.22-aros.diff...
+[MMAKE] Making workbench-libs-codesets-includes in workbench/libs/codesets
+Copying    directory 'bin/pc-x86_64-smp/Ports/codesets/libcodesets-6.22/developer/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-expat-fetch in workbench/libs/expat
+Fetching   expat-2.10.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/expat-2.10.0.tar.bz2...
+[MMAKE] Making freetype2-fetch in workbench/libs/freetype2
+Fetching   freetype-2.15.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/freetype-2.15.0.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/freetype2/freetype-2.15.0-aros.diff...
+[MMAKE] Making workbench-libs-glu-fetch in workbench/libs/glu
+Fetching   glu-9.0.3 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/glu-9.0.3.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/glu/glu-9.0.3-aros.diff...
+[MMAKE] Making jpeg-fetch in workbench/libs/jpeg
+Fetching   jpegsrc.v9f ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/jpegsrc.v9f.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/jpeg/jpegsrc.v9f-aros.diff...
+[MMAKE] Making libssh-fetch in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making libssh-genversion in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making workbench-libs-libssh-includes-copy in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making xz-fetch in workbench/libs/lzma
+Fetching   xz-5.8.4 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/xz-5.8.4.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/xz/xz-5.8.4-aros.diff...
+[MMAKE] Making mesa3d-fetch in workbench/libs/mesa
+Fetching   mesa-26.3.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mesa-26.3.0.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/mesa/mesa-26.3.0-aros.diff...
+[MMAKE] Making libpng-fetch in workbench/libs/png
+Fetching   libpng-1.6.59 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libpng-1.6.59.tar.gz...
+[MMAKE] Making libtiff-fetch in workbench/libs/tiff
+Fetching   tiff-4.7.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/tiff-4.7.2.tar.xz...
+[MMAKE] Making workbench-libs-utf8proc-fetch in workbench/libs/utf8proc
+Fetching   v2.12.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/utf8proc/v2.12.0.tar.gz...
+[MMAKE] Making zlib-fetch in workbench/libs/z
+Fetching   zlib ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zlib.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/zlib/zlib-aros.diff...
+[MMAKE] Making mbedtls-fetch in workbench/libs/mbedtls
+Fetching   mbedtls-3.6.7 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mbedtls-3.6.7.tar.bz2...
+[MMAKE] Making workbench-libs-zstd-fetch in workbench/libs/zstd
+Fetching   zstd-1.6.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zstd-1.6.0.tar.gz...
+[MMAKE] Making kernel-unixio-fd in arch/all-unix/hidd/unixio
+Generating AROS/Developer/SDK/fd/unixio_lib.fd
+[MMAKE] Making kernel-hidd-bus-fd in rom/hidds/base/bus
+Generating AROS/Developer/SDK/fd/bus_lib.fd
+[MMAKE] Making kernel-hidd-storage-fd in rom/hidds/base/storage
+Generating AROS/Developer/SDK/fd/storage_lib.fd
+[MMAKE] Making kernel-hidd-fd in rom/hidds/hidd
+Generating AROS/Developer/SDK/fd/hiddclass_lib.fd
+[MMAKE] Making kernel-hidd-gfx-fd in rom/hidds/gfx
+Generating AROS/Developer/SDK/fd/gfx_lib.fd
+[MMAKE] Making kernel-hidd-input-fd in rom/hidds/input
+Generating AROS/Developer/SDK/fd/inputclass_lib.fd
+[MMAKE] Making kernel-hidd-kbd-fd in rom/hidds/kbd
+Generating AROS/Developer/SDK/fd/keyboard_lib.fd
+[MMAKE] Making kernel-hidd-mouse-fd in rom/hidds/mouse
+Generating AROS/Developer/SDK/fd/mouse_lib.fd
+[MMAKE] Making kernel-hidd-pci-fd in rom/hidds/pci
+Generating AROS/Developer/SDK/fd/pci_lib.fd
+[MMAKE] Making kernel-bestcomm-chrp-ppc-efika-fd in arch/ppc-chrp/efika/bestcomm
+Generating AROS/Developer/SDK/fd/bestcomm_lib.fd
+[MMAKE] Making workbench-datatypes-jpeg-fd in workbench/classes/datatypes/jpeg
+Generating AROS/Developer/SDK/fd/jpeg_lib.fd
+[MMAKE] Making kernel-kernel-pc-x86_64 in arch/x86_64-pc/kernel
+Makedepend  arch/x86_64-pc/kernel/mapglobal.c ...
+Compiling  arch/x86_64-pc/kernel/mapglobal.c 
+[MMAKE] Making kernel-kernel-kobj in rom/kernel
+Linking    gen/kobjs/kernel_resource.o
+[MMAKE] Making kernel-pc-x86_64-kernel in arch/x86_64-pc/boot
+Kickstart  AROS/boot/pc-smp/kernel...
+[MMAKE] Making kernel-pc-x86_64-kernel-compress-genbin in arch/x86_64-pc/boot
+Compressing AROS/boot/pc-smp/kernel...
+>> AROS/boot/pc-smp/kernel.xz (-74%)
+[MMAKE] Read vars...
+
+[MMAKE] Scanning dirs...
+..........................................................................................................................................................................
+
+[MMAKE] Scanning makefiles...
+..........................................................................................................................................................................bs-utf8proc-fetch in workbench/libs/utf8proc
+Fetching   v2.12.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/utf8proc/v2.12.0.tar.gz...
+[MMAKE] Making zlib-fetch in workbench/libs/z
+Fetching   zlib ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zlib.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/zlib/zlib-aros.diff...
+[MMAKE] Making mbedtls-fetch in workbench/libs/mbedtls
+Fetching   mbedtls-3.6.7 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mbedtls-3.6.7.tar.bz2...
+[MMAKE] Making workbench-libs-zstd-fetch in workbench/libs/zstd
+Fetching   zstd-1.6.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zstd-1.6.0.tar.gz...
+[MMAKE] Making kernel-unixio-fd in arch/all-unix/hidd/unixio
+Generating AROS/Developer/SDK/fd/unixio_lib.fd
+[MMAKE] Making kernel-hidd-bus-fd in rom/hidds/base/bus
+Generating AROS/Developer/SDK/fd/bus_lib.fd
+[MMAKE] Making kernel-hidd-storage-fd in rom/hidds/base/storage
+Generating AROS/Developer/SDK/fd/storage_lib.fd
+[MMAKE] Making kernel-hidd-fd in rom/hidds/hidd
+Generating AROS/Developer/SDK/fd/hiddclass_lib.fd
+[MMAKE] Making kernel-hidd-gfx-fd in rom/hidds/gfx
+Generating AROS/Developer/SDK/fd/gfx_lib.fd
+[MMAKE] Making kernel-hidd-input-fd in rom/hidds/input
+Generating AROS/Developer/SDK/fd/inputclass_lib.fd
+[MMAKE] Making kernel-hidd-kbd-fd in rom/hidds/kbd
+Generating AROS/Developer/SDK/fd/keyboard_lib.fd
+[MMAKE] Making kernel-hidd-mouse-fd in rom/hidds/mouse
+Generating AROS/Developer/SDK/fd/mouse_lib.fd
+[MMAKE] Making kernel-hidd-pci-fd in rom/hidds/pci
+Generating AROS/Developer/SDK/fd/pci_lib.fd
+[MMAKE] Making kernel-bestcomm-chrp-ppc-efika-fd in arch/ppc-chrp/efika/bestcomm
+Generating AROS/Developer/SDK/fd/bestcomm_lib.fd
+[MMAKE] Making workbench-datatypes-jpeg-fd in workbench/classes/datatypes/jpeg
+Generating AROS/Developer/SDK/fd/jpeg_lib.fd
+[MMAKE] Making kernel-m68kemu-library in rom/m68kemu
+Makedepend  rom/m68kemu/m68kemu_memory.c ...
+Makedepend  rom/m68kemu/m68kemu_engine.c ...
+Compiling  bin/pc-x86_64-smp/gen/rom/m68kemu/m68kemu/m68kemu_start.c 
+Compiling  rom/m68kemu/m68kemu_init.c 
+Compiling  rom/m68kemu/m68kemu_run.c 
+Compiling  rom/m68kemu/m68kemu_engine.c 
+Compiling  rom/m68kemu/m68kemu_memory.c 
+Compiling  rom/m68kemu/m68kemu_runtime.c 
+Compiling  rom/m68kemu/m68kemu_thunks.c 
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks.c:24:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks.c: In function 'thunk_dos_RunCommand':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks.c:4778:40: warning: passing argument 3 of '__inline_Dos_RunCommand' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4778 |     return RunCommand(seg, THUNK_D(2), (CONST_STRPTR)m68k_to_host(ctx, THUNK_D(3)), THUNK_D(4));
+      |                                        ^
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1314:78: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'const UBYTE *' {aka 'const unsigned char *'}
+ 1314 | static inline LONG __inline_Dos_RunCommand(BPTR __arg1, ULONG __arg2, STRPTR __arg3, ULONG __arg4, APTR __DOSBase)
+      |                                                                       ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks.c: In function 'menus_from_m68k':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks.c:8501:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 8501 |         n->MenuName = name ? (CONST_STRPTR)m68k_to_host(ctx, name) : 
+[MMAKE] Collecting targets...
+[MMAKE] Making acpica-fetch in arch/all-native/acpica
+Fetching   acpica-unix-20260930 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/acpica-unix-20260930.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/acpica/acpica-unix-20260930-aros.diff...
+[MMAKE] Making compiler-boost-fetch in compiler/boost
+Fetching   boost_1_92_0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/boost_1_92_0.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/boost/boost_1_92_0-aros.diff...
+[MMAKE] Making compiler-boost-geninc-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/gen/include/boost'
+[MMAKE] Making compiler-boost-includes-copy in compiler/boost
+Copying    directory 'bin/pc-x86_64-smp/Ports/boost/boost_1_92_0/boost' to 'bin/pc-x86_64-smp/AROS/Developer/include/boost'
+[MMAKE] Making external-bzip2-fetch in external/bz2
+Fetching   bzip2-1.0.8 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/bzip2-1.0.8.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/bzip2/bzip2-1.0.8-aros.diff...
+[MMAKE] Making external-openurl-includes in external/openurl/developer
+Copying    directory 'external/openurl/developer/C/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-codesets-fetch in workbench/libs/codesets
+Fetching   6.22 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/codesets/6.22.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/codesets/6.22-aros.diff...
+[MMAKE] Making workbench-libs-codesets-includes in workbench/libs/codesets
+Copying    directory 'bin/pc-x86_64-smp/Ports/codesets/libcodesets-6.22/developer/include' to 'bin/pc-x86_64-smp/AROS/Developer/include'
+[MMAKE] Making workbench-libs-expat-fetch in workbench/libs/expat
+Fetching   expat-2.10.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/expat-2.10.0.tar.bz2...
+[MMAKE] Making freetype2-fetch in workbench/libs/freetype2
+Fetching   freetype-2.15.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/freetype-2.15.0.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/freetype2/freetype-2.15.0-aros.diff...
+[MMAKE] Making workbench-libs-glu-fetch in workbench/libs/glu
+Fetching   glu-9.0.3 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/glu-9.0.3.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/glu/glu-9.0.3-aros.diff...
+[MMAKE] Making jpeg-fetch in workbench/libs/jpeg
+Fetching   jpegsrc.v9f ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/jpegsrc.v9f.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/jpeg/jpegsrc.v9f-aros.diff...
+[MMAKE] Making libssh-fetch in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making libssh-genversion in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making workbench-libs-libssh-includes-copy in workbench/libs/libssh
+Fetching   libssh-0.12.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libssh-0.12.2.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftpserver.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-framing.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-mode.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-sftp-handles.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-drbg-seed.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-buffer.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-channel-window.diff...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/libssh/libssh-0.12.2-aros-master-fixes.diff...
+[MMAKE] Making xz-fetch in workbench/libs/lzma
+Fetching   xz-5.8.4 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/xz-5.8.4.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/xz/xz-5.8.4-aros.diff...
+[MMAKE] Making mbedtls-fetch in workbench/libs/mbedtls
+Fetching   mbedtls-3.6.7 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mbedtls-3.6.7.tar.bz2...
+[MMAKE] Making workbench-libs-zstd-fetch in workbench/libs/zstd
+Fetching   zstd-1.6.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zstd-1.6.0.tar.gz...
+[MMAKE] Making mesa3d-fetch in workbench/libs/mesa
+Fetching   mesa-26.3.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/mesa-26.3.0.tar.xz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/mesa/mesa-26.3.0-aros.diff...
+[MMAKE] MNULL;
+      |                     ^
+Compiling  rom/m68kemu/m68kemu_shadow.c 
+Compiling  rom/m68kemu/m68kemu_m68klib.c 
+Compiling  rom/m68kemu/m68kemu_math.c 
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_math.c:114: warning: "D" redefined
+  114 | #define D(n)  M68KEmu_GetD(cpu, n)
+      | 
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_math.c:9:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/aros/debug.h:339: note: this is the location of the previous definition
+  339 | #   define D(x...)     /* eps */
+      | 
+Compiling  rom/m68kemu/m68kemu_rexx.c 
+Compiling  rom/m68kemu/m68kemu_tags.c 
+Compiling  rom/m68kemu/m68kemu_icon.c 
+Compiling  rom/m68kemu/m68kemu_tasks.c 
+Compiling  rom/m68kemu/m68kemu_chipset.c 
+Compiling  rom/m68kemu/m68kemu_devices.c 
+Compiling  rom/m68kemu/m68kemu_boopsi.c 
+Compiling  rom/m68kemu/m68kemu_socket.c 
+Compiling  rom/m68kemu/m68kemu_thunks_gen.c 
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_commodities_SetFilter':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:230:5: warning: passing argument 2 of '__inline_Commodities_SetFilter' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  230 |     SetFilter(arg_filter, arg_text);
+      |     ^~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/commodities.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:12:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/commodities.h:245:74: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  245 | static inline void __inline_Commodities_SetFilter(CxObj * __arg1, STRPTR __arg2, APTR __CxBase)
+      |                                                                   ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_datatypes_NewDTObjectA':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:643:23: warning: passing argument 1 of '__inline_DataTypes_NewDTObjectA' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  643 |     APTR _ret = (APTR)NewDTObjectA(arg_name, arg_attrs);
+      |                       ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/datatypes.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:14:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/datatypes.h:65:61: note: expected 'APTR' {aka 'void *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+   65 | static inline Object * __inline_DataTypes_NewDTObjectA(APTR __arg1, struct TagItem * __arg2, APTR __DataTypesBase)
+      |                                                        ~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_datatypes_FindTriggerMethod':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:828:39: warning: passing argument 2 of '__inline_DataTypes_FindTriggerMethod' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  828 |     return m68k_native_out(ctx, (APTR)FindTriggerMethod(arg_methods, arg_command, arg_method));
+      |                                       ^~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/datatypes.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:14:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/datatypes.h:478:103: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  478 | static inline struct DTMethod * __inline_DataTypes_FindTriggerMethod(struct DTMethod * __arg1, STRPTR __arg2, ULONG __arg3, APTR __DataTypesBase)
+      |                                                                                                ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_datatypes_SaveDTObjectA':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:874:23: warning: passing argument 4 of '__inline_DataTypes_SaveDTObjectA' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  874 |     IPTR _ret = (IPTR)SaveDTObjectA(arg_o, arg_win, arg_req, arg_file, arg_mode, arg_saveicon, arg_attrs);
+      |                       ^~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/datatypes.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:14:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/datatypes.h:559:129: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  559 | static inline ULONG __inline_DataTypes_SaveDTObjectA(Object * __arg1, struct Window * __arg2, struct Requester * __arg3, STRPTR __arg4, ULONG __arg5, BOOL __arg6, struct TagItem * __arg7, APTR __DataTypesBase)
+      |                                                                                                                          ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_diskfont_NewFontContents':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:915:39: warning: passing argument 2 of '__inline_Diskfont_NewFontContents' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  915 |     return m68k_native_out(ctx, (APTR)NewFontContents(arg_fontsLock, arg_fontName));
+      |                                       ^~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/diskfont.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:15:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/diskfont.h:57:97: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+   57 | static inline struct FontContentsHeader * __inline_Diskfont_NewFontContents(BPTR __arg1, STRPTR __arg2, APTR __DiskfontBase)
+      |                                                                                          ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_FGets':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1124:18: warning: passing argument 2 of '__inline_Dos_FGets' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1124 |     return (IPTR)FGets(arg_fh, arg_buf, arg_buflen);
+      |                  ^~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:812:61: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  812 | static inline STRPTR __inline_Dos_FGets(BPTR __arg1, STRPTR __arg2, ULONG __arg3, APTR __DOSBase)
+      |                                                      ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_SetVBuf':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1141:18: warning: passing argument 2 of '__inline_Dos_SetVBuf' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1141 |     return (IPTR)SetVBuf(arg_file, arg_buff, arg_type, arg_size);
+      |                  ^~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:924:61: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  924 | static inline LONG __inline_Dos_SetVBuf(BPTR __arg1, STRPTR __arg2, LONG __arg3, LONG __arg4, APTR __DOSBase)
+      |                                                      ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_NameFromLock':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1192:18: warning: passing argument 2 of '__inline_Dos_NameFromLock' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1192 |     return (IPTR)NameFromLock(arg_lock, arg_buffer, arg_length);
+      |                  ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1019:66: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1019 | static inline BOOL __inline_Dos_NameFromLock(BPTR __arg1, STRPTR __arg2, LONG __arg3, APTR __DOSBase)
+      |                                                           ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_NameFromFH':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1201:18: warning: passing argument 2 of '__inline_Dos_NameFromFH' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1201 |     return (IPTR)NameFromFH(arg_fh, arg_buffer, arg_length);
+      |                  ^~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1036:64: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1036 | static inline BOOL __inline_Dos_NameFromFH(BPTR __arg1, STRPTR __arg2, LONG __arg3, APTR __DOSBase)
+      |                                                         ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_SplitName':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1212:18: warning: passing argument 3 of '__inline_Dos_SplitName' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1212 |     return (IPTR)SplitName(arg_name, arg_separator, arg_buf, arg_oldpos, arg_size);
+      |                  ^~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1053:85: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1053 | static inline LONG __inline_Dos_SplitName(CONST_STRPTR __arg1, ULONG __arg2, STRPTR __arg3, LONG __arg4, LONG __arg5, APTR __DOSBase)
+      |                                                                              ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_ReadLink':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1239:18: warning: passing argument 4 of '__inline_Dos_ReadLink' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1239 |     return (IPTR)ReadLink(arg_port, arg_lock, arg_path, arg_buffer, arg_size);
+      |                  ^~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1123:108: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1123 | static inline LONG __inline_Dos_ReadLink(struct MsgPort * __arg1, BPTR __arg2, CONST_STRPTR __arg3, STRPTR __arg4, ULONG __arg5, APTR __DOSBase)
+      |                                                                                                     ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_Fault':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1276:18: warning: passing argument 3 of '__inline_Dos_Fault' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1276 |     return (IPTR)Fault(arg_code, arg_header, arg_buffer, arg_len);
+      |                  ^~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1208:80: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1208 | static inline BOOL __inline_Dos_Fault(LONG __arg1, CONST_STRPTR __arg2, STRPTR __arg3, LONG __arg4, APTR __DOSBase)
+      |                                                                         ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_GetCurrentDirName':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1386:18: warning: passing argument 1 of '__inline_Dos_GetCurrentDirName' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1386 |     return (IPTR)GetCurrentDirName(arg_buf, arg_len);
+      |                  ^~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1463:58: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1463 | static inline BOOL __inline_Dos_GetCurrentDirName(STRPTR __arg1, LONG __arg2, APTR __DOSBase)
+      |                                                   ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_GetPrompt':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1408:18: warning: passing argument 1 of '__inline_Dos_GetPrompt' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1408 |     return (IPTR)GetPrompt(arg_buf, arg_len);
+      |                  ^~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:1525:50: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1525 | static inline BOOL __inline_Dos_GetPrompt(STRPTR __arg1, LONG __arg2, APTR __DOSBase)
+      |                                           ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_ReadItem':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1652:18: warning: passing argument 1 of '__inline_Dos_ReadItem' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1652 |     return (IPTR)ReadItem(arg_buffer, arg_maxchars, arg_input);
+      |                  ^~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:2125:49: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2125 | static inline LONG __inline_Dos_ReadItem(STRPTR __arg1, LONG __arg2, struct CSource * __arg3, APTR __DOSBase)
+      |                                          ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_ParsePattern':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1669:18: warning: passing argument 2 of '__inline_Dos_ParsePattern' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1669 |     return (IPTR)ParsePattern(arg_Source, arg_Dest, arg_DestLength);
+      |                  ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:2204:74: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2204 | static inline LONG __inline_Dos_ParsePattern(CONST_STRPTR __arg1, STRPTR __arg2, LONG __arg3, APTR __DOSBase)
+      |                                                                   ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_AddPart':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1700:18: warning: passing argument 1 of '__inline_Dos_AddPart' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1700 |     return (IPTR)AddPart(arg_dirname, arg_filename, arg_size);
+      |                  ^~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:2282:48: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2282 | static inline BOOL __inline_Dos_AddPart(STRPTR __arg1, CONST_STRPTR __arg2, ULONG __arg3, APTR __DOSBase)
+      |                                         ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_GetVar':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1735:18: warning: passing argument 2 of '__inline_Dos_GetVar' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1735 |     return (IPTR)GetVar(arg_name, arg_buffer, arg_size, arg_flags);
+      |                  ^~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:2347:68: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2347 | static inline LONG __inline_Dos_GetVar(CONST_STRPTR __arg1, STRPTR __arg2, LONG __arg3, LONG __arg4, APTR __DOSBase)
+      |                                                             ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_dos_ParsePatternNoCase':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:1775:18: warning: passing argument 2 of '__inline_Dos_ParsePatternNoCase' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1775 |     return (IPTR)ParsePatternNoCase(arg_Source, arg_Dest, arg_DestLength);
+      |                  ^~~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/dos.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:16:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/dos.h:2504:80: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2504 | static inline LONG __inline_Dos_ParsePatternNoCase(CONST_STRPTR __arg1, STRPTR __arg2, LONG __arg3, APTR __DOSBase)
+      |                                                                         ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_graphics_OpenMonitor':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:3736:39: warning: passing argument 1 of '__inline_Graphics_OpenMonitor' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3736 |     return m68k_native_out(ctx, (APTR)OpenMonitor(arg_monitor_name, arg_display_id));
+      |                                       ^~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/graphics.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:20:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/graphics.h:1915:73: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1915 | static inline struct MonitorSpec * __inline_Graphics_OpenMonitor(STRPTR __arg1, ULONG __arg2, APTR __GfxBase)
+      |                                                                  ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_graphics_ReadPixelLine8':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:3792:18: warning: passing argument 5 of '__inline_Graphics_ReadPixelLine8' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3792 |     return (IPTR)ReadPixelLine8(arg_rp, arg_xstart, arg_ystart, arg_width, arg_array, arg_tempRP);
+      |                  ^~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/graphics.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:20:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/graphics.h:2011:126: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2011 | static inline LONG __inline_Graphics_ReadPixelLine8(struct RastPort * __arg1, WORD __arg2, WORD __arg3, WORD __arg4, UBYTE * __arg5, struct RastPort * __arg6, APTR __GfxBase)
+      |                                                                                                                      ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_graphics_WritePixelLine8':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:3804:18: warning: passing argument 5 of '__inline_Graphics_WritePixelLine8' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3804 |     return (IPTR)WritePixelLine8(arg_rp, arg_xstart, arg_ystart, arg_width, arg_array, arg_tempRP);
+      |                  ^~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/graphics.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:20:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/graphics.h:2031:127: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2031 | static inline LONG __inline_Graphics_WritePixelLine8(struct RastPort * __arg1, WORD __arg2, WORD __arg3, WORD __arg4, UBYTE * __arg5, struct RastPort * __arg6, APTR __GfxBase)
+      |                                                                                                                       ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_graphics_ReadPixelArray8':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:3817:18: warning: passing argument 6 of '__inline_Graphics_ReadPixelArray8' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3817 |     return (IPTR)ReadPixelArray8(arg_rp, arg_xstart, arg_ystart, arg_xstop, arg_ystop, arg_array, arg_temprp);
+      |                  ^~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/graphics.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:20:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/graphics.h:2051:140: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2051 | static inline WORD __inline_Graphics_ReadPixelArray8(struct RastPort * __arg1, WORD __arg2, WORD __arg3, WORD __arg4, WORD __arg5, UBYTE * __arg6, struct RastPort * __arg7, APTR __GfxBase)
+      |                                                                                                                                    ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_graphics_WritePixelArray8':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:3830:18: warning: passing argument 6 of '__inline_Graphics_WritePixelArray8' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3830 |     return (IPTR)WritePixelArray8(arg_rp, arg_xstart, arg_ystart, arg_xstop, arg_ystop, arg_array, arg_temprp);
+      |                  ^~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/graphics.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:20:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/graphics.h:2072:141: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2072 | static inline LONG __inline_Graphics_WritePixelArray8(struct RastPort * __arg1, WORD __arg2, WORD __arg3, WORD __arg4, WORD __arg5, UBYTE * __arg6, struct RastPort * __arg7, APTR __GfxBase)
+      |                                                                                                                                     ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_graphics_WriteChunkyPixels':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4198:5: warning: passing argument 6 of '__inline_Graphics_WriteChunkyPixels' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4198 |     WriteChunkyPixels(arg_rp, arg_xstart, arg_ystart, arg_xstop, arg_ystop, arg_array, arg_bytesperrow);
+      |     ^~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/graphics.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:20:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/graphics.h:2828:142: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2828 | static inline void __inline_Graphics_WriteChunkyPixels(struct RastPort * __arg1, LONG __arg2, LONG __arg3, LONG __arg4, LONG __arg5, UBYTE * __arg6, LONG __arg7, APTR __GfxBase)
+      |                                                                                                                                      ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_icon_FindToolType':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4421:39: warning: passing argument 2 of '__inline_Icon_FindToolType' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4421 |     return m68k_native_out(ctx, (APTR)FindToolType(arg_toolTypeArray, arg_typeName));
+      |                                       ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:103:86: note: expected 'STRPTR' {aka 'unsigned char * const'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  103 | static inline UBYTE * __inline_Icon_FindToolType(const STRPTR * __arg1, const STRPTR __arg2, APTR __IconBase)
+      |                                                                         ~~~~~~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_icon_MatchToolValue':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4429:18: warning: passing argument 1 of '__inline_Icon_MatchToolValue' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4429 |     return (IPTR)MatchToolValue(arg_typeString, arg_value);
+      |                  ^~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:119:57: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  119 | static inline BOOL __inline_Icon_MatchToolValue(UBYTE * __arg1, UBYTE * __arg2, APTR __IconBase)
+      |                                                 ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4429:18: warning: passing argument 2 of '__inline_Icon_MatchToolValue' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4429 |     return (IPTR)MatchToolValue(arg_typeString, arg_value);
+      |                  ^~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:119:73: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  119 | static inline BOOL __inline_Icon_MatchToolValue(UBYTE * __arg1, UBYTE * __arg2, APTR __IconBase)
+      |                                                                 ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_icon_BumpRevision':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4437:18: warning: passing argument 1 of '__inline_Icon_BumpRevision' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4437 |     return (IPTR)BumpRevision(arg_newname, arg_oldname);
+      |                  ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:135:58: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  135 | static inline UBYTE * __inline_Icon_BumpRevision(UBYTE * __arg1, UBYTE * __arg2, APTR __IconBase)
+      |                                                  ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4437:18: warning: passing argument 2 of '__inline_Icon_BumpRevision' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4437 |     return (IPTR)BumpRevision(arg_newname, arg_oldname);
+      |                  ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:135:74: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  135 | static inline UBYTE * __inline_Icon_BumpRevision(UBYTE * __arg1, UBYTE * __arg2, APTR __IconBase)
+      |                                                                  ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_icon_DeleteDiskObject':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4465:18: warning: passing argument 1 of '__inline_Icon_DeleteDiskObject' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4465 |     return (IPTR)DeleteDiskObject(arg_name);
+      |                  ^~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:196:59: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  196 | static inline BOOL __inline_Icon_DeleteDiskObject(UBYTE * __arg1, APTR __IconBase)
+      |                                                   ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_icon_DrawIconStateA':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4498:5: warning: passing argument 3 of '__inline_Icon_DrawIconStateA' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4498 |     DrawIconStateA(arg_rp, arg_icon, arg_label, arg_leftEdge, arg_topEdge, arg_state, arg_tags);
+      |     ^~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:259:110: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  259 | static inline void __inline_Icon_DrawIconStateA(struct RastPort * __arg1, struct DiskObject * __arg2, STRPTR __arg3, LONG __arg4, LONG __arg5, ULONG __arg6, struct TagItem * __arg7, APTR __IconBase)
+      |                                                                                                       ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_icon_GetIconRectangleA':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4511:23: warning: passing argument 3 of '__inline_Icon_GetIconRectangleA' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4511 |     IPTR _ret = (IPTR)GetIconRectangleA(arg_rp, arg_icon, arg_label, arg_rectangle, arg_tags);
+      |                       ^~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/icon.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:21:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/icon.h:288:113: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  288 | static inline BOOL __inline_Icon_GetIconRectangleA(struct RastPort * __arg1, struct DiskObject * __arg2, STRPTR __arg3, struct Rectangle * __arg4, struct TagItem * __arg5, APTR __IconBase)
+      |                                                                                                          ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_iffparse_IDtoStr':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4907:18: warning: passing argument 2 of '__inline_IFFParse_IDtoStr' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4907 |     return (IPTR)IDtoStr(arg_id, arg_buf);
+      |                  ^~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/iffparse.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:22:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/iffparse.h:665:68: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  665 | static inline STRPTR __inline_IFFParse_IDtoStr(LONG __arg1, STRPTR __arg2, APTR __IFFParseBase)
+      |                                                             ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_DisplayAlert':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:4966:18: warning: passing argument 2 of '__inline_Intuition_DisplayAlert' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4966 |     return (IPTR)DisplayAlert(arg_alertnumber, arg_string, arg_height);
+      |                  ^~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:147:74: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+  147 | static inline BOOL __inline_Intuition_DisplayAlert(ULONG __arg1, UBYTE * __arg2, UWORD __arg3, APTR __IntuitionBase)
+      |                                                                  ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_UnlockPubScreen':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:5523:5: warning: passing argument 1 of '__inline_Intuition_UnlockPubScreen' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5523 |     UnlockPubScreen(arg_name, arg_screen);
+      |     ^~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:1312:63: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1312 | static inline void __inline_Intuition_UnlockPubScreen(UBYTE * __arg1, struct Screen * __arg2, APTR __IntuitionBase)
+      |                                                       ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_NextPubScreen':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:5546:18: warning: passing argument 2 of '__inline_Intuition_NextPubScreen' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5546 |     return (IPTR)NextPubScreen(arg_screen, arg_namebuff);
+      |                  ^~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:1356:88: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1356 | static inline UBYTE * __inline_Intuition_NextPubScreen(struct Screen * __arg1, UBYTE * __arg2, APTR __IntuitionBase)
+      |                                                                                ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_SetDefaultPubScreen':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:5553:5: warning: passing argument 1 of '__inline_Intuition_SetDefaultPubScreen' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5553 |     SetDefaultPubScreen(arg_name);
+      |     ^~~~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:1372:67: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1372 | static inline void __inline_Intuition_SetDefaultPubScreen(UBYTE * __arg1, APTR __IntuitionBase)
+      |                                                           ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_GetDefaultPubScreen':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:5612:5: warning: passing argument 1 of '__inline_Intuition_GetDefaultPubScreen' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5612 |     GetDefaultPubScreen(arg_nameBuffer);
+      |     ^~~~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:1482:78: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1482 | static inline struct Screen * __inline_Intuition_GetDefaultPubScreen(UBYTE * __arg1, APTR __IntuitionBase)
+      |                                                                      ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_NewObjectA':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:5663:23: warning: passing argument 2 of '__inline_Intuition_NewObjectA' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5663 |     APTR _ret = (APTR)NewObjectA(arg_classPtr, arg_classID, arg_tagList);
+      |                       ^~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:1652:82: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 1652 | static inline APTR __inline_Intuition_NewObjectA(struct IClass * __arg1, UBYTE * __arg2, struct TagItem * __arg3, APTR __IntuitionBase)
+      |                                                                          ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_intuition_TimedDisplayAlert':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:5880:18: warning: passing argument 2 of '__inline_Intuition_TimedDisplayAlert' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5880 |     return (IPTR)TimedDisplayAlert(arg_alertnumber, arg_string, arg_height, arg_time);
+      |                  ^~~~~~~~~~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/intuition.h:44,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:23:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/intuition.h:2073:79: note: expected 'UBYTE *' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+ 2073 | static inline BOOL __inline_Intuition_TimedDisplayAlert(ULONG __arg1, UBYTE * __arg2, UWORD __arg3, ULONG __arg4, APTR __IntuitionBase)
+      |                                                                       ~~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_keymap_MapRawKey':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:6077:18: warning: passing argument 2 of '__inline_Keymap_MapRawKey' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 6077 |     return (IPTR)MapRawKey(arg_event, arg_buffer, arg_length, arg_keyMap);
+      |                  ^~~~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/keymap.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:24:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/keymap.h:54:81: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+   54 | static inline WORD __inline_Keymap_MapRawKey(struct InputEvent * __arg1, STRPTR __arg2, LONG __arg3, struct KeyMap * __arg4, APTR __KeymapBase)
+      |                                                                          ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c: In function 'thunk_keymap_MapANSI':
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:6088:18: warning: passing argument 1 of '__inline_Keymap_MapANSI' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 6088 |     return (IPTR)MapANSI(arg_string, arg_count, arg_buffer, arg_length, arg_keyMap);
+      |                  ^~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/keymap.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:24:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/keymap.h:72:51: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+   72 | static inline LONG __inline_Keymap_MapANSI(STRPTR __arg1, LONG __arg2, STRPTR __arg3, LONG __arg4, struct KeyMap * __arg5, APTR __KeymapBase)
+      |                                            ~~~~~~~^~~~~~
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:6088:18: warning: passing argument 3 of '__inline_Keymap_MapANSI' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 6088 |     return (IPTR)MapANSI(arg_string, arg_count, arg_buffer, arg_length, arg_keyMap);
+      |                  ^~~~~~~
+In file included from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/proto/keymap.h:40,
+                 from /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/source/rom/m68kemu/./m68kemu_thunks_gen.c:24:
+/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/AROS/Developer/include/inline/keymap.h:72:79: note: expected 'STRPTR' {aka 'unsigned char *'} but argument is of type 'CONST_STRPTR' {aka 'const unsigned char *'}
+   72 | static inline LONG __inline_Keymap_MapANSI(STRPTR __arg1, LONG __arg2, STRPTR __arg3, LONG __arg4, struct KeyMap * __arg5, APTR __KeymapBase)
+      |                                                                        ~~~~~~~^~~~~~
+Compiling  rom/m68kemu/m68kemu_moira.cpp 
+Compiling  bin/pc-x86_64-smp/gen/rom/m68kemu/m68kemu/m68kemu_end.c 
+Building Module  AROS/Libs/m68kemu.library ...
+aking libpng-fetch in workbench/libs/png
+Fetching   libpng-1.6.59 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/libpng-1.6.59.tar.gz...
+[MMAKE] Making libtiff-fetch in workbench/libs/tiff
+Fetching   tiff-4.7.2 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/tiff-4.7.2.tar.xz...
+[MMAKE] Making workbench-libs-utf8proc-fetch in workbench/libs/utf8proc
+Fetching   v2.12.0 ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/utf8proc/v2.12.0.tar.gz...
+[MMAKE] Making zlib-fetch in workbench/libs/z
+Fetching   zlib ...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/ports-sources/zlib.tar.gz...
+Trying     /home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build/bin/pc-x86_64-smp/Ports/zlib/zlib-aros.diff...
+[MMAKE] Making kernel-unixio-fd in arch/all-unix/hidd/unixio
+Generating AROS/Developer/SDK/fd/unixio_lib.fd
+[MMAKE] Making kernel-hidd-bus-fd in rom/hidds/base/bus
+Generating AROS/Developer/SDK/fd/bus_lib.fd
+[MMAKE] Making kernel-hidd-storage-fd in rom/hidds/base/storage
+Generating AROS/Developer/SDK/fd/storage_lib.fd
+[MMAKE] Making kernel-hidd-fd in rom/hidds/hidd
+Generating AROS/Developer/SDK/fd/hiddclass_lib.fd
+[MMAKE] Making kernel-hidd-gfx-fd in rom/hidds/gfx
+Generating AROS/Developer/SDK/fd/gfx_lib.fd
+[MMAKE] Making kernel-hidd-input-fd in rom/hidds/input
+Generating AROS/Developer/SDK/fd/inputclass_lib.fd
+[MMAKE] Making kernel-hidd-kbd-fd in rom/hidds/kbd
+Generating AROS/Developer/SDK/fd/keyboard_lib.fd
+[MMAKE] Making kernel-hidd-mouse-fd in rom/hidds/mouse
+Generating AROS/Developer/SDK/fd/mouse_lib.fd
+[MMAKE] Making kernel-hidd-pci-fd in rom/hidds/pci
+Generating AROS/Developer/SDK/fd/pci_lib.fd
+[MMAKE] Making kernel-bestcomm-chrp-ppc-efika-fd in arch/ppc-chrp/efika/bestcomm
+Generating AROS/Developer/SDK/fd/bestcomm_lib.fd
+[MMAKE] Making workbench-datatypes-jpeg-fd in workbench/classes/datatypes/jpeg
+Generating AROS/Developer/SDK/fd/jpeg_lib.fd
+[MMAKE] Making workbench-libs-m68kjit-x86_64 in arch/x86_64-all/m68kjit
+Compiling  arch/x86_64-all/m68kjit/m68kjit_backend.c 
+[MMAKE] Making workbench-libs-m68kjit in workbench/libs/m68kjit
+Makedepend  workbench/libs/m68kjit/m68kjit_translate.c ...
+Makedepend  workbench/libs/m68kjit/m68kjit_engine.c ...
+Compiling  workbench/libs/m68kjit/m68kjit_library.c 
+Compiling  workbench/libs/m68kjit/m68kjit_engine.c 
+Compiling  workbench/libs/m68kjit/m68kjit_translate.c 
+Building Module  AROS/Libs/m68kjit.library ...
+make: Leaving directory '/home/jaime/emu68k-memory/.work/a2-native-x86_64-codex/build'

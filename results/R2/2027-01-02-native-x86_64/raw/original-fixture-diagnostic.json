@@ -1,0 +1,13 @@
+{
+  "stage": "original",
+  "native_base_sha256": "2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596",
+  "probe_sha256": "271ea2071a318b51cfaa5794b838b79068390d0ebedfbc5fafc2c6eda74af028",
+  "probe_source_sha256": "4f35d3437a3c2eaf708e8dd2247604f927dfa1e3261c8951791a5d77cc8ccf1c",
+  "guest_sha256": "241883ee91c1749e6baf2405ee54494efb2a4bff1923d5799df9b1e8c1221e9e",
+  "libs": {
+    "m68kemu.library": "3e05b8782bc4eb9644176e1fbe14734f04af3d6a36b41dabd789a205dc537c5d",
+    "m68kjit.library": "5f8454ae940feef93faa50474c4b896990b3296b00f4fdeca36ec09749a23c0c"
+  },
+  "original-interpreter": "72c47c4c0d0893047f5f9ba6bbc2ee0c64d34085460aa50003daab2d515a0fd8",
+  "original-jit": "1882429361bb8ebf7baa3153584f1637bc5c90f6c05247e0931940ebdb72e3d6"
+}

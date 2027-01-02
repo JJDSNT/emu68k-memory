@@ -1,0 +1,596 @@
+{
+  "original-interpreter": {
+    "boots": [
+      {
+        "log": "native-runtime-original-interpreter-1-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 518.4817043530733,
+          "memory": 263.36177274174895,
+          "pressed": 270.3632310296854,
+          "file": 272.5506629343435
+        },
+        "free_byte_deficits": [
+          28912,
+          208,
+          224,
+          208,
+          208,
+          224,
+          208
+        ]
+      },
+      {
+        "log": "native-runtime-original-interpreter-2-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 595.1842974236913,
+          "memory": 264.60299368075226,
+          "pressed": 268.3693994200372,
+          "file": 283.72500377143433
+        },
+        "free_byte_deficits": [
+          28912,
+          208,
+          224,
+          208,
+          208,
+          224,
+          208
+        ]
+      },
+      {
+        "log": "native-runtime-original-interpreter-3-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 564.1118691228481,
+          "memory": 251.52282136810877,
+          "pressed": 266.6672253976768,
+          "file": 267.2237214837661
+        },
+        "free_byte_deficits": [
+          28912,
+          208,
+          224,
+          208,
+          208,
+          224,
+          208
+        ]
+      }
+    ],
+    "median_ms": {
+      "stack": 564.1118691228481,
+      "memory": 263.36177274174895,
+      "pressed": 268.3693994200372,
+      "file": 272.5506629343435
+    },
+    "engine_trace": [],
+    "availability": [
+      {
+        "log": "availability-original-interpreter-1-serial.log.txt",
+        "guest": {
+          "free": 30829792,
+          "largest": 16711672,
+          "total": 30867456,
+          "addr": 16777224,
+          "free_live": 14118112,
+          "largest_after": 16711672,
+          "retry_addr": 0,
+          "wrote": 1
+        },
+        "native_free_before": 579447712,
+        "native_free_after": 579418800,
+        "native_largest": 315133680
+      }
+    ],
+    "applications": [
+      {
+        "log": "applications-original-interpreter-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-make-original-interpreter-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-makeinfo-original-interpreter-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": []
+      },
+      {
+        "log": "relative-makeinfo-original-interpreter-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": []
+      },
+      {
+        "log": "make-ram-original-interpreter-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "makeinfo-ram-original-interpreter-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 0,
+        "output_bytes": 232,
+        "matched": true,
+        "retired": []
+      }
+    ]
+  },
+  "original-jit": {
+    "boots": [
+      {
+        "log": "native-runtime-original-jit-1-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 527.571699156875,
+          "memory": 268.4817043530733,
+          "pressed": 270.6858981880353,
+          "file": 264.8150320990965
+        },
+        "free_byte_deficits": [
+          174080,
+          608,
+          576,
+          592,
+          592,
+          608,
+          576
+        ]
+      },
+      {
+        "log": "native-runtime-original-jit-2-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 496.59732814830954,
+          "memory": 261.66797968454046,
+          "pressed": 266.50379657721385,
+          "file": 260.3697681825039
+        },
+        "free_byte_deficits": [
+          174080,
+          608,
+          576,
+          592,
+          592,
+          608,
+          576
+        ]
+      },
+      {
+        "log": "native-runtime-original-jit-3-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 512.0685898188035,
+          "memory": 336.24599808913996,
+          "pressed": 287.4964380898104,
+          "file": 277.18366047033976
+        },
+        "free_byte_deficits": [
+          174080,
+          608,
+          576,
+          592,
+          592,
+          608,
+          576
+        ]
+      }
+    ],
+    "median_ms": {
+      "stack": 512.0685898188035,
+      "memory": 268.4817043530733,
+      "pressed": 270.6858981880353,
+      "file": 264.8150320990965
+    },
+    "engine_trace": [
+      {
+        "retired": 131078,
+        "blocks": 4,
+        "translated": 10
+      },
+      {
+        "retired": 30,
+        "blocks": 18,
+        "translated": 33
+      }
+    ],
+    "availability": [
+      {
+        "log": "availability-original-jit-1-serial.log.txt",
+        "guest": {
+          "free": 30829792,
+          "largest": 16711672,
+          "total": 30867456,
+          "addr": 16777224,
+          "free_live": 14118112,
+          "largest_after": 16711672,
+          "retry_addr": 0,
+          "wrote": 1
+        },
+        "native_free_before": 579447712,
+        "native_free_after": 579273648,
+        "native_largest": 315133776
+      }
+    ],
+    "applications": [
+      {
+        "log": "applications-original-jit-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-make-original-jit-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-makeinfo-original-jit-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": [
+          22437
+        ]
+      },
+      {
+        "log": "relative-makeinfo-original-jit-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": [
+          20116
+        ]
+      },
+      {
+        "log": "make-ram-original-jit-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "makeinfo-ram-original-jit-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 0,
+        "output_bytes": 232,
+        "matched": true,
+        "retired": [
+          87421
+        ]
+      }
+    ]
+  },
+  "experimental-interpreter": {
+    "boots": [
+      {
+        "log": "native-runtime-experimental-interpreter-1-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 427.4744799611123,
+          "memory": 363.64504936388477,
+          "pressed": 423.4708929080273,
+          "file": 157.30233493689133
+        },
+        "free_byte_deficits": [
+          28928,
+          208,
+          208,
+          224,
+          208,
+          208,
+          208
+        ]
+      },
+      {
+        "log": "native-runtime-experimental-interpreter-2-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 475.2686099331199,
+          "memory": 406.75338171943883,
+          "pressed": 461.26150287467107,
+          "file": 172.2363767411455
+        },
+        "free_byte_deficits": [
+          28912,
+          208,
+          208,
+          208,
+          208,
+          208,
+          208
+        ]
+      },
+      {
+        "log": "native-runtime-experimental-interpreter-3-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 455.24564608860356,
+          "memory": 500.4056387133542,
+          "pressed": 548.2944735915788,
+          "file": 170.78814596288908
+        },
+        "free_byte_deficits": [
+          28912,
+          208,
+          208,
+          208,
+          208,
+          208,
+          208
+        ]
+      }
+    ],
+    "median_ms": {
+      "stack": 455.24564608860356,
+      "memory": 406.75338171943883,
+      "pressed": 461.26150287467107,
+      "file": 170.78814596288908
+    },
+    "engine_trace": [],
+    "availability": [
+      {
+        "log": "availability-experimental-interpreter-1-serial.log.txt",
+        "guest": {
+          "free": 571616480,
+          "largest": 294776824,
+          "total": 813477888,
+          "addr": 0,
+          "free_live": 0,
+          "largest_after": 294776824,
+          "retry_addr": 11496672,
+          "wrote": 0
+        },
+        "native_free_before": 579431296,
+        "native_free_after": 579402384,
+        "native_largest": 315133696
+      },
+      {
+        "log": "availability-diagnostic-experimental-interpreter-1-serial.log.txt",
+        "guest": {
+          "free": 571616480,
+          "largest": 294776824,
+          "total": 813477888,
+          "addr": 0,
+          "free_live": 0,
+          "largest_after": 294776824,
+          "retry_addr": 11496672,
+          "wrote": 0
+        },
+        "native_free_before": 579431328,
+        "native_free_after": 579402416,
+        "native_largest": 315133680
+      },
+      {
+        "log": "availability-class-boundary-experimental-interpreter-1-serial.log.txt",
+        "guest": {
+          "free": 571616480,
+          "largest": 294776824,
+          "total": 813477888,
+          "addr": 0,
+          "free_live": 0,
+          "largest_after": 294776824,
+          "retry_addr": 16842760,
+          "wrote": 0
+        },
+        "native_free_before": 579431280,
+        "native_free_after": 579402368,
+        "native_largest": 315133712
+      }
+    ],
+    "applications": [
+      {
+        "log": "applications-experimental-interpreter-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-make-experimental-interpreter-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-makeinfo-experimental-interpreter-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": []
+      },
+      {
+        "log": "relative-makeinfo-experimental-interpreter-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": []
+      },
+      {
+        "log": "make-ram-experimental-interpreter-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "makeinfo-ram-experimental-interpreter-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 0,
+        "output_bytes": 232,
+        "matched": true,
+        "retired": []
+      }
+    ]
+  },
+  "experimental-jit": {
+    "boots": [
+      {
+        "log": "native-runtime-experimental-jit-1-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 384.9134246299804,
+          "memory": 381.2149047084262,
+          "pressed": 425.6013342496522,
+          "file": 163.1019628220386
+        },
+        "free_byte_deficits": [
+          174192,
+          592,
+          592,
+          608,
+          592,
+          592,
+          576
+        ]
+      },
+      {
+        "log": "native-runtime-experimental-jit-2-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 384.18260446873063,
+          "memory": 384.8681674181599,
+          "pressed": 433.4216128329338,
+          "file": 151.9393553361605
+        },
+        "free_byte_deficits": [
+          174176,
+          608,
+          608,
+          592,
+          592,
+          592,
+          576
+        ]
+      },
+      {
+        "log": "native-runtime-experimental-jit-3-serial.log.txt",
+        "elapsed_ms": {
+          "stack": 370.77557451516117,
+          "memory": 380.2309793995877,
+          "pressed": 456.9327343736905,
+          "file": 153.409376623812
+        },
+        "free_byte_deficits": [
+          174176,
+          576,
+          592,
+          576,
+          592,
+          576,
+          592
+        ]
+      }
+    ],
+    "median_ms": {
+      "stack": 384.18260446873063,
+      "memory": 381.2149047084262,
+      "pressed": 433.4216128329338,
+      "file": 153.409376623812
+    },
+    "engine_trace": [
+      {
+        "retired": 131078,
+        "blocks": 4,
+        "translated": 10
+      },
+      {
+        "retired": 80,
+        "blocks": 47,
+        "translated": 91
+      }
+    ],
+    "availability": [
+      {
+        "log": "availability-experimental-jit-1-serial.log.txt",
+        "guest": {
+          "free": 569883872,
+          "largest": 293662712,
+          "total": 813477888,
+          "addr": 0,
+          "free_live": 0,
+          "largest_after": 293662712,
+          "retry_addr": 11496672,
+          "wrote": 0
+        },
+        "native_free_before": 579431360,
+        "native_free_after": 579257184,
+        "native_largest": 315133712
+      },
+      {
+        "log": "availability-diagnostic-experimental-jit-1-serial.log.txt",
+        "guest": {
+          "free": 569883872,
+          "largest": 293662712,
+          "total": 813477888,
+          "addr": 0,
+          "free_live": 0,
+          "largest_after": 293662712,
+          "retry_addr": 11496672,
+          "wrote": 0
+        },
+        "native_free_before": 579431312,
+        "native_free_after": 579257104,
+        "native_largest": 315133680
+      },
+      {
+        "log": "availability-class-boundary-experimental-jit-1-serial.log.txt",
+        "guest": {
+          "free": 569883872,
+          "largest": 293662712,
+          "total": 813477888,
+          "addr": 0,
+          "free_live": 0,
+          "largest_after": 293662712,
+          "retry_addr": 16842760,
+          "wrote": 0
+        },
+        "native_free_before": 579431312,
+        "native_free_after": 579257104,
+        "native_largest": 315133712
+      }
+    ],
+    "applications": [
+      {
+        "log": "applications-experimental-jit-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-make-experimental-jit-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "dos-makeinfo-experimental-jit-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": [
+          22437
+        ]
+      },
+      {
+        "log": "relative-makeinfo-experimental-jit-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 2,
+        "output_bytes": -1,
+        "matched": false,
+        "retired": [
+          20116
+        ]
+      },
+      {
+        "log": "make-ram-experimental-jit-1-serial.log.txt",
+        "stop": "timeout"
+      },
+      {
+        "log": "makeinfo-ram-experimental-jit-1-serial.log.txt",
+        "stop": "marker",
+        "application": "makeinfo",
+        "exit": 0,
+        "output_bytes": 232,
+        "matched": true,
+        "retired": [
+          87421
+        ]
+      }
+    ]
+  }
+}

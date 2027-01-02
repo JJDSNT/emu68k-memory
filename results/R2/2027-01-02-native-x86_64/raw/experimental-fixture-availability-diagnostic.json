@@ -1,0 +1,31 @@
+{
+  "stage": "experimental",
+  "native_base_sha256": "2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596",
+  "probe_sha256": "2d4943d90b3c0bbb1291a7898397b5f1a57ea517d9cd2bdde3efba17153759d0",
+  "probe_source_sha256": "5bed9e59711fed8286a9dc9fc7d9578a184852cb987c4907f0861b372082cf85",
+  "memory_source_sha256": "a33982936f3e3ceb91884d93b133848f2e2411efd9fad8da3dfecf7df8f44529",
+  "guest_sha256": "2d0dfb8bd78929abfcfb39b4d955251b0d3da4600857b24c5cd3315a560c434b",
+  "guest_fixtures": {
+    "R2Stack": "1d883e54f20de798d4b48272c08ac2b635bc1d7549d702062311df4ade439191",
+    "R2File": "dd37d6143fcc958954c1fb9268a3a9df278b351a3b23ce8ef68396fa534aca74"
+  },
+  "candidate_kernel_sha256": "7b64afa28217cbac25f0110b0844fd18224a7041d0df3cbbe9e87552fd36060a",
+  "libs": {
+    "m68kemu.library": "bdf7cf43698f5cced8ec58e0391123611a87ac2711b3c502d8d7397a1dbe8f93",
+    "m68kjit.library": "1a8fe0235a551ae7322ebab7f732775d498ac974f037c2265a0753a4be8b31e1"
+  },
+  "runtime_libs": {
+    "asl.library": "9213db889834c7e07be38f304ebc06dc6b66b24794896329782ce68b416043d9",
+    "commodities.library": "3e0716333f03f2dc9fca61d230c61d5b6c4fd995617aee5e225d7da887bf35e5",
+    "coolimages.library": "cec8172a90a5ec30fef53c2b065e617a1402e5c659f26d725047f8df68428476",
+    "cybergraphics.library": "8060b5bb22098df694b2417f350be15b0bc0597f221965f17a7b7b8a0ac671bb",
+    "datatypes.library": "0948e133d949b5b89a6f4542acbe4b59d18dae1f11a740693970fe5de8709c84",
+    "diskfont.library": "c11a34c5439acc43120c9ad8bd98d5abb248a722508caa2b13078c771dac4480",
+    "icon.library": "c6cf37c0b34b582fe3d14ffc5b816fba53a0654b9dfa2df0f6b2f2b7c3068a61",
+    "iffparse.library": "9778c40d70d7a40af6aad7af887f53bc64fb254bce30f8d45dd9593e261c659c",
+    "locale.library": "14706762ad716c384dc691dfd3a9f6623ffc6e30259cc3b1bdf62f76d2d1fe0d",
+    "workbench.library": "2bab5d67b5f3c86ee47dfd2d926b7432e1cbb39399eed9d6815da3e29c091456"
+  },
+  "experimental-interpreter": "ac328f8e6726eb80e742d65b453b39546f806a683f8377cfeac9878d602b9b9f",
+  "experimental-jit": "4a65a9f8b12fefda272e99112950b0771b1665d7808f185b804c131165fff2eb"
+}

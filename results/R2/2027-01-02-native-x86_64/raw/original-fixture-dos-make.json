@@ -1,0 +1,32 @@
+{
+  "stage": "original",
+  "native_base_sha256": "2cba923739c83ec45f3a30559f03ccea4742d460860aecf547cdb4bcea987596",
+  "probe_sha256": "407116b31459ee44bf59c4411f848b74318543aa9f02cebad72c988cd95db343",
+  "probe_source_sha256": "c878a28d2585e215d2718e3233276544238b136c8090b52b92af352c5e4c36bb",
+  "guest_sha256": "241883ee91c1749e6baf2405ee54494efb2a4bff1923d5799df9b1e8c1221e9e",
+  "libs": {
+    "m68kemu.library": "3e05b8782bc4eb9644176e1fbe14734f04af3d6a36b41dabd789a205dc537c5d",
+    "m68kjit.library": "5f8454ae940feef93faa50474c4b896990b3296b00f4fdeca36ec09749a23c0c"
+  },
+  "runtime_libs": {
+    "asl.library": "9213db889834c7e07be38f304ebc06dc6b66b24794896329782ce68b416043d9",
+    "commodities.library": "3e0716333f03f2dc9fca61d230c61d5b6c4fd995617aee5e225d7da887bf35e5",
+    "coolimages.library": "cec8172a90a5ec30fef53c2b065e617a1402e5c659f26d725047f8df68428476",
+    "cybergraphics.library": "8060b5bb22098df694b2417f350be15b0bc0597f221965f17a7b7b8a0ac671bb",
+    "datatypes.library": "0948e133d949b5b89a6f4542acbe4b59d18dae1f11a740693970fe5de8709c84",
+    "diskfont.library": "c11a34c5439acc43120c9ad8bd98d5abb248a722508caa2b13078c771dac4480",
+    "icon.library": "c6cf37c0b34b582fe3d14ffc5b816fba53a0654b9dfa2df0f6b2f2b7c3068a61",
+    "iffparse.library": "9778c40d70d7a40af6aad7af887f53bc64fb254bce30f8d45dd9593e261c659c",
+    "locale.library": "14706762ad716c384dc691dfd3a9f6623ffc6e30259cc3b1bdf62f76d2d1fe0d",
+    "workbench.library": "2bab5d67b5f3c86ee47dfd2d926b7432e1cbb39399eed9d6815da3e29c091456"
+  },
+  "applications": {
+    "GNUMake": "8a8b0a34ce50657681eec76d38990ccb7fd5d4188e98e29a52f382968eac1802",
+    "MakeInfo": "6d8b27013dc83bf0b6b4efe02ce7c9b6cdbd5a686d51dc8f6eaa5f8019c97f23",
+    "R2Makefile": "9dc14ae01d6b6ff309b22a8737578cfd5c7d55d1845c0027ba66fe798e505a54",
+    "R2Manual": "5f0e45458753e87a7afb14f7b1c15338a0216bc3c66cda31a5c72e8488c6923a"
+  },
+  "application": "make",
+  "original-interpreter": "7d865aec5b252dcd68323dde5f0ed2257d82093512a00dc7cadd1842d86a8d18",
+  "original-jit": "f5ea0885e966d5e79380bf8e3fd9f5ababcc58e0bea6a52e35c74930e4f36bfd"
+}

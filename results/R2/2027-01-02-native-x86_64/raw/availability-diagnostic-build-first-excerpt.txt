@@ -1,0 +1,1 @@
+135:$HOME/emu68k-memory/.work/a2-native-x86_64-codex/source/arch/x86_64-pc/kernel/mapglobal.c:786:9: warning: implicit declaration of function 'bug'; did you mean 'Debug'? [-Wimplicit-function-declaration]

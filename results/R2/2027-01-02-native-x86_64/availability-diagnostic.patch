@@ -1,0 +1,28 @@
+--- a/arch/x86_64-pc/kernel/mapglobal.c
++++ b/arch/x86_64-pc/kernel/mapglobal.c
+@@ -11,6 +11,7 @@
+ #include <exec_platform.h>       /* IDNESTCOUNT_GET */
+ 
+ #include "kernel_base.h"
++#include "kernel_debug.h"
+ #include "kernel_intern.h"
+ 
+ #if defined(__AROSEXEC_SMP__)
+@@ -783,6 +784,9 @@
+     if (size == PAGE_SIZE) flags |= MEMF_HWALIGNED;
+     r->raw = AllocMem(r->bytes, flags);
+     if (!r->raw) {
++        _bug(KB, "[r2-avail] donor refused bytes=%lu free=%lu largest=%lu\n",
++            (unsigned long)r->bytes, (unsigned long)AvailMem(MEMF_PUBLIC),
++            (unsigned long)AvailMem(MEMF_PUBLIC | MEMF_LARGEST));
+         FreeMem(r, sizeof(*r));
+         return A3_NOMEM;
+     }
+@@ -793,6 +797,7 @@
+     r2_mappings = r;
+     IPTR phys = ((IPTR)r->raw + MAP_4K_MASK) & ~(IPTR)MAP_4K_MASK;
+     if (!a3_private_map((APTR)base, (APTR)phys, size, MAP_Readable | MAP_Writable, KB, TRUE, 0)) {
++        _bug(KB, "[r2-avail] map refused bytes=%lu\n", (unsigned long)size);
+         if (r2_unmap(base, size, KB)) {
+             r2_mappings = r->next;
+             FreeMem(r->raw, r->bytes);

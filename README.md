@@ -33,11 +33,26 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 | Area | Original | A3 experiment |
 | --- | --- | --- |
-| Capacity | The current emulator requests 32 MiB per context. | The standalone kernel fixture grows and trims virtual capacity in place, and can reserve a separate extent if adjacency is unavailable. Guest integration is a future stage. |
+| Capacity | The current emulator requests 32 MiB per context. | The standalone kernel fixture grows and trims virtual capacity in place, and can reserve a separate extent if adjacency is unavailable. |
 | Physical backing | Native allocation and MMU primitives qualified in A2. | Commits and returns accounted TLSF pages independently of reserved capacity. In A3.5, the guarded slot returns empty table pages after synchronous invalidation and uses a direct TLSF fit without a staging allocation. |
 | Native coexistence | Ordinary allocation and mixed lifetimes recovered free and largest counters in all control boots. | Same outcomes under the tested loads, including concurrent elastic callers under bounded pressure. TCG timing differences remain inconclusive. |
 
-The roadmap covers AArch64 and the 1 GiB Raspberry Pi 3B profile, then interpreter and JIT integration, then optional shared Amiga environments. Future guest `AvailMem()`, `AllocMem()` and `FreeMem()` must reflect resources AROS can actually provide within guest constraints. A4, R2, R3 and upstream work require separate owner authorization. [Roadmap](docs/roadmap.md) · [Evidence index](results/README.md) · [Revised design](docs/dynamic-guest-address-space.md) · [Research rules](AGENTS.md)
+On standalone x86_64 in QEMU TCG, the R2 prototype held 40 MiB and
+35 MiB of Fast RAM in one guest at the same time, then released both
+extensions at a stable base. The original 32 MiB arena refused the first
+request. This result held in both the interpreter and JIT, with and
+without 192 MiB of competing native allocations. A separate pressure
+test found that the elastic guest advertised a larger block than the
+native allocator would supply. GNU makeinfo generated the expected
+output in both modes on RAM:. The FAT fixture lacks an operation
+makeinfo needs, and other application coverage remains incomplete.
+[R2 comparison](results/R2/2027-01-02-native-x86_64/RESULTS.md)
+
+The roadmap tracks R2 completion, AArch64 replication including the
+1 GiB Raspberry Pi 3B, and optional shared Amiga environments.
+A4, R3 and upstream work require separate owner authorization.
+[Roadmap](docs/roadmap.md) · [Evidence index](results/README.md) ·
+[Revised design](docs/dynamic-guest-address-space.md) · [Research rules](AGENTS.md)
 
 ## Documents
 

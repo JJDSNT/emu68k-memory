@@ -1,0 +1,8 @@
+ Volume in drive : is AROS       
+ Volume Serial Number is 2E1D-442E
+Directory for ::/C
+
+R2MANUAL           134 2027-01-02   5:42  R2Manual
+        1 file                  134 bytes
+                        180 471 808 bytes free
+

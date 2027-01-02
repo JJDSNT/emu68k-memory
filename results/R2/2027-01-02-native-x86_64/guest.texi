@@ -1,0 +1,10 @@
+\input texinfo
+@setfilename r2.info
+@settitle R2 fixture
+
+@node Top
+@top R2 fixture
+
+A small manual generated in the 68k guest.
+
+@bye

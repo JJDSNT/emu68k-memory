@@ -1,0 +1,2 @@
+qemu-system-x86_64: warning: Large machine and max_ram_below_4g (268435456) not a multiple of 1G; possible bad performance.
+qemu-system-x86_64: terminating on signal 15 from pid 380 (rtk)
