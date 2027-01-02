@@ -31,7 +31,7 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The current review covers guest RAM that can grow and shrink in both virtual capacity and physical backing. The revised proposal keeps Chip RAM dense, extends the primary Fast RAM window when possible, and adds independent extents when adjacent addresses are occupied. Related execution contexts can explicitly share one guest address space. The proposal compares translation and buffer costs with software segmentation. [Revised design and comparison](docs/dynamic-guest-address-space.md) · [Native service background](docs/native-virtual-memory-proposal.md)
+The owner approved the architectural direction and authorized A3 on native x86_64. A3 tests virtual reservation, accounted TLSF backing, growth and contraction without moving live addresses, and infrastructure costs. The revised design keeps Chip RAM dense and adds independent Fast RAM extents when adjacent addresses are occupied. [Roadmap](docs/roadmap.md) · [A3 plan](results/A3/2027-01-02-native-x86_64/PLAN.md) · [Revised design](docs/dynamic-guest-address-space.md)
 
 A1 and A2 remain the evidence base. Standalone x86_64 and AArch64 are the architectural reference, with hosted results providing complementary evidence. Follow the research operating rules. Kernel implementation, R2 and upstream PRs require separate owner authorization. [Evidence index](results/README.md) · [A2 work order](docs/agent-execution-plan-a2.md) · [Native-reference amendment](docs/a2-native-reference-amendment.md) · [AGENTS.md](AGENTS.md)
 
