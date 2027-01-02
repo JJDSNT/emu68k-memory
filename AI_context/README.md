@@ -1,5 +1,12 @@
 # Research handoff
 
+2027-01-02. The owner accepted the experimental extension of A2 and requested
+an architectural proposal. The proposal covers a generic native reservation
+service over Exec/TLSF and the existing MMUs, its Chip/Fast composition, and
+the comparison with software segmentation. This stage is for design review.
+Kernel changes, R2 and upstream PRs require separate authorization.
+[Proposal](../docs/native-virtual-memory-proposal.md)
+
 2027-01-01 A2 resumed by owner for native elasticity prerequisites; latest
 [report](../results/A2/2027-01-01-native-elastic-primitives/RESULTS.md) and
 [alternative matrix](../results/A2/2027-01-01-native-elastic-primitives/DESIGN-COMPARISON.md).

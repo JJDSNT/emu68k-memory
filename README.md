@@ -2,7 +2,7 @@
 
 An independent research project on memory efficiency and integration between the native AROS environment and emulated Amiga 68k applications.
 
-**Status: research only — 31 December 2026.** [Campaign A1 evidence](results/A1/2026-12-31-linux-x86_64-d96306948f/RESULTS.md) is available for independent review. Fixed native cost and selected interpreter contracts at native addresses above 4 GiB were measured. Clipboard failed in both arms; performance and broader compatibility remain unqualified. No elastic-memory implementation has been selected and no upstream changes are proposed.
+**Status as of 2 January 2027.** The owner accepted the A2 experimental extension. Standalone AROS in QEMU/TCG demonstrated stable virtual offsets across backing replacement and return of backing to Exec on x86_64 and AArch64. Independent virtual reservation remains the open system contract. The architectural proposal is ready for owner review. [A2 results](results/A2/2027-01-01-native-elastic-primitives/RESULTS.md) · [Native virtual reservation proposal](docs/native-virtual-memory-proposal.md)
 
 ## Motivation
 
@@ -31,7 +31,9 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 
 ## Running the research with an agent
 
-The current work order is [A2 — native memory capabilities and placement qualification](docs/agent-execution-plan-a2.md), informed by independent review of [A1](docs/agent-execution-plan.md). Its primary question is whether stable virtual addresses can coexist with incremental, natively accounted backing. A2 hosted partial experiments are published; the [native-reference amendment](docs/a2-native-reference-amendment.md) prioritizes standalone x86_64 and AArch64 for architectural qualification. Hosted remains complementary. Native runtime qualification is pending. See [results](results/README.md) for measured A1 outcomes and subsequent evidence; follow [AGENTS.md](AGENTS.md). Owner review is required before any R2 elastic-memory implementation.
+The current review concerns a generic AROS service that owns virtual ranges and obtains backing through Exec and TLSF. The proposal compares a single native window with dense Chip RAM and elastic Fast RAM against segmented Fast RAM. It covers mapping and reclamation, interpreter and JIT access, and native buffer lifetime. [Proposal and comparison](docs/native-virtual-memory-proposal.md)
+
+A1 and A2 remain the evidence base. Standalone x86_64 and AArch64 are the architectural reference, with hosted results providing complementary evidence. Follow the research operating rules. Kernel implementation, R2 and upstream PRs require separate owner authorization. [Evidence index](results/README.md) · [A2 work order](docs/agent-execution-plan-a2.md) · [Native-reference amendment](docs/a2-native-reference-amendment.md) · [AGENTS.md](AGENTS.md)
 
 ## Documents
 
