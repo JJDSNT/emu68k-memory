@@ -1,5 +1,15 @@
 # Research handoff
 
+2027-01-02 A3.4 extension is complete for owner review. The 17 standalone PC
+boots include nine primary boots, two under overlapping pressure and
+concurrency, and six matched conventional-only boots. Aligned TLSF payload
+charge fell from 8 KiB to 4 KiB per page. The table policy retained 264 KiB
+across 16 sparse regions. No conventional allocation failed unexpectedly. A
+pressure timing signal after elastic activity remains unresolved. The owned
+workspace retains the private `codex/a34-native` source and boot artifacts.
+A4, R2, R3 and upstream work await the owner.
+[A3.4 report](../results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md)
+
 2027-01-02 A3 native PC SMP is ready for owner review. Three baseline and three
 private candidate boots completed. Reservation without payload, accounted TLSF
 commit/decommit, stable extension and trim, and separate extent fallback passed.

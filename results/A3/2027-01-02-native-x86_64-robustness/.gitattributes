@@ -1,0 +1,2 @@
+raw/*.txt -text -whitespace
+kernel.patch -whitespace

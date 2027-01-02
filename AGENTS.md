@@ -18,4 +18,10 @@ reference images are read-only.
 
 ## Active research assignment
 
-Campaign A1 has reached independent review. When the owner asks an agent to continue, use [campaign A2 — native memory capabilities and placement qualification](docs/agent-execution-plan-a2.md) as the current work order. Preserve A1 and its original plan/evidence. Follow A2's staged gates, independent work items, evidence format and stop point. Apply the [native-reference amendment](docs/a2-native-reference-amendment.md): standalone x86_64 and AArch64 are the primary architectural targets; hosted is complementary, not the architectural reference. Preserve the frozen hosted campaign and its partial results. Prioritize native memory capability qualification; clipboard/JIT/environment blockers must not halt independent research. Maintain [results index](results/README.md). Publish findings, including negative results and blockers, before requesting independent review. No production elastic-memory implementation or upstream change is authorized; stop before R2 until the owner reviews A2 and agrees to the next campaign.
+Follow the [consolidated roadmap](docs/roadmap.md) and preserve A1, A2 and the
+accepted A3.1–A3.3 artifacts. Standalone x86_64 and AArch64 are the primary
+architectural targets. The frozen hosted results provide complementary evidence.
+Maintain the [results index](results/README.md) and record negative findings
+and blockers. The [A3.4 extension](results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md)
+has reached its stop point for owner review. Further experiments, A4, R2, R3,
+production kernel changes and upstream PRs require explicit owner authorization.

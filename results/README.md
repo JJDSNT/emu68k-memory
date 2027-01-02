@@ -1,9 +1,13 @@
 # Research campaign results
 
-[A3 native x86_64 results](A3/2027-01-02-native-x86_64/RESULTS.md) cover virtual
+[A3.4 extension results](A3/2027-01-02-native-x86_64-robustness/RESULTS.md) compare
+original and experimental kernels in 17 standalone PC boots. Aligned backing,
+retained table memory, contended callers under pressure and timing limitations
+are recorded separately.
+
+[Accepted A3.1–A3.3 results](A3/2027-01-02-native-x86_64/RESULTS.md) cover virtual
 reservation, accounted TLSF backing, in-place growth and trim, and a separate
-extent after an adjacency collision. Functional gates passed in the bounded
-fixture. Performance and concurrency qualification remain partial.
+extent after an adjacency collision.
 
 This is the evidence index. A plan is not a runtime result. Keep completed, partial, inconclusive, failed and blocked campaigns visible.
 
@@ -17,5 +21,6 @@ Standalone native evidence is primary; the frozen hosted campaign is supplementa
 | A2 / standalone pc-x86_64 | Kernel/OS modules d96306948f; experimental FAT libraries | Closed for review; partial native qualification | [Report](A2/2027-01-01-pc-x86_64-d96306948f/RESULTS.md), [capabilities](A2/2027-01-01-pc-x86_64-d96306948f/CAPABILITIES.md), [comparison](A2/2027-01-01-pc-x86_64-d96306948f/DESIGN-COMPARISON.md), [reproduce](A2/2027-01-01-pc-x86_64-d96306948f/REPRODUCE.md), [publication](A2/2027-01-01-pc-x86_64-d96306948f/PUBLICATION.md) | Standalone QEMU TCG2CPUs: 210allocation/35lifetime checks PASS; 105ANY spans above4GiB; unchanged smpmmap 12800worker maps/0errors PASS. Separate virtual ownership/backing unqualified; generic page statistics unavailable; C++/native emulator/JIT blocked. Two boots, one complete; no R2. |
 | A2 / standalone raspi-aarch64 | Source study d96306948f; runtime experimental control reported8ccf1f6826, correspondence unqualified | Closed for review; scoped exploratory native qualification | [Report](A2/2027-01-01-raspi-aarch64-d96306948f/RESULTS.md), [capabilities](A2/2027-01-01-raspi-aarch64-d96306948f/CAPABILITIES.md), [reproduce](A2/2027-01-01-raspi-aarch64-d96306948f/REPRODUCE.md), [publication](A2/2027-01-01-raspi-aarch64-d96306948f/PUBLICATION.md) | Existing native image reused in an owned snapshot/COW. QEMU raspi3b1GiB,4CPUs visible, 210allocation/35lifetime checks PASS. Source-to-binary provenance unqualified; mapping/reservation/JIT NOT RUN; no hosted/native equivalence. |
 | A2 extension / native elastic primitives | Native PC pinned d96306948f; native AArch64 experimental control reported8ccf1f6826 | Closed for owner evaluation; partial primitives/JIT qualification | [Results](A2/2027-01-01-native-elastic-primitives/RESULTS.md), [capabilities](A2/2027-01-01-native-elastic-primitives/CAPABILITIES.md), [missing capabilities](A2/2027-01-01-native-elastic-primitives/MISSING-CAPABILITIES.md), [alternative matrix](A2/2027-01-01-native-elastic-primitives/DESIGN-COMPARISON.md), [reproduce](A2/2027-01-01-native-elastic-primitives/REPRODUCE.md), [publication](A2/2027-01-01-native-elastic-primitives/PUBLICATION.md) | Four boots/target:140alias/reclaim cycles each,35distinct physical replacements,12KiB backing return per cycle; first8KiB table cost retained. MEMF_VIRTUAL not sparse reservation; generic translation not alias-aware. Native JIT23checks/boot passes both, PC actual high span. Unbacked4GiB/provider integration NOT RUN; no R2. |
+| A3.4 extension | Standalone PC SMP x86_64, AROS `d96306948f915be86de7628784408d8e57e6074c`, private patch | Closed for owner review, bounded qualification | [Report](A3/2027-01-02-native-x86_64-robustness/RESULTS.md), [plan](A3/2027-01-02-native-x86_64-robustness/PLAN.md), [reproduce](A3/2027-01-02-native-x86_64-robustness/REPRODUCE.md), [raw](A3/2027-01-02-native-x86_64-robustness/raw/) | 17 boots completed. 8 KiB to 4 KiB warm charge, 264 KiB table retention, two concurrent callers under bounded pressure. Timing signal after elastic activity unresolved. |
 
 When executing a campaign, add a row for each actual campaign directory. Link its RESULTS.md (including raw evidence links), PLAN.md and REPRODUCE.md. Record exact revision and actual platform. Do not overwrite evidence from earlier runs. Keep status up to date and distinguish measured results from hypotheses.

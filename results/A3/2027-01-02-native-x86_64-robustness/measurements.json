@@ -1,0 +1,757 @@
+{
+  "summary_min_median_max": {
+    "baseline": {
+      "ordinary_pre_us_median_batch": [
+        58590.489,
+        60183.711,
+        61949.58
+      ],
+      "ordinary_post_us_median_batch": [
+        58266.984,
+        59364.052,
+        60900.283
+      ],
+      "ordinary_pressure_us_batch": [
+        56437.419,
+        56494.41,
+        56953.687
+      ],
+      "mixed_min_largest_over_free_pct": [
+        63.839,
+        63.839,
+        63.839
+      ],
+      "initial_free_bytes": [
+        792295328,
+        792295328,
+        792295328
+      ]
+    },
+    "padded": {
+      "ordinary_pre_us_median_batch": [
+        58440.47,
+        59080.776,
+        61147.522
+      ],
+      "ordinary_post_us_median_batch": [
+        58970.985,
+        61087.179,
+        61890.075
+      ],
+      "ordinary_pressure_us_batch": [
+        63521.011,
+        63891.45,
+        66176.939
+      ],
+      "mixed_min_largest_over_free_pct": [
+        63.84,
+        63.84,
+        63.84
+      ],
+      "initial_free_bytes": [
+        792283040,
+        792283040,
+        792283072
+      ]
+    },
+    "aligned": {
+      "ordinary_pre_us_median_batch": [
+        58054.946,
+        60099.063,
+        61539.751
+      ],
+      "ordinary_post_us_median_batch": [
+        60975.712,
+        61093.045,
+        61186.912
+      ],
+      "ordinary_pressure_us_batch": [
+        63052.515,
+        64007.107,
+        72493.672
+      ],
+      "mixed_min_largest_over_free_pct": [
+        63.84,
+        63.84,
+        63.84
+      ],
+      "initial_free_bytes": [
+        792283040,
+        792283040,
+        792283040
+      ]
+    },
+    "original-matched": {
+      "ordinary_pre_us_median_batch": [
+        57827.821,
+        60846.645,
+        61397.275
+      ],
+      "ordinary_post_us_median_batch": [
+        57676.126,
+        61094.722,
+        63411.22
+      ],
+      "ordinary_pressure_us_batch": [
+        63227.677,
+        64079.183,
+        66204.596
+      ],
+      "mixed_min_largest_over_free_pct": [
+        63.839,
+        63.839,
+        63.839
+      ],
+      "initial_free_bytes": [
+        792295328,
+        792295328,
+        792295376
+      ]
+    },
+    "candidate-matched": {
+      "ordinary_pre_us_median_batch": [
+        58903.937,
+        59742.034,
+        65956.52
+      ],
+      "ordinary_post_us_median_batch": [
+        58461.422,
+        60034.53,
+        60700.816
+      ],
+      "ordinary_pressure_us_batch": [
+        58050.755,
+        60147.673,
+        60422.568
+      ],
+      "mixed_min_largest_over_free_pct": [
+        63.84,
+        63.84,
+        63.84
+      ],
+      "initial_free_bytes": [
+        792283040,
+        792283040,
+        792283040
+      ]
+    }
+  },
+  "runs": {
+    "baseline-1": {
+      "ordinary_pre_us_median_batch": 60183.711,
+      "ordinary_post_us_median_batch": 58266.984,
+      "ordinary_pressure_us_batch": 56494.41,
+      "mixed_min_largest_over_free_pct": 63.839236,
+      "initial_free_bytes": 792295328,
+      "pressure": {
+        "held": 48,
+        "native_before": 792295328,
+        "native_pressure": 590968736,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792295328,
+        "largest_after": 530382880
+      }
+    },
+    "baseline-2": {
+      "ordinary_pre_us_median_batch": 58590.489,
+      "ordinary_post_us_median_batch": 59364.052,
+      "ordinary_pressure_us_batch": 56953.687,
+      "mixed_min_largest_over_free_pct": 63.839236,
+      "initial_free_bytes": 792295328,
+      "pressure": {
+        "held": 48,
+        "native_before": 792295328,
+        "native_pressure": 590968736,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792295328,
+        "largest_after": 530382880
+      }
+    },
+    "baseline-3": {
+      "ordinary_pre_us_median_batch": 61949.58,
+      "ordinary_post_us_median_batch": 60900.283,
+      "ordinary_pressure_us_batch": 56437.419,
+      "mixed_min_largest_over_free_pct": 63.839236,
+      "initial_free_bytes": 792295328,
+      "pressure": {
+        "held": 48,
+        "native_before": 792295328,
+        "native_pressure": 590968736,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792295328,
+        "largest_after": 530382880
+      }
+    },
+    "padded-1": {
+      "ordinary_pre_us_median_batch": 61147.522,
+      "ordinary_post_us_median_batch": 58970.985,
+      "ordinary_pressure_us_batch": 66176.939,
+      "mixed_min_largest_over_free_pct": 63.840321,
+      "initial_free_bytes": 792283072,
+      "pressure": {
+        "held": 48,
+        "native_before": 792012736,
+        "native_pressure": 590686144,
+        "largest_before": 530112048,
+        "largest_pressure": 328784688,
+        "native_after": 792012736,
+        "largest_after": 530112048
+      },
+      "charge_bytes": 8192,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283072,
+          "after": 792143808,
+          "retained": 139264,
+          "ticks": 12675
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792143808,
+          "after": 792143808,
+          "retained": 0,
+          "ticks": 139733
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792143808,
+          "after": 792012736,
+          "retained": 131072,
+          "ticks": 4213
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 24271
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 27249
+        }
+      ]
+    },
+    "padded-2": {
+      "ordinary_pre_us_median_batch": 58440.47,
+      "ordinary_post_us_median_batch": 61087.179,
+      "ordinary_pressure_us_batch": 63521.011,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792012704,
+        "native_pressure": 590686112,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792012704,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 8192,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283040,
+          "after": 792143776,
+          "retained": 139264,
+          "ticks": 9739
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792143776,
+          "after": 792143776,
+          "retained": 0,
+          "ticks": 126858
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792143776,
+          "after": 792012704,
+          "retained": 131072,
+          "ticks": 5226
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 23159
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 21869
+        }
+      ]
+    },
+    "padded-3": {
+      "ordinary_pre_us_median_batch": 59080.776,
+      "ordinary_post_us_median_batch": 61890.075,
+      "ordinary_pressure_us_batch": 63891.45,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792012704,
+        "native_pressure": 590686112,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792012704,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 8192,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283040,
+          "after": 792143776,
+          "retained": 139264,
+          "ticks": 10845
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792143776,
+          "after": 792143776,
+          "retained": 0,
+          "ticks": 140164
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792143776,
+          "after": 792012704,
+          "retained": 131072,
+          "ticks": 6087
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 21909
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 19886
+        }
+      ]
+    },
+    "aligned-1": {
+      "ordinary_pre_us_median_batch": 61539.751,
+      "ordinary_post_us_median_batch": 60975.712,
+      "ordinary_pressure_us_batch": 72493.672,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792012704,
+        "native_pressure": 590686112,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792012704,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 4096,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283040,
+          "after": 792143776,
+          "retained": 139264,
+          "ticks": 11353
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792143776,
+          "after": 792143776,
+          "retained": 0,
+          "ticks": 130175
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792143776,
+          "after": 792012704,
+          "retained": 131072,
+          "ticks": 5984
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 12854
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 12379
+        }
+      ]
+    },
+    "aligned-2": {
+      "ordinary_pre_us_median_batch": 58054.946,
+      "ordinary_post_us_median_batch": 61093.045,
+      "ordinary_pressure_us_batch": 63052.515,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792012704,
+        "native_pressure": 590686112,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792012704,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 4096,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283040,
+          "after": 792143776,
+          "retained": 139264,
+          "ticks": 11156
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792143776,
+          "after": 792143776,
+          "retained": 0,
+          "ticks": 134432
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792143776,
+          "after": 792012704,
+          "retained": 131072,
+          "ticks": 8377
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 13510
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 13567
+        }
+      ]
+    },
+    "aligned-3": {
+      "ordinary_pre_us_median_batch": 60099.063,
+      "ordinary_post_us_median_batch": 61186.912,
+      "ordinary_pressure_us_batch": 64007.107,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792012704,
+        "native_pressure": 590686112,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792012704,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 4096,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283040,
+          "after": 792143776,
+          "retained": 139264,
+          "ticks": 14433
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792143776,
+          "after": 792143776,
+          "retained": 0,
+          "ticks": 127988
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792143776,
+          "after": 792012704,
+          "retained": 131072,
+          "ticks": 5283
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 14039
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 13610
+        }
+      ]
+    },
+    "padded-pressure-1": {
+      "ordinary_pre_us_median_batch": 61873.313,
+      "ordinary_post_us_median_batch": 63453.963,
+      "ordinary_pressure_us_batch": 76124.306,
+      "mixed_min_largest_over_free_pct": 63.840274,
+      "initial_free_bytes": 792283552,
+      "pressure": {
+        "held": 48,
+        "native_before": 792013216,
+        "native_pressure": 590686624,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792013216,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 8192,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283552,
+          "after": 792144288,
+          "retained": 139264,
+          "ticks": 10553
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792144288,
+          "after": 792144288,
+          "retained": 0,
+          "ticks": 145704
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792144288,
+          "after": 792013216,
+          "retained": 131072,
+          "ticks": 4852
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 39472
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 35316
+        }
+      ]
+    },
+    "aligned-pressure-1": {
+      "ordinary_pre_us_median_batch": 62808.629,
+      "ordinary_post_us_median_batch": 61771.066,
+      "ordinary_pressure_us_batch": 67017.55,
+      "mixed_min_largest_over_free_pct": 63.840274,
+      "initial_free_bytes": 792283552,
+      "pressure": {
+        "held": 48,
+        "native_before": 792013216,
+        "native_pressure": 590686624,
+        "largest_before": 530112016,
+        "largest_pressure": 328784656,
+        "native_after": 792013216,
+        "largest_after": 530112016
+      },
+      "charge_bytes": 4096,
+      "tables": [
+        {
+          "wave": 0,
+          "cycles": 8,
+          "before": 792283552,
+          "after": 792144288,
+          "retained": 139264,
+          "ticks": 11770
+        },
+        {
+          "wave": 1,
+          "cycles": 256,
+          "before": 792144288,
+          "after": 792144288,
+          "retained": 0,
+          "ticks": 124974
+        },
+        {
+          "wave": 2,
+          "cycles": 8,
+          "before": 792144288,
+          "after": 792013216,
+          "retained": 131072,
+          "ticks": 3929
+        }
+      ],
+      "workers": [
+        {
+          "id": 0,
+          "cpu": 0,
+          "done": 128,
+          "bad": 0,
+          "busy": 26755
+        },
+        {
+          "id": 1,
+          "cpu": 1,
+          "done": 128,
+          "bad": 0,
+          "busy": 26586
+        }
+      ]
+    },
+    "original-matched-1": {
+      "ordinary_pre_us_median_batch": 57827.821,
+      "ordinary_post_us_median_batch": 57676.126,
+      "ordinary_pressure_us_batch": 63227.677,
+      "mixed_min_largest_over_free_pct": 63.839236,
+      "initial_free_bytes": 792295328,
+      "pressure": {
+        "held": 48,
+        "native_before": 792295328,
+        "native_pressure": 590968736,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792295328,
+        "largest_after": 530382880
+      }
+    },
+    "original-matched-2": {
+      "ordinary_pre_us_median_batch": 61397.275,
+      "ordinary_post_us_median_batch": 63411.22,
+      "ordinary_pressure_us_batch": 64079.183,
+      "mixed_min_largest_over_free_pct": 63.839236,
+      "initial_free_bytes": 792295328,
+      "pressure": {
+        "held": 48,
+        "native_before": 792295328,
+        "native_pressure": 590968736,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792295328,
+        "largest_after": 530382880
+      }
+    },
+    "original-matched-3": {
+      "ordinary_pre_us_median_batch": 60846.645,
+      "ordinary_post_us_median_batch": 61094.722,
+      "ordinary_pressure_us_batch": 66204.596,
+      "mixed_min_largest_over_free_pct": 63.839239,
+      "initial_free_bytes": 792295376,
+      "pressure": {
+        "held": 48,
+        "native_before": 792295376,
+        "native_pressure": 590968784,
+        "largest_before": 530382928,
+        "largest_pressure": 329055568,
+        "native_after": 792295376,
+        "largest_after": 530382928
+      }
+    },
+    "candidate-matched-1": {
+      "ordinary_pre_us_median_batch": 58903.937,
+      "ordinary_post_us_median_batch": 58461.422,
+      "ordinary_pressure_us_batch": 60147.673,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792283040,
+        "native_pressure": 590956448,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792283040,
+        "largest_after": 530382880
+      }
+    },
+    "candidate-matched-2": {
+      "ordinary_pre_us_median_batch": 59742.034,
+      "ordinary_post_us_median_batch": 60034.53,
+      "ordinary_pressure_us_batch": 60422.568,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792283040,
+        "native_pressure": 590956448,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792283040,
+        "largest_after": 530382880
+      }
+    },
+    "candidate-matched-3": {
+      "ordinary_pre_us_median_batch": 65956.52,
+      "ordinary_post_us_median_batch": 60700.816,
+      "ordinary_pressure_us_batch": 58050.755,
+      "mixed_min_largest_over_free_pct": 63.84032,
+      "initial_free_bytes": 792283040,
+      "pressure": {
+        "held": 48,
+        "native_before": 792283040,
+        "native_pressure": 590956448,
+        "largest_before": 530382880,
+        "largest_pressure": 329055520,
+        "native_after": 792283040,
+        "largest_after": 530382880
+      }
+    }
+  }
+}

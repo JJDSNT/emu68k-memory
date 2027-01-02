@@ -1,0 +1,397 @@
+diff --git a/arch/x86_64-pc/kernel/mapglobal.c b/arch/x86_64-pc/kernel/mapglobal.c
+index 40cb095e..139fb5a6 100644
+--- a/arch/x86_64-pc/kernel/mapglobal.c
++++ b/arch/x86_64-pc/kernel/mapglobal.c
+@@ -19,6 +19,27 @@
+ #include "kernel_ipi.h"
+ #endif
+ 
++/* Research fixture only. Built together with its matching probe. */
++#define A3_SLOT 64UL
++#define A3_BASE (A3_SLOT << 39)
++#define A3_LIMIT (A3_BASE + (1UL << 39))
++#define A3_PAGE 4096UL
++#define A3_RAW (2 * A3_PAGE)
++#define A3_SLOTS 16
++#define A3_PAGES 16
++enum { A3_INFO, A3_RESERVE, A3_RESIZE, A3_COMMIT, A3_DECOMMIT, A3_RELEASE };
++enum { A3_OK, A3_BAD, A3_COLLISION, A3_BUSY, A3_NOMEM, A3_MMU };
++struct A3Request {
++    IPTR op, base, size, offset, metadata;
++};
++
++/* Guard the full boot-designated slot, including every reserved hole. */
++int a3_protected(IPTR address, uint32_t length)
++{
++    const IPTR start = address & ((1UL << 48) - 1);
++    return length && start < A3_LIMIT && start + length > A3_BASE;
++}
++
+ #define MAP_2M_SHIFT 21
+ #define MAP_2M_SIZE  (1UL << MAP_2M_SHIFT)
+ #define MAP_2M_MASK  (MAP_2M_SIZE - 1)
+@@ -500,14 +521,8 @@ int core_UnmapGlobal(IPTR vaddr, IPTR vend, struct pt_pool *pool)
+ }
+ 
+ /* See rom/kernel/mapglobal.c for documentation. */
+-AROS_LH4I(int, KrnMapGlobal,
+-    AROS_LHA(void *, virt, A0),
+-    AROS_LHA(void *, phys, A1),
+-    AROS_LHA(uint32_t, length, D0),
+-    AROS_LHA(KRN_MapAttr, flags, D1),
+-    struct KernelBase *, KernelBase, 16, Kernel)
++static int a3_private_map(void *virt, void *phys, uint32_t length, KRN_MapAttr flags, struct KernelBase *KernelBase)
+ {
+-    AROS_LIBFUNC_INIT
+ 
+     IPTR vaddr = (IPTR)virt;
+     IPTR paddr = phys ? (IPTR)phys : vaddr;
+@@ -587,5 +602,149 @@ AROS_LH4I(int, KrnMapGlobal,
+     /* Non-zero on success, 0 on failure - the same on every port */
+     return (ret == 0);
+ 
++}
++
++AROS_LH4I(int, KrnMapGlobal,
++    AROS_LHA(void *, virt, A0),
++    AROS_LHA(void *, phys, A1),
++    AROS_LHA(uint32_t, length, D0),
++    AROS_LHA(KRN_MapAttr, flags, D1),
++    struct KernelBase *, KernelBase, 16, Kernel)
++{
++    AROS_LIBFUNC_INIT
++    if (a3_protected((IPTR)virt, length)) return 0;
++    return a3_private_map(virt, phys, length, flags, KernelBase);
++    AROS_LIBFUNC_EXIT
++}
++
++/* Compiled into the PC mapper in the experimental kernel only. */
++struct A3Region {
++    struct Task *owner;
++    IPTR base, size;
++    struct { IPTR offset; APTR raw; IPTR bytes; } pages[A3_PAGES];
++};
++static struct A3Region regions[A3_SLOTS];
++static int registry_busy;
++static int arena_ready;
++
++int a3_private_unmap(void *, uint32_t, struct KernelBase *);
++
++static int intersect(IPTR a, IPTR n, IPTR b, IPTR m)
++{
++    return a < b + m && b < a + n;
++}
++
++static int a3_execute(struct A3Request *req, struct KernelBase *KernelBase)
++{
++    if (!arena_ready) {
++        if (!__KernBootPrivate->MMU.mmu_PML4 ||
++            ((struct PML4E *)__KernBootPrivate->MMU.mmu_PML4)[A3_SLOT].p)
++            return A3_COLLISION;
++        arena_ready = 1;
++    }
++    if (req->op == A3_INFO) {
++        req->base = A3_BASE;
++        req->size = A3_LIMIT - A3_BASE;
++        req->metadata = sizeof(regions) + sizeof(registry_busy) + sizeof(arena_ready);
++        return A3_OK;
++    }
++    if (req->base < A3_BASE || req->base >= A3_LIMIT || req->base % A3_PAGE)
++        return A3_BAD;
++    struct A3Region *region = NULL, *empty = NULL;
++    struct Task *owner = FindTask(NULL);
++    for (int i = 0; i < A3_SLOTS; ++i) {
++        if (!regions[i].owner) {
++            if (!empty) empty = &regions[i];
++        } else if (regions[i].base == req->base && regions[i].owner == owner) {
++            region = &regions[i];
++        }
++    }
++    if (req->op == A3_RESERVE || req->op == A3_RESIZE) {
++        if (!req->size || req->size % A3_PAGE ||
++            req->size > A3_LIMIT - req->base)
++            return A3_BAD;
++        if (req->op == A3_RESERVE && region)
++            return A3_COLLISION;
++        if (req->op == A3_RESIZE && !region)
++            return A3_BAD;
++        for (int i = 0; i < A3_SLOTS; ++i)
++            if (regions[i].owner && &regions[i] != region &&
++                intersect(req->base, req->size, regions[i].base, regions[i].size))
++                return A3_COLLISION;
++        if (!region) {
++            if (!empty) return A3_NOMEM;
++            region = empty;
++        }
++        for (int i = 0; i < A3_PAGES; ++i)
++            if (region->pages[i].raw && region->pages[i].offset >= req->size)
++                return A3_BUSY;
++        region->owner = owner;
++        region->base = req->base;
++        region->size = req->size;
++        return A3_OK;
++    }
++    if (!region)
++        return A3_BAD;
++    if (req->op == A3_RELEASE) {
++        for (int i = 0; i < A3_PAGES; ++i)
++            if (region->pages[i].raw) return A3_BUSY;
++        memset(region, 0, sizeof(*region));
++        return A3_OK;
++    }
++    if (req->offset >= region->size || req->offset % A3_PAGE)
++        return A3_BAD;
++    int found = -1, vacant = -1;
++    for (int i = 0; i < A3_PAGES; ++i) {
++        if (!region->pages[i].raw) vacant = i;
++        else if (region->pages[i].offset == req->offset) found = i;
++    }
++    APTR target = (APTR)(region->base + req->offset);
++    if (req->op == A3_DECOMMIT) {
++        if (found < 0) return A3_BAD;
++        if (!a3_private_unmap(target, A3_PAGE, KernelBase)) return A3_MMU;
++        FreeMem(region->pages[found].raw, region->pages[found].bytes);
++        region->pages[found].raw = NULL;
++        return A3_OK;
++    }
++    if (req->op != A3_COMMIT) return A3_BAD;
++    if (found >= 0) return A3_COLLISION;
++    if (vacant < 0) return A3_NOMEM;
++    if (req->size & 2) return A3_NOMEM; /* injected before alloc */
++    IPTR bytes = req->size & 1 ? A3_PAGE : A3_RAW;
++    ULONG flags = MEMF_PUBLIC | MEMF_CLEAR | MEMF_NO_EXPUNGE;
++    if (req->size & 1) flags |= MEMF_HWALIGNED;
++    APTR raw = AllocMem(bytes, flags);
++    if (!raw) return A3_NOMEM;
++    if ((req->size & 1) && ((IPTR)raw & (A3_PAGE - 1))) {
++        FreeMem(raw, bytes); return A3_BAD;
++    }
++    IPTR page = ((IPTR)raw + A3_PAGE - 1) & ~(A3_PAGE - 1);
++    region->pages[vacant].raw = raw;
++    region->pages[vacant].bytes = bytes;
++    region->pages[vacant].offset = req->offset;
++    if (!a3_private_map(target, (APTR)page, A3_PAGE,
++                        MAP_Readable | MAP_Writable, KernelBase) || (req->size & 4)) {
++        /* A failed mapper can have installed a prefix. Retain until rollback. */
++        if (a3_private_unmap(target, A3_PAGE, KernelBase)) {
++            FreeMem(raw, bytes);
++            region->pages[vacant].raw = NULL;
++        }
++        return A3_MMU;
++    }
++    return A3_OK;
++}
++
++AROS_LH1(int, KrnA3Fixture,
++    AROS_LHA(void *, request, A0),
++    struct KernelBase *, KernelBase, 72, Kernel)
++{
++    AROS_LIBFUNC_INIT
++    if (!request || Kernel_13_KrnIsSuper() || IDNESTCOUNT_GET >= 0)
++        return A3_BAD;
++    if (__atomic_exchange_n(&registry_busy, 1, __ATOMIC_ACQUIRE))
++        return A3_BUSY;
++    int status = a3_execute(request, KernelBase);
++    __atomic_store_n(&registry_busy, 0, __ATOMIC_RELEASE);
++    return status;
+     AROS_LIBFUNC_EXIT
+ }
+diff --git a/arch/x86_64-pc/kernel/mmu.c b/arch/x86_64-pc/kernel/mmu.c
+index 3ec64152..fcf16925 100644
+--- a/arch/x86_64-pc/kernel/mmu.c
++++ b/arch/x86_64-pc/kernel/mmu.c
+@@ -221,8 +221,12 @@ void core_SetupMMU(struct CPUMMUConfig *MMU, IPTR memtop, IPTR maptop)
+     D(bug("[Kernel] core_SetupMMU: Done\n"));
+ }
+ 
++int a3_protected(IPTR, uint32_t);
++
+ void core_ProtPage(intptr_t addr, char p, char rw, char us)
+ {
++    if (a3_protected((IPTR)addr, 4096)) return;
++
+     struct CPUMMUConfig *MMU;
+     struct PML4E *pml4;
+     struct PDPE  *pdpe;
+diff --git a/arch/x86_64-pc/kernel/setprotection.c b/arch/x86_64-pc/kernel/setprotection.c
+index 88b47b71..8f8c13e1 100644
+--- a/arch/x86_64-pc/kernel/setprotection.c
++++ b/arch/x86_64-pc/kernel/setprotection.c
+@@ -11,6 +11,7 @@
+ #include "kernel_intern.h"
+ 
+ extern int Kernel_13_KrnIsSuper(void);
++int a3_protected(IPTR, uint32_t);
+ 
+ static void protect_pages(void *address, uint32_t length, KRN_MapAttr flags)
+ {
+@@ -20,7 +21,7 @@ static void protect_pages(void *address, uint32_t length, KRN_MapAttr flags)
+     char writable;
+     char user;
+ 
+-    if (!length)
++    if (!length || a3_protected((IPTR)address, length))
+         return;
+ 
+     start = (IPTR)address & ~(IPTR)(PAGE_SIZE - 1);
+diff --git a/arch/x86_64-pc/kernel/unmapglobal.c b/arch/x86_64-pc/kernel/unmapglobal.c
+index 2b7b80ac..9fa98e80 100644
+--- a/arch/x86_64-pc/kernel/unmapglobal.c
++++ b/arch/x86_64-pc/kernel/unmapglobal.c
+@@ -12,14 +12,11 @@
+ #include "kernel_intern.h"
+ 
+ extern int Kernel_13_KrnIsSuper(void);
++int a3_protected(IPTR, uint32_t);
+ 
+ /* See rom/kernel/unmapglobal.c for documentation. */
+-AROS_LH2I(int, KrnUnmapGlobal,
+-    AROS_LHA(void *, virt, A0),
+-    AROS_LHA(uint32_t, length, D0),
+-    struct KernelBase *, KernelBase, 17, Kernel)
++int a3_private_unmap(void *virt, uint32_t length, struct KernelBase *KernelBase)
+ {
+-    AROS_LIBFUNC_INIT
+ 
+     IPTR vaddr = (IPTR)virt & ~(IPTR)(PAGE_SIZE - 1);
+     IPTR vend = ((IPTR)virt + (IPTR)length + PAGE_SIZE - 1) & ~(IPTR)(PAGE_SIZE - 1);
+@@ -65,5 +62,15 @@ AROS_LH2I(int, KrnUnmapGlobal,
+     /* Non-zero on success, 0 on failure - the same on every port */
+     return (ret == 0);
+ 
++}
++
++AROS_LH2I(int, KrnUnmapGlobal,
++    AROS_LHA(void *, virt, A0),
++    AROS_LHA(uint32_t, length, D0),
++    struct KernelBase *, KernelBase, 17, Kernel)
++{
++    AROS_LIBFUNC_INIT
++    if (a3_protected((IPTR)virt, length)) return 0;
++    return a3_private_unmap(virt, length, KernelBase);
+     AROS_LIBFUNC_EXIT
+ }
+diff --git a/rom/exec/allocmem.c b/rom/exec/allocmem.c
+index 59ed5181..822a6415 100644
+--- a/rom/exec/allocmem.c
++++ b/rom/exec/allocmem.c
+@@ -103,7 +103,10 @@
+        matches allocmem size or not.
+     */
+     if (PrivExecBase(SysBase)->IntFlags & EXECF_MungWall)
++    {
++        if (requirements & MEMF_HWALIGNED) return NULL; /* private experiment */
+         byteSize += MUNGWALL_TOTAL_SIZE;
++    }
+ 
+     cmhs.cmhs_CurNode                = (struct Node *)SysBase->ex_MemHandlers.mlh_Head;
+     cmhs.cmhs_Data.memh_RequestSize  = byteSize;
+diff --git a/rom/exec/memory_nommu.c b/rom/exec/memory_nommu.c
+index e6f56e18..e19a1958 100644
+--- a/rom/exec/memory_nommu.c
++++ b/rom/exec/memory_nommu.c
+@@ -46,7 +46,8 @@ APTR nommu_AllocMem(IPTR byteSize, ULONG flags, struct TraceLocation *loc, struc
+         {
+             struct MemHeaderExt *mhe = (struct MemHeaderExt *)mh;
+ 
+-            if (mhe->mhe_Alloc)
++            if (mhe->mhe_Alloc && (!(flags & MEMF_HWALIGNED) ||
++                (byteSize == 4096 && mhe->mhe_AllocAligned)))
+             {
+                 /*
+                  * The managed allocator (e.g. TLSF) only serialises itself
+@@ -64,15 +65,17 @@ APTR nommu_AllocMem(IPTR byteSize, ULONG flags, struct TraceLocation *loc, struc
+                 if (!((IPTR)mh->mh_First & MEMF_SEM_PROTECTED))
+                 {
+                     EXEC_SPINLOCK_LOCK(&mh->mh_SpinLock, NULL, SPINLOCK_MODE_WRITE);
+-                    res = mhe->mhe_Alloc(mhe, byteSize, &flags);
++                    res = (flags & MEMF_HWALIGNED) ? mhe->mhe_AllocAligned(mhe, byteSize, 4096, &flags)
++                                          : mhe->mhe_Alloc(mhe, byteSize, &flags);
+                     EXEC_SPINLOCK_UNLOCK(&mh->mh_SpinLock);
+                 }
+                 else
+ #endif
+-                res = mhe->mhe_Alloc(mhe, byteSize, &flags);
++                res = (flags & MEMF_HWALIGNED) ? mhe->mhe_AllocAligned(mhe, byteSize, 4096, &flags)
++                                          : mhe->mhe_Alloc(mhe, byteSize, &flags);
+             }
+         }
+-        else
++        else if (!(flags & MEMF_HWALIGNED))
+         {
+             res = stdAlloc(mh, mhac_GetSysCtx(mh, SysBase), byteSize, flags, loc, SysBase);
+         }
+diff --git a/rom/kernel/kernel.conf b/rom/kernel/kernel.conf
+index b5ee1a82..9bd13cc7 100644
+--- a/rom/kernel/kernel.conf
++++ b/rom/kernel/kernel.conf
+@@ -104,4 +104,5 @@ LONG     KrnUnregisterSymResolver(KrnSymResolver_t resolver) (A0)
+ ULONG    KrnBacktraceFromFrame(APTR frame_in, APTR *out_pcs, ULONG max_depth) (A0, A1, D0)
+ VOID     KrnPrintBacktrace(const STRPTR prefix, APTR *pcs, ULONG depth)  (A0, A1, D0)
+ intptr_t KrnGetCPUAttr(uint32_t id, uint32_t cpu) (D0, D1)
++int KrnA3Fixture(void *request) (A0)
+ ##end functionlist
+diff --git a/rom/kernel/tlsf.c b/rom/kernel/tlsf.c
+index e22a92d9..745768a5 100644
+--- a/rom/kernel/tlsf.c
++++ b/rom/kernel/tlsf.c
+@@ -733,6 +733,45 @@ static void tlsf_release_memory_area(struct MemHeaderExt * mhe, tlsf_area_t * ar
+         tlsf->autogrow_release_fn(tlsf->autogrow_data, begin, size);
+ }
+ 
++/* Private single-page path within the existing TLSF aligned callback.
++ * Reuse TLSF allocation, coalescing/free and shrinking. The caller holds
++ * the ordinary Exec per-header lock, or the callback's existing semaphore.
++ */
++void tlsf_freevec(struct MemHeaderExt *, APTR);
++void *tlsf_realloc(struct MemHeaderExt *, APTR, IPTR);
++
++static APTR a34_aligned_page(struct MemHeaderExt *mhe, ULONG *flags)
++{
++    tlsf_t *tlsf = mhe->mhe_UserData;
++    const IPTR page = 4096, header = ROUNDUP(sizeof(hdr_t));
++    const IPTR min_prefix = ROUNDUP(sizeof(bhdr_t));
++    ULONG raw_flags = *flags & ~(MEMF_CLEAR | MEMF_HWALIGNED);
++    UBYTE *raw = tlsf_malloc(mhe, 2 * page + min_prefix, &raw_flags);
++    if (!raw) return NULL;
++    UBYTE *aligned = (UBYTE *)(((IPTR)raw + page - 1) & ~(page - 1));
++    IPTR gap = aligned - raw;
++    if (gap && gap < min_prefix) { aligned += page; gap += page; }
++    if (gap) {
++        bhdr_t *b = MEM_TO_BHDR(raw);
++        IPTR old_size = GET_SIZE(b);
++        bhdr_t *next = GET_NEXT_BHDR(b, old_size);
++        bhdr_t *aligned_header = MEM_TO_BHDR(aligned);
++        SET_SIZE(b, gap - header);
++        aligned_header->header.prev = b;
++        SET_SIZE_AND_FLAGS(aligned_header, old_size - gap, THIS_BUSY | PREV_BUSY);
++        next->header.prev = aligned_header;
++        SET_BUSY_PREV_BLOCK(next);
++        tlsf_freevec(mhe, raw);
++        /* Consistent with the existing shrink path's old-size minus
++           new-size charge: prefix header bytes return to the pool budget. */
++        tlsf->free_size += header;
++        mhe->mhe_MemHeader.mh_Free = tlsf->free_size;
++    }
++    aligned = tlsf_realloc(mhe, aligned, page);
++    if (*flags & MEMF_CLEAR) bzero(aligned, page);
++    return aligned;
++}
++
+ void * tlsf_malloc_aligned(struct MemHeaderExt *mhe, IPTR size, IPTR align, ULONG *flags)
+ {
+     tlsf_t *tlsf = (tlsf_t *)mhe->mhe_UserData;
+@@ -746,6 +785,13 @@ void * tlsf_malloc_aligned(struct MemHeaderExt *mhe, IPTR size, IPTR align, ULON
+ 
+     D(nbug("[Kernel:TLSF] %s(%p, %lx, %u)\n", __PRETTY_FUNCTION__, mhe, size, align));
+ 
++    if (size == 4096 && align == 4096 && flags && (*flags & MEMF_HWALIGNED)) {
++        ptr = a34_aligned_page(mhe, flags);
++        if (((ULONG)(IPTR)mhe->mhe_MemHeader.mh_First) & MEMF_SEM_PROTECTED)
++            ReleaseSemaphore((struct SignalSemaphore *)mhe->mhe_MemHeader.mh_Node.ln_Name);
++        return ptr;
++    }
++
+     /* Adjust align to the top nearest power of two */
+     align = 1 << MS(align);
+ 

@@ -1,0 +1,15 @@
+PC SMP mapglobal.o, nm -S (columns address, size, type, name)
+0000000000001a04 0000000000000004 b arena_ready
+0000000000000080 0000000000001980 b regions
+0000000000001a00 0000000000000004 b registry_busy
+
+Uncompressed kernel object byte lengths (stat -c %s)
+454712  original pinned control
+458712  frozen A3 candidate
+459752  A3.4 padded/aligned candidate
+
+Source diff from the original A3 fixture (unified diff, inserted/deleted)
+13 5 arch/x86_64-pc/kernel/mapglobal.c
+3 0 rom/exec/allocmem.c
+9 6 rom/exec/memory_nommu.c
+46 0 rom/kernel/tlsf.c

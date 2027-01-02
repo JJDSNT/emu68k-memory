@@ -2,7 +2,7 @@
 
 An independent research project on memory efficiency and integration between the native AROS environment and emulated Amiga 68k applications.
 
-**Status as of 2 January 2027.** A3 demonstrated independent virtual reservation and elastic backing in a private PC SMP kernel fixture. The results are ready for owner review. The accepted A2 evidence from standalone x86_64 and AArch64 remains the baseline. [A3 results](results/A3/2027-01-02-native-x86_64/RESULTS.md) · [A2 results](results/A2/2027-01-01-native-elastic-primitives/RESULTS.md)
+**Status as of 2 January 2027.** The owner accepted A3.1–A3.3. The A3.4 extension completed 17 standalone x86_64 boots and is ready for review. Aligned TLSF backing reduced the charge per 4 KiB payload page from 8 KiB to 4 KiB. Empty page tables retained 264 KiB across 16 sparse regions. [A3.4 results](results/A3/2027-01-02-native-x86_64-robustness/RESULTS.md) · [A3 functional results](results/A3/2027-01-02-native-x86_64/RESULTS.md)
 
 ## Motivation
 
@@ -29,11 +29,15 @@ The ambition is **pay for what is used**, not merely a larger fixed arena. Chip 
 | Integration | Which buffers can already be shared, and where are copies or translations necessary? |
 | Evaluation | Can an alternative improve memory use without material regressions? |
 
-## Running the research with an agent
+## Original and experimental AROS
 
-The bounded A3 experiment on native x86_64 demonstrated reservation without equivalent physical backing, accounted TLSF backing, in-place growth and trim, and a separate extent when adjacent addresses were occupied. Functional results are ready for owner evaluation. Performance, concurrency, and resource costs are qualified only to the scope described in the report. [Roadmap](docs/roadmap.md) · [A3 results](results/A3/2027-01-02-native-x86_64/RESULTS.md) · [Revised design](docs/dynamic-guest-address-space.md)
+| Area | Original | A3 experiment |
+| --- | --- | --- |
+| Capacity | The current emulator requests 32 MiB per context. | The standalone kernel fixture grows and trims virtual capacity in place, and can reserve a separate extent if adjacency is unavailable. Guest integration is a future stage. |
+| Physical backing | Native allocation and MMU primitives qualified in A2. | Commits and returns accounted TLSF pages independently of reserved capacity. Aligned backing halves the live page charge. The temporary contiguous request and retained page tables still matter. |
+| Native coexistence | Ordinary allocation and mixed lifetimes recovered free and largest counters in all control boots. | Same outcomes under the tested loads, including concurrent elastic callers under bounded pressure. The timing signal after elastic activity remains unresolved. |
 
-A1 and A2 remain the evidence base. Standalone x86_64 and AArch64 are the architectural reference, with hosted results providing complementary evidence. Follow the research operating rules. Kernel implementation, R2 and upstream PRs require separate owner authorization. [Evidence index](results/README.md) · [A2 work order](docs/agent-execution-plan-a2.md) · [Native-reference amendment](docs/a2-native-reference-amendment.md) · [AGENTS.md](AGENTS.md)
+The roadmap covers AArch64 and the 1 GiB Raspberry Pi 3B profile, then interpreter and JIT integration, then optional shared Amiga environments. Future guest `AvailMem()`, `AllocMem()` and `FreeMem()` must reflect resources AROS can actually provide within guest constraints. A4, R2, R3 and upstream work require separate owner authorization. [Roadmap](docs/roadmap.md) · [Evidence index](results/README.md) · [Revised design](docs/dynamic-guest-address-space.md) · [Research rules](AGENTS.md)
 
 ## Documents
 
