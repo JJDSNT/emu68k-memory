@@ -97,6 +97,16 @@ measure the resulting failures and fragmentation before expanding scope.
 serve, with compatible Chip/Fast distinctions. Free VA and physical free
 counters alone cannot establish the largest allocatable guest span.
 
+Physical scatter backing within a contiguous virtual extent preserves
+the base-plus-offset rule. The native provider can own a list of
+physical runs for each append and release them after unmapping the
+virtual interval. This remains distinct from solving a guest VA
+collision with a second translation base. A shared environment must
+own the native runs, guest heaps and published map generation so
+joining or leaving a CPU context does not recreate that backing.
+[R2 scatter experiment](../results/R2/2027-01-02-scatter-x86_64/PLAN.md) ·
+[R3 qualification design](r3-shared-guest-qualification.md)
+
 ## Interpreter and JIT
 
 Use the existing base-plus-offset calculation for accesses wholly inside the

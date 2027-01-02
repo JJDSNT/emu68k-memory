@@ -1,0 +1,294 @@
+--- a/arch/x86_64-pc/kernel/mapglobal.c
++++ b/arch/x86_64-pc/kernel/mapglobal.c
+@@ -11,6 +11,7 @@
+ #include <exec_platform.h>       /* IDNESTCOUNT_GET */
+ 
+ #include "kernel_base.h"
++#include "kernel_debug.h"
+ #include "kernel_intern.h"
+ 
+ #if defined(__AROSEXEC_SMP__)
+@@ -705,13 +706,69 @@
+ #define R2_START (A3_BASE + (256UL << 30))
+ #define R2_STRIDE (1UL << 32)
+ 
++struct R2Donor {
++    struct R2Donor *next;
++    APTR raw;
++    IPTR size, bytes;
++};
++
+ struct R2Mapping {
+     struct R2Mapping *next;
+     IPTR owner, base, size;
+-    APTR raw;
+-    IPTR bytes;
++    struct R2Donor *donors;
+ };
+ static struct R2Mapping *r2_mappings;
++
++static void r2_free_mapping(struct R2Mapping *mapping)
++{
++    while (mapping->donors) {
++        struct R2Donor *donor = mapping->donors;
++        mapping->donors = donor->next;
++        FreeMem(donor->raw, donor->bytes);
++        FreeMem(donor, sizeof(*donor));
++    }
++    FreeMem(mapping, sizeof(*mapping));
++}
++
++/* Use the existing TLSF allocator for each run. On refusal reduce the
++ * run, down to the A3.5 direct aligned-page path. Clear before mapping.
++ */
++static BOOL r2_back(struct R2Mapping *mapping)
++{
++    IPTR remaining = mapping->size;
++    IPTR cap = MAP_2M_SIZE;
++    struct R2Donor **next = &mapping->donors;
++    while (remaining) {
++        struct R2Donor *donor = AllocMem(sizeof(*donor), MEMF_PUBLIC | MEMF_NO_EXPUNGE);
++        if (!donor)
++            return FALSE;
++        IPTR size = remaining < cap ? remaining : cap;
++        for (;;) {
++            ULONG flags = MEMF_PUBLIC | MEMF_CLEAR | MEMF_NO_EXPUNGE;
++            donor->bytes = size + PAGE_SIZE;
++            if (size == PAGE_SIZE) {
++                flags |= MEMF_HWALIGNED;
++                donor->bytes = PAGE_SIZE;
++            }
++            donor->raw = AllocMem(donor->bytes, flags);
++            if (donor->raw && (size != PAGE_SIZE || !((IPTR)donor->raw & MAP_4K_MASK)))
++                break;
++            if (donor->raw)
++                FreeMem(donor->raw, donor->bytes);
++            if (size == PAGE_SIZE) {
++                FreeMem(donor, sizeof(*donor));
++                return FALSE;
++            }
++            cap = size = (size / 2) & ~MAP_4K_MASK;
++        }
++        donor->next = NULL;
++        donor->size = size;
++        *next = donor;
++        next = &donor->next;
++        remaining -= size;
++    }
++    return TRUE;
++}
+ 
+ static IPTR r2_adjacent(IPTR addr)
+ {
+@@ -739,7 +796,7 @@
+     return TRUE;
+ }
+ 
+-/* 7: create or append one donor, 8: release a donor, 9: adjacent VA.
++/* 7: create or append a range, 8: release a range, 9: adjacent VA.
+  * The owner cookie identifies a space, so a related guest Task may use it.
+  */
+ static int r2_window(struct A3Request *req, struct KernelBase *KB)
+@@ -757,8 +814,7 @@
+         if (!r2_unmap(r->base, r->size, KB))
+             return A3_MMU;
+         *link = r->next;
+-        FreeMem(r->raw, r->bytes);
+-        FreeMem(r, sizeof(*r));
++        r2_free_mapping(r);
+         return A3_OK;
+     }
+     if (req->op == 9) {
+@@ -776,30 +832,52 @@
+     if (base < R2_START || base >= A3_LIMIT || (base & MAP_4K_MASK) ||
+         r2_adjacent(base) < size)
+         return A3_COLLISION;
+-    struct R2Mapping *r = AllocMem(sizeof(*r), MEMF_PUBLIC | MEMF_NO_EXPUNGE);
++    struct R2Mapping *r = AllocMem(sizeof(*r), MEMF_PUBLIC | MEMF_CLEAR | MEMF_NO_EXPUNGE);
+     if (!r) return A3_NOMEM;
+-    r->bytes = size == PAGE_SIZE ? size : size + PAGE_SIZE;
+-    ULONG flags = MEMF_PUBLIC | MEMF_CLEAR | MEMF_NO_EXPUNGE;
+-    if (size == PAGE_SIZE) flags |= MEMF_HWALIGNED;
+-    r->raw = AllocMem(r->bytes, flags);
+-    if (!r->raw) {
+-        FreeMem(r, sizeof(*r));
+-        return A3_NOMEM;
+-    }
+     r->size = size;
+     r->base = base;
+     r->owner = owner;
++    if (!r2_back(r)) {
++        r2_free_mapping(r);
++        _bug(KB, "[r2-scatter] backing-refused bytes=%lu\n", (unsigned long)size);
++        return A3_NOMEM;
++    }
+     r->next = r2_mappings;
+     r2_mappings = r;
+-    IPTR phys = ((IPTR)r->raw + MAP_4K_MASK) & ~(IPTR)MAP_4K_MASK;
+-    if (!a3_private_map((APTR)base, (APTR)phys, size, MAP_Readable | MAP_Writable, KB, TRUE, 0)) {
+-        if (r2_unmap(base, size, KB)) {
+-            r2_mappings = r->next;
+-            FreeMem(r->raw, r->bytes);
+-            FreeMem(r, sizeof(*r));
+-        }
+-        return A3_MMU;
+-    }
++    IPTR cursor = base, previous_end = 0, break_left = 0, break_right = 0;
++    IPTR backing = 0, records = sizeof(*r), tables = 0;
++    ULONG runs = 0, breaks = 0;
++    for (struct R2Donor *donor = r->donors; donor; donor = donor->next) {
++        IPTR phys = ((IPTR)donor->raw + MAP_4K_MASK) & ~MAP_4K_MASK;
++        IPTR end = cursor + donor->size;
++        tables += pt_needed(cursor, end, phys, FALSE);
++        if (!a3_private_map((APTR)cursor, (APTR)phys, donor->size,
++                            MAP_Readable | MAP_Writable, KB, TRUE, 0)) {
++            if (r2_unmap(base, end - base, KB)) {
++                r2_mappings = r->next;
++                r2_free_mapping(r);
++            } else {
++                _bug(KB, "[r2-scatter] quarantined base=%p bytes=%lu\n",
++                     (APTR)base, (unsigned long)size);
++            }
++            return A3_MMU;
++        }
++        if (runs && phys != previous_end) {
++            if (!breaks) {
++                break_left = previous_end;
++                break_right = phys;
++            }
++            breaks++;
++        }
++        previous_end = phys + donor->size;
++        cursor = end;
++        runs++;
++        backing += donor->bytes;
++        records += sizeof(*donor);
++    }
++    _bug(KB, "[r2-scatter] base=%p bytes=%lu runs=%u breaks=%u first_end=%p next=%p backing=%lu records=%lu tables=%lu\n",
++         (APTR)base, (unsigned long)size, runs, breaks, (APTR)break_left, (APTR)break_right,
++         (unsigned long)backing, (unsigned long)records, (unsigned long)tables);
+     req->base = base;
+     return A3_OK;
+ }
+--- a/rom/m68kemu/m68kemu_memory.c
++++ b/rom/m68kemu/m68kemu_memory.c
+@@ -86,14 +86,6 @@
+     space->top = span->prev;
+     FreeMem(span, sizeof(*span));
+     return TRUE;
+-}
+-
+-static ULONG r2_virtual_room(struct M68KAddressSpace *space)
+-{
+-    struct R2Request request = { 9, (IPTR)space->base + space->size, 0, 0, 0 };
+-    if (!r2_request(space, &request)) return 0;
+-    IPTR remaining = R2_LIMIT - space->size;
+-    return request.result < remaining ? request.result : remaining;
+ }
+ 
+ struct M68KEmuContext *M68KEmu_CreateContextWithStack(struct M68KEmuLibBase *base,
+@@ -507,15 +499,19 @@
+     return largest > M68KEMU_HEAP_HDR ? largest - M68KEMU_HEAP_HDR : 0;
+ }
+ 
+-/* The provider presently requires one contiguous native donor per append. */
+-static ULONG r2_available(struct M68KAddressSpace *space, ULONG flags)
+-{
+-    IPTR native = AvailMem(MEMF_PUBLIC | flags);
+-    ULONG room = r2_virtual_room(space);
+-    if (native <= R2_PAGE)
+-        return 0;
+-    native = (native - R2_PAGE) & ~(IPTR)(R2_PAGE - 1);
+-    return native < room ? native : room;
++/* Report usable payload from already backed guest free blocks. Prospective
++ * capacity needs a native fit estimate that also covers mapper/engine cost.
++ */
++static ULONG r2_free_payload(struct M68KEmuContext *ctx, struct M68KHeapRegion *region)
++{
++    ULONG free = 0, block = region->free;
++    for (ULONG count = 0; block && count < 100000; count++) {
++        ULONG bytes = m68k_read32(ctx, block + FB_SIZE);
++        if (bytes > M68KEMU_HEAP_HDR)
++            free += bytes - M68KEMU_HEAP_HDR;
++        block = m68k_read32(ctx, block + FB_NEXT);
++    }
++    return free;
+ }
+ 
+ /* AvailMem() for the regions requirements select */
+@@ -537,19 +533,18 @@
+             v = heap_largest(ctx, r);
+         else
+             v = r->avail;
+-        if (ctx->space && i == RGN_FAST) {
+-            ULONG reserve = r2_available(ctx->space, reqs & (MEMF_LARGEST | MEMF_TOTAL));
+-            if (reqs & MEMF_TOTAL) {
+-                /* Current addressable RAM excludes hardware holes and root stack. */
+-                v -= (M68KEMU_CIA_END - M68KEMU_CIA_BASE)
+-                   + (M68KEMU_CUSTOM_END - M68KEMU_CUSTOM_BASE)
+-                   + (ctx->mem_size == ctx->space->floor ? 0 : ctx->space->floor - M68KEMU_ROM_END);
+-                v += reserve;
+-            } else if (reqs & MEMF_LARGEST) {
+-                if (reserve > M68KEMU_HEAP_HDR && reserve - M68KEMU_HEAP_HDR > v)
+-                    v = reserve - M68KEMU_HEAP_HDR;
+-            } else
+-                v += reserve;
++        if (ctx->space) {
++            if ((reqs & MEMF_TOTAL) && i == RGN_FAST) {
++                /* Declared Fast address capacity, excluding the reserved
++                 * intervals and bootstrap stack. Independent of host RAM.
++                 */
++                v = (M68KEMU_CIA_BASE - M68KEMU_CHIP_END)
++                  + (M68KEMU_CUSTOM_BASE - M68KEMU_CIA_END)
++                  + (M68KEMU_ROM_BASE - M68KEMU_CUSTOM_END)
++                  + (R2_LIMIT - ctx->space->floor);
++            } else if (!(reqs & (MEMF_TOTAL | MEMF_LARGEST))) {
++                v = r2_free_payload(ctx, r);
++            }
+         }
+         if (reqs & MEMF_LARGEST)
+             res = v > res ? v : res;
+--- a/rom/m68kemu/m68kemu_thunks.c
++++ b/rom/m68kemu/m68kemu_thunks.c
+@@ -3467,9 +3467,40 @@
+ /* -84: Lock(D1=name, D2=type) -> D0=lock */
+ static IPTR thunk_dos_Lock(struct M68KEmuContext *ctx, void *cpu)
+ {
+-    const char *name = (const char *)m68k_to_host(ctx, THUNK_D(1));
++    ULONG address = THUNK_D(1);
++    const char *name = (const char *)m68k_to_host(ctx, address);
+     LONG type = (LONG)THUNK_D(2);
+     if (!name) return 0;
++    if (ctx->trace_end && m68k_in_mem(ctx, address, 1)) {
++        struct Process *me = (struct Process *)FindTask(NULL);
++        if (me->pr_Task.tc_Node.ln_Type == NT_PROCESS) {
++            char setting[2], path[161];
++            LONG old_error = IoErr();
++            BOOL suppress = GetVar("R2_SUPPRESS_REQUESTER", setting, sizeof(setting), 0) == 1
++                         && setting[0] == '1';
++            SetIoErr(old_error);
++            ULONG limit = ctx->mem_size - address, length = 0;
++            if (limit > sizeof(path) - 1)
++                limit = sizeof(path) - 1;
++            while (length < limit && name[length]) {
++                path[length] = name[length];
++                length++;
++            }
++            path[length] = '\0';
++            APTR window = me->pr_WindowPtr;
++            if (suppress)
++                me->pr_WindowPtr = (APTR)(SIPTR)-1;
++            bug("[r2-lock] enter path=\"%s\" mode=%ld window=%p suppress=%u\n",
++                path, (long)type, window, (unsigned)suppress);
++            BPTR lock = Lock(name, type);
++            LONG error = IoErr();
++            if (suppress)
++                me->pr_WindowPtr = window;
++            bug("[r2-lock] exit lock=%p error=%ld\n", (APTR)(IPTR)lock, (long)error);
++            SetIoErr(error);
++            return (IPTR)m68k_lock_out(ctx, lock);
++        }
++    }
+     return (IPTR)m68k_lock_out(ctx, Lock(name, type));
+ }
+ 

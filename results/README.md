@@ -1,5 +1,10 @@
 # Research campaign results
 
+[R2 scatter backing](R2/2027-01-02-scatter-x86_64/RESULTS.md) qualifies
+same-base virtual growth over physically distinct runs in the interpreter
+and JIT under bounded fragmentation. It also records availability,
+engine-startup limits, first-run costs, and the GNU Make requester diagnosis.
+
 [R2 native x86_64 integration](R2/2027-01-02-native-x86_64/RESULTS.md)
 compares the fixed and elastic arenas after restoring the emulator's
 native runtime dependencies. Both elastic execution modes passed the
@@ -34,5 +39,6 @@ Standalone native evidence is primary; the frozen hosted campaign is supplementa
 | A3.4 extension | Standalone PC SMP x86_64, AROS `d96306948f915be86de7628784408d8e57e6074c`, private patch | Closed for owner review, bounded qualification | [Report](A3/2027-01-02-native-x86_64-robustness/RESULTS.md), [plan](A3/2027-01-02-native-x86_64-robustness/PLAN.md), [reproduce](A3/2027-01-02-native-x86_64-robustness/REPRODUCE.md), [raw](A3/2027-01-02-native-x86_64-robustness/raw/) | 17 boots completed. 8 KiB to 4 KiB warm charge, 264 KiB table retention, two concurrent callers under bounded pressure. Timing signal after elastic activity unresolved. |
 | A3.5 recovery and efficiency | Standalone PC SMP x86_64, AROS `d96306948f915be86de7628784408d8e57e6074c`, original and two experimental kernels | Closed for owner review, bounded qualification | [Report](A3/2027-01-02-native-x86_64-recovery/RESULTS.md), [plan](A3/2027-01-02-native-x86_64-recovery/PLAN.md), [reproduce](A3/2027-01-02-native-x86_64-recovery/REPRODUCE.md), [raw](A3/2027-01-02-native-x86_64-recovery/raw/) | Nine boots. 264 KiB sparse table retention reduced to zero, 8 KiB to 4 KiB per table, direct TLSF fit and cold rollback demonstrated in the private slot. General MMU reclamation and AArch64 runtime remain open. |
 | R2.1 and R2.2 | Standalone PC SMP x86_64, AROS `d96306948f915be86de7628784408d8e57e6074c` | Partial qualification | [Report](R2/2027-01-02-native-x86_64/RESULTS.md), [plan](R2/2027-01-02-native-x86_64/PLAN.md), [reproduce](R2/2027-01-02-native-x86_64/REPRODUCE.md), [raw](R2/2027-01-02-native-x86_64/raw/) | Both elastic modes passed 15/15 memory runs each. TLSF rejected the advertised largest block and supplied the lower tested size. GNU makeinfo generated the expected Info output on RAM: in all four arms. Availability, chipset and broader application compatibility remain open. |
+| R2 scatter backing | Same standalone source and PC SMP profile as R2 | Bounded qualification | [Report](R2/2027-01-02-scatter-x86_64/RESULTS.md), [plan](R2/2027-01-02-scatter-x86_64/PLAN.md), [reproduce](R2/2027-01-02-scatter-x86_64/REPRODUCE.md), [raw](R2/2027-01-02-scatter-x86_64/raw/) | Both engines held 75 MiB through physical breaks. Exact backed largest passed. Prospective availability and engine-private memory under extreme fragmentation remain open. GNU Make passed with an explicit `INCLUDE:` assign. |
 
 When executing a campaign, add a row for each actual campaign directory. Link its RESULTS.md (including raw evidence links), PLAN.md and REPRODUCE.md. Record exact revision and actual platform. Do not overwrite evidence from earlier runs. Keep status up to date and distinguish measured results from hypotheses.

@@ -48,6 +48,17 @@ output in both modes on RAM:. The FAT fixture lacks an operation
 makeinfo needs, and other application coverage remains incomplete.
 [R2 comparison](results/R2/2027-01-02-native-x86_64/RESULTS.md)
 
+The next R2 candidate backed contiguous virtual intervals with
+physically distinct runs. It held the same 75 MiB guest workload in
+both execution modes while the largest native hole was under 28 MiB,
+then returned both extensions at the same base. The conservative guest
+availability report now describes backed free space. Prospective
+availability and engine-private allocations under finer fragmentation
+remain open. GNU Make completed in both modes when the test fixture
+provided the requested `INCLUDE:` assign.
+[Scatter backing](results/R2/2027-01-02-scatter-x86_64/RESULTS.md) ·
+[R3 shared guest qualification](docs/r3-shared-guest-qualification.md)
+
 The roadmap tracks R2 completion, AArch64 replication including the
 1 GiB Raspberry Pi 3B, and optional shared Amiga environments.
 A4, R3 and upstream work require separate owner authorization.
