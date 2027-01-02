@@ -1,555 +1,552 @@
-# Proposta: reserva virtual nativa com backing contabilizado
+# Native virtual address reservation with accounted backing
 
-Data: 2027-01-02 UTC. Estado: **proposta arquitetural para avaliação de Jaime Dias**.
-O proprietário considerou satisfatória a extensão experimental da A2 e solicitou
-este aprofundamento documental. Isso não aprova implementação no kernel, R2,
-mudança de SDK, alteração de outros repositórios ou PR upstream.
+Date: 2027-01-02 UTC. Status: **architectural proposal for review by Jaime Dias**.
+The owner accepted the A2 experimental extension and requested this design
+study. Authorization for kernel implementation, R2, SDK changes, changes to
+other repositories, and upstream PRs remains separate.
 
-## 1. Recomendação e limite da proposta
+## 1. Recommendation and scope
 
-Proponho um serviço opt-in de **intervalos virtuais possuídos**, inicialmente
-nos nativos x86_64 e AArch64, alojado em `kernel.resource`. O serviço separaria:
+Add an opt-in service for **owned virtual address ranges** to
+`kernel.resource`, initially on native x86_64 and AArch64. The service would
+manage four distinct contracts:
 
-1. propriedade de um intervalo no espaço virtual global;
-2. obtenção de backing por alocações contabilizadas do TLSF;
-3. associação e remoção dessas páginas pelas MMUs existentes;
-4. referências ativas que impedem retirar ou devolver o backing.
+1. Ownership of an interval in the global virtual address space.
+2. Acquisition of backing through accounted TLSF allocations.
+3. Mapping and unmapping those pages through the existing MMU mechanisms.
+4. Tracking live references that prevent backing from being withdrawn or freed.
 
-O TLSF continua gerindo a RAM nativa. A reserva virtual não vira um MemHeader de
-RAM, não aumenta `AvailMem()` e não cria um segundo orçamento físico. As páginas
-são obtidas antes de informar sucesso na operação de compromisso. Sem swap,
-overcommit, compactação de alocações vivas, espaços de endereços por processo
-ou compromisso automático por page fault nesta primeira proposta.
+TLSF continues to manage native RAM. A reservation consumes virtual address
+space and ownership metadata. It creates no RAM MemHeader, adds nothing to
+`AvailMem()`, and shares the existing physical budget. Commit obtains backing
+before reporting success. The initial scope excludes swap, overcommit,
+compaction of live allocations, per-process address spaces, and automatic
+commit on page fault.
 
-Esse núcleo pode ser um serviço genérico do AROS. Um consumidor não precisa
-ser um emulador: pode querer uma região de dados que cresça sem mudar seus
-endereços. **A utilidade e os ganhos desses outros consumidores são hipóteses**,
-não novos resultados da A2. O kernel não conhece Chip RAM, endereços 68k, hunks,
-JIT, handles ou políticas de heap guest.
+This can be a generic AROS service. For example, another consumer might need
+a data region that grows while its addresses remain stable. The utility and
+benefits for such consumers remain hypotheses. Guest addresses, Chip RAM,
+hunks, JIT, handles, and guest heap policies belong to the emulator.
 
-Para o m68kemu, recomendo avaliar uma **janela única com Chip RAM densa e Fast
-RAM de backing variável**. Isso conserva o cálculo `base + endereço_guest`
-para bytes efetivamente acessíveis. Não implica manter todos os acessos, scans,
-interfaces e pressupostos atuais sem alterações. A alternativa segmentada
-continua válida e não é descartada por preferência estética pela paginação.
+For m68kemu, evaluate **one window with densely backed Chip RAM and elastic
+Fast RAM**. Accessible bytes can retain `base + guest_address` translation.
+Access checks, scans, interfaces, and current assumptions still need review.
+Segmented memory remains a viable alternative.
 
-## 2. Evidência aceita e fatos de fonte
+## 2. Accepted evidence and source findings
 
-Base documental deste trabalho: pesquisa em `bed55f93aa1be098bc5f972a4a21dbe17e36c8d1`;
-AROS inspecionado em `d96306948f915be86de7628784408d8e57e6074c`.
-Nenhum experimento, build ou boot foi repetido para redigir esta proposta.
+The research baseline is `bed55f93aa1be098bc5f972a4a21dbe17e36c8d1`.
+The inspected AROS revision is `d96306948f915be86de7628784408d8e57e6074c`.
+This design study used existing evidence and involved no additional experiments,
+builds, or boots.
 
-| Base | O que sustenta | O que não sustenta |
+| Evidence | What it establishes | What remains open |
 | --- | --- | --- |
-| [A2: resultados nativos](../results/A2/2027-01-01-native-elastic-primitives/RESULTS.md) | Quatro boots por arquitetura; 140 ciclos por alvo, 35 com backing fisicamente diferente; bytes e endereço da outra página preservados | Serviço de reserva, janela esparsa de 4 GiB ou integração elástica do m68kemu |
-| [Snapshots e análise](../results/A2/2027-01-01-native-elastic-primitives/analysis.json) | Unmap sozinho não devolveu RAM; FreeMem devolveu blocos de 12 KiB, dos quais uma página de 4 KiB era mapeada; reutilização independente observada | Que padding e metadados tenham custo zero ou que o hypervisor devolva residência física |
-| [Custos de mapeamento](../results/A2/2027-01-01-native-elastic-primitives/cycles.csv) | Primeira divisão reteve 8 KiB por boot; ciclos posteriores não acrescentaram retenção naquela região | Recuperação de tabelas em muitas regiões virtuais e contextos distintos |
-| [Lacunas identificadas](../results/A2/2027-01-01-native-elastic-primitives/MISSING-CAPABILITIES.md) | MEMF_VIRTUAL não fez reserva sem RAM; tradução física genérica devolveu o alias; limites exclusivos ULONG não representam 2^32 | Ausência de MMU, necessidade de substituir TLSF ou impossibilidade arquitetural de endereçar 4 GiB |
-| [Fonte numerada](../results/A2/2027-01-01-native-elastic-primitives/raw/source-contracts.txt) e [suplemento](../results/A2/2027-01-01-native-elastic-primitives/raw/source-supplement.txt) | Interfaces e implementações Exec/kernel/MMU, capacidade fixa do m68kemu, ABI do engine e DMA | Qualificação automática de todas as chamadas nativas ou de hardware real |
-| [Contrato TLSF](../results/A2/2027-01-01-native-elastic-primitives/raw/tlsf-free-contract.txt) | Liberação usa a unidade de alocação inteira; existem callbacks de alocação alinhada | Que um ponteiro interior possa ser liberado, ou que o callback alinhado já seja uma API pública qualificada |
+| [A2 native results](../results/A2/2027-01-01-native-elastic-primitives/RESULTS.md) | Four boots per architecture and 140 cycles per target, including 35 with different physical backing. The other page kept its address and contents. | A reservation service, a sparse 4 GiB window, and elastic m68kemu integration. |
+| [Snapshots and analysis](../results/A2/2027-01-01-native-elastic-primitives/analysis.json) | Unmapping alone returned no RAM. FreeMem returned 12 KiB blocks, each providing one mapped 4 KiB page. Independent reuse was observed. | Padding and metadata costs in an integrated provider, and hypervisor residency recovery. |
+| [Mapping costs](../results/A2/2027-01-01-native-elastic-primitives/cycles.csv) | The first split retained 8 KiB per boot. Later cycles added no retention in the tested region. | Table reclamation across many regions and contexts. |
+| [Identified gaps](../results/A2/2027-01-01-native-elastic-primitives/MISSING-CAPABILITIES.md) | MEMF_VIRTUAL did not reserve without RAM. Generic physical translation returned the alias. Exclusive ULONG bounds cannot represent 2^32. | A supported reservation contract and an interface that represents the full logical extent. |
+| [Numbered source](../results/A2/2027-01-01-native-elastic-primitives/raw/source-contracts.txt) and [supplement](../results/A2/2027-01-01-native-elastic-primitives/raw/source-supplement.txt) | Exec, kernel and MMU interfaces and implementations, m68kemu's fixed capacity, engine ABI, and DMA paths. | Qualification of all native calls and real hardware. |
+| [TLSF contract](../results/A2/2027-01-01-native-elastic-primitives/raw/tlsf-free-contract.txt) | Free uses the entire allocation unit. Aligned allocation callbacks exist. | A qualified public aligned allocation API. Interior pointers cannot be freed. |
 
-Os nativos foram AROS standalone em QEMU/TCG. x86_64 usou kernel próprio da
-revisão fixada, com bibliotecas de filesystem de procedência experimental.
-AArch64 reutilizou o controle experimental reportado como `8ccf1f6826`:
-os blobs críticos comparados são iguais, mas a correspondência completa entre
-fonte, SDK e binários continua não qualificada. Modos VA observados: 48 e 39
-bits, respectivamente. Os JITs traduziram de fato e passaram 23 checks por boot;
-o teste era um domínio inteiramente backed de 64 KiB, não memória guest esparsa.
+Both targets ran standalone AROS in QEMU/TCG. x86_64 used a kernel built from
+the pinned revision with experimental filesystem libraries. AArch64 reused
+the experimental control reported as `8ccf1f6826`. The critical source blobs
+compared identically, while full source, SDK, and binary correspondence remains
+unqualified. Observed virtual address widths were 48 and 39 bits, respectively.
+Both JITs executed translated code and passed 23 checks per boot in a fully
+backed 64 KiB domain. Sparse guest memory was outside that test.
 
-O trabalho original do m68kemu é atribuído a Fabian Schmieder; a evolução de
-compatibilidade e o JIT, a Michele Dipace (kaffeine), conforme a
-[proveniência existente](current-architecture.md). Esta proposta complementa
-esses desenhos e os mecanismos MMU/TLSF do AROS Development Team; não os
-reclassifica como implementações deste projeto.
+Fabian Schmieder created the original m68kemu. Michele Dipace (kaffeine)
+developed compatibility improvements and the JIT. The proposal builds on
+their designs and the AROS Development Team's MMU and TLSF work.
+[Project provenance](current-architecture.md)
 
-## 3. Organização mínima no AROS
+## 3. Minimal organization in AROS
 
 ```mermaid
 flowchart TD
-    C[Consumidor genérico ou m68kemu] --> V[Serviço VM em kernel.resource]
-    V --> R[Propriedade do intervalo virtual]
-    V --> B[Adaptador de backing contabilizado]
-    B --> T[TLSF e despacho de memória Exec existentes]
-    V --> M[Adaptadores MMU x86_64 e AArch64]
-    M --> P[Tabelas de páginas e sincronização existentes]
-    C --> D[Acesso a bytes: base estável + offset]
-    P -. estabelece a vista .-> D
+    C[Generic consumer or m68kemu] --> V[VM service in kernel.resource]
+    V --> R[Virtual range ownership]
+    V --> B[Accounted backing adapter]
+    B --> T[Existing TLSF and Exec memory dispatch]
+    V --> M[x86_64 and AArch64 MMU adapters]
+    M --> P[Existing page tables and synchronization]
+    C --> D[Byte access using stable base plus offset]
+    P -. establishes the view .-> D
 ```
 
-O serviço atua nas mudanças de backing e na obtenção de leases. Não precisa
-ser chamado para cada load/store válido da CPU. A validação de memória guest
-e os custos do interpretador/JIT são uma camada diferente.
+The service handles backing changes and leases. Valid CPU loads and stores
+can use the resulting mapping directly. Guest access checks and their
+interpreter and JIT costs belong to the consumer.
 
-### 3.1. Propriedade virtual antes de criar aliases
+### 3.1. Establish virtual ownership before creating aliases
 
-A opção mínima recomendada é uma **arena VA de serviço declarada pela plataforma**,
-inicializada antes de ser disponibilizada aos consumidores. Ela seria excluída
-dos mapas identity de RAM, kernel, bootstrap, firmware, MMIO e regiões de
-dispositivos presentes ou reservadas pela plataforma. Base e tamanho são política
-do port e da configuração de boot, não constantes escolhidas pelo m68kemu.
+The proposed minimum is a **platform-declared virtual address arena**,
+initialized before consumers can use it. It must exclude RAM identity
+mappings, kernel, bootstrap, firmware, MMIO, and device regions present or
+reserved by the platform. The port and boot configuration determine its base
+and size.
 
-Dentro dela, um registro global de intervalos livres/reservados concede uma
-janela com base imutável até `Release`. Uma lista ordenada com fusão de intervalos
-é uma escolha inicial simples; uma árvore só se justificaria por escala medida.
-Um lock curto protege a reserva/liberação; não fica preso durante AllocMem,
-esperas, IPI ou I/O. A reserva consome descritores, não backing proporcional à
-capacidade. Metadados de páginas/extents aparecem somente ao comprometer memória.
+A global registry of free and reserved intervals grants each window a fixed
+base until `Release`. Start with an ordered list that merges adjacent free
+intervals. Consider a tree if measured scale warrants it. A short lock protects
+reservation and release. AllocMem, waits, IPIs, and I/O take place outside that
+lock. Reservation uses descriptors. Page and extent metadata are created as
+memory is committed.
 
-Todos os caminhos públicos de mapeamento, desmapeamento e proteção precisam
-respeitar essa exclusão, inclusive `KrnMapGlobal`, `KrnUnmapGlobal` e o caminho
-de `KrnSetProtection`. Um chamador legado sem autorização não pode sobrescrever
-nem os buracos de uma janela. O backend interno do serviço usa os mecanismos
-MMU existentes mediante propriedade verificada; não precisa chamar um LVO que
-ele próprio acabaria rejeitando.
+All public mapping, unmapping, and protection paths must honor the exclusion,
+including `KrnMapGlobal`, `KrnUnmapGlobal`, and the `KrnSetProtection` path.
+The guard covers unbacked holes as well as mapped pages. The service's internal
+backend verifies ownership before using the existing MMU mechanisms, below
+the public vector checks.
 
-Essa escolha evita exigir, no primeiro passo, um inventário transacional de
-**todo** mapa legado arbitrário: protege-se uma classe VA dedicada. Ainda exige
-auditar bootstrap, mapeadores internos, BARs e caminhos que contornam os LVOs.
-Uma região só é elegível depois dessa auditoria. Hotplug/mapeamentos futuros que
-conflitem devem falhar explicitamente; não se desloca uma janela viva. Uma
-plataforma sem região elegível anuncia indisponibilidade. Não se escolhe um
-endereço aparentemente livre para fabricar suporte.
+A dedicated arena bounds the initial work. Audit bootstrap mappings, internal
+mappers, BARs, and any paths that bypass the public vectors before declaring
+a range eligible. Conflicting hotplug or future mappings fail explicitly.
+Live windows stay in place. A port without an eligible region advertises the
+service as unavailable. An apparently unused address is insufficient evidence
+of ownership.
 
-AROS mantém um espaço de endereços compartilhado. O handle registra propriedade
-e vida útil, não cria isolamento de segurança contra código privilegiado que
-escreva em tabelas diretamente. Nem este serviço nem o m68kemu viram um sandbox.
+AROS retains its shared address space. The handle tracks ownership and
+lifetime within that model. Privileged code that can edit tables directly
+remains outside this protection contract.
 
-### 3.2. Backing com TLSF preservado
+### 3.2. Obtain backing through TLSF
 
-Um adaptador interno obtém **alocações independentes** de RAM nativa pelo despacho
-Exec e pelo TLSF, retendo o ponteiro original, tamanho, páginas utilizáveis,
-restrições nativas e a informação de cobrança. A associação utiliza esses tokens,
-nunca um endereço físico arbitrário enviado pelo consumidor.
+An internal adapter obtains **independent native RAM allocations** through
+Exec dispatch and TLSF. It records the original pointer, size, usable pages,
+native constraints, and accounting information. Mapping uses those allocation
+tokens. Arbitrary caller-supplied physical addresses are outside the interface.
 
-A opção de produção a qualificar é expor internamente a alocação alinhada já
-presente em `MemHeaderExt`/TLSF pelo mesmo despacho e disciplina de locks de Exec.
-Não se chama o callback diretamente a partir de aplicações. Isso requer validar
-fragmentos mínimos, bordas, alinhamento e concorrência; a existência do callback
-não é essa qualificação. Não há proposta de mudar o algoritmo TLSF ou converter
-seus MemHeaders para o page allocator genérico.
+The production option to qualify is internal access to the aligned allocation
+already present in `MemHeaderExt` and TLSF, through Exec's existing dispatch and
+locking discipline. Applications use the service. Qualification must cover
+minimum fragments, boundaries, alignment, and concurrency. The TLSF algorithm
+and its MemHeaders retain their current role.
 
-Um fallback verificável é a alocação comum com padding e alinhamento interno,
-guardando o token bruto inteiro, como na A2. O experimento usou 12 KiB para
-obter uma página interior de 4 KiB; isso não é uma meta de eficiência. Se esse
-fallback for usado, sua cobrança inteira aparece nos números. Blocos maiores
-podem amortizar padding, mas só são devolvidos quando **toda a unidade bruta**
-deixa de ter aliases/referências. A granularidade de decommit e a de devolução
-física não podem ser confundidas.
+Ordinary allocation with padding and interior alignment provides a fallback
+that can be checked against A2. The probe used 12 KiB to obtain one interior
+4 KiB page. Account for the entire raw allocation when using this approach.
+Larger units can amortize padding. The entire raw unit must be free of aliases
+and references before RAM returns to TLSF. Decommit granularity and physical
+reclamation granularity can therefore differ.
 
-Nunca se aplica FreeMem a um endereço interior ou a uma fração do velho bloco
-de 32 MiB: o TLSF inspecionado libera a alocação identificada pelo header,
-ignorando o tamanho informado em seu callback de free. O orçamento físico real
-continua sendo reduzido/aumentado por alocações/liberações nativas normais.
+FreeMem receives the original allocation pointer. The inspected TLSF free
+callback identifies the allocation by its header and ignores the supplied
+size. It cannot return a fraction of the old 32 MiB block. Ordinary native
+allocations and frees continue to determine the physical budget.
 
-O adaptador inicial é qualificado para os pools de RAM nativa cujo mapeamento e
-tradução física são conhecidos nos dois ports. Um MemHeader gerido por outro
-driver não é presumido identity/contíguo. Um futuro port fornece um adaptador
-compatível ou retorna `UNSUPPORTED`, sem fingir suporte genérico.
+Initially qualify the adapter for native RAM pools with known mapping and
+physical translation on the two ports. Other driver-managed MemHeaders need
+their own guarantees concerning identity and contiguity. A port supplies a
+compatible adapter or returns `UNSUPPORTED`.
 
-### 3.3. Serviço e interfaces candidatas
+### 3.3. Candidate interfaces
 
-Os nomes abaixo são **notação de contrato**, não headers implementados nem ABI
-aprovada. O local sugerido é `kernel.conf`, acrescentando novos vetores/versionamento
-sem ocupar slots reservados a outras compatibilidades, mais um header próprio
-de recurso e geração dos protótipos. MEMF_VIRTUAL/AllocMem legados não mudam de
-significado silenciosamente.
+The names below describe contracts subject to ABI review. The proposed home
+is `kernel.conf`, with new versioned vectors, a resource header, and generated
+prototypes. Keep slots reserved for other compatibility purposes available.
+Existing `MEMF_VIRTUAL` and AllocMem semantics remain in effect.
 
-| Operação candidata | Contrato necessário |
+| Candidate operation | Required contract |
 | --- | --- |
-| `KrnVMGetCaps` | Versão/tamanho da estrutura; granule, alinhamento e capacidade máxima; tipos de backing, restrições de contexto, sincronização e perfil CPU/DMA realmente qualificados |
-| `KrnVMReserveA` | Recebe capacidade e alinhamento, devolve handle opaco e base; não faz AllocMem do payload. Valida overflow, canonicidade e conflito. Não oferece MAP_FIXED em endereço alheio |
-| `KrnVMCommitA` | Compromete um intervalo alinhado ainda vazio com backing pertencente ao serviço; opções incluem clear, permissões e restrições de RAM. Falta de RAM falha antes de informar sucesso |
-| `KrnVMDecommit` | Remove backing de intervalo alinhado sem leases ativos; mantém a reserva e sua base. Retorna apenas após a sincronização exigida para reutilizar os tokens |
-| `KrnVMPinSpan` / `KrnVMUnpin` | Valida o span inteiro, retém objeto/backing e devolve lease. Modo CPU exige bytes acessíveis; modo DMA exige capacidade/plataforma apropriadas. Não compromete páginas implicitamente |
-| `KrnVMQuery` | Distingue capacidade virtual, bytes comprometidos, unidades brutas de backing, metadados e estado/geração. Não denomina isso RSS nem soma aliases como RAM adicional |
-| `KrnVMQueryPhysicalRun` | Sob lease, retorna status e maior prefixo fisicamente contíguo. Endereço físico zero não serve como único discriminante de erro; não é endereço de barramento |
-| `KrnVMRelease` | Só libera janela vazia, sem leases/transações/referências além da posse a encerrar; caso contrário BUSY. Não descarta backing vivo implicitamente |
+| `KrnVMGetCaps` | Return structure version and size, granule, alignment, maximum capacity, backing types, calling context, synchronization requirements, and qualified CPU or DMA profiles. |
+| `KrnVMReserveA` | Accept capacity and alignment and return an opaque handle and base without allocating payload. Validate overflow, address canonicity, and conflicts. The service chooses an owned range. |
+| `KrnVMCommitA` | Commit an empty aligned interval using service-owned backing. Options include clearing, permissions, and RAM constraints. Report insufficient backing before success. |
+| `KrnVMDecommit` | Remove backing from an aligned interval with no active leases. Retain the reservation and its base. Return only after synchronization permits reuse of the backing tokens. |
+| `KrnVMPinSpan` and `KrnVMUnpin` | Validate the entire span and retain the object and backing through a lease. CPU mode requires accessible bytes. DMA mode requires the appropriate platform capabilities. A pin cannot commit pages. |
+| `KrnVMQuery` | Report virtual capacity, committed bytes, raw backing units, metadata, state, and generation separately. Aliases contribute no additional backing charge. RSS is outside this query. |
+| `KrnVMQueryPhysicalRun` | Under a lease, return a status and the longest physically contiguous prefix. Physical address zero is a valid address, so status is separate. Bus addressing remains platform-specific. |
+| `KrnVMRelease` | Release an empty window once all leases, transactions, and other references are gone. Return BUSY otherwise. |
 
-Capacidades e limites exclusivos usam inteiros de 64 bits; endereços nativos
-usam o tipo nativo, e endereços guest continuam de 32 bits. Estruturas levam
-`size_of`/versão. A API recusa casos não suportados antes de alterar o estado.
-Erros distinguem argumento/faixa, falta de VA, falta de RAM, ocupado, não
-suportado e objeto danificado. Esses resultados não são fundidos em NULL.
+Use 64-bit capacities and exclusive bounds, native types for native addresses,
+and 32-bit guest addresses. Structures carry `size_of` and version fields.
+Reject unsupported requests before changing state. Return distinct statuses
+for invalid arguments or ranges, insufficient VA, insufficient RAM, busy,
+unsupported operations, and a damaged object.
 
-Não incluir inicialmente importação de RAM física arbitrária, mapeamento de
-device memory, compartilhamento entre objetos, remap substituindo páginas vivas,
-evicção ou callbacks de aplicação executados sob locks do kernel. O consumidor
-obtém backing denso do serviço uma vez para sua região fixa; importação de
-buffers externos seria extensão separada, com propriedade/cache/lifetime próprios.
+The initial interface excludes importing arbitrary physical RAM, device
+mapping, sharing between objects, replacing live mappings, eviction, and
+application callbacks under kernel locks. The consumer obtains dense backing
+from the service once for its fixed region. External buffer import would need
+a separate ownership, cache, and lifetime contract.
 
-## 4. Ciclo de vida, falhas e sincronização
+## 4. Lifecycle, failure, and synchronization
 
-Estados por intervalo: reservado vazio, em compromisso, comprometido, em
-retirada e, excepcionalmente, em quarentena. O handle tem geração e referências;
-não pertence obrigatoriamente a uma só Task. O encerramento da Task criadora
-não destrói memória que outro cliente ou uma operação assíncrona ainda usa.
-O cliente continua responsável por encerrar sua unidade de recursos. Falha de
-cleanup mantém/quarentena memória com diagnóstico; não produz use-after-free.
+An interval can be reserved and empty, committing, committed, being withdrawn,
+or quarantined. The handle has a generation and references independent of any
+one Task. Backing survives the creating Task while other clients or asynchronous
+operations still use it. The owner remains responsible for closing the object.
+If cleanup cannot establish safety, quarantine the affected resources and
+report the failure.
 
-**Commit:** validar e serializar a operação; reservar metadados e obter backing;
-limpar bytes antes da exposição; preparar recursos de tabelas/rollback antes
-das escritas; mapear; concluir barreiras e shootdown; publicar o estado comprometido.
-O consumidor não acessa o intervalo em preparação. Páginas já válidas fora dele
-mantêm endereços e conteúdo. Não há promessa de publicação atômica de múltiplas
-PTEs para CPUs que deliberadamente acessem a faixa antes do retorno.
+**Commit.** Validate and serialize the operation, reserve metadata, obtain
+backing, clear bytes before exposure, prepare table resources and rollback
+before writes, map, complete barriers and shootdown, then publish the committed
+state. Consumers defer access until publication. Existing valid pages outside
+the interval keep their addresses and contents. Access before the call returns
+is outside the contract, since a range of PTEs may become visible incrementally.
 
-**Decommit:** o consumidor primeiro torna suas execuções e usuários quiescentes
-e invalida referências derivadas, como código traduzido. O serviço fecha a faixa
-a novos pins, recusa pins vivos, remove os aliases, aguarda a conclusão MMU/TLB
-e só então devolve unidades brutas elegíveis ao TLSF. O identity map dos donors,
-usado pelo sistema nativo, não é removido. Na janela realmente reservada, o
-buraco fica sem mapeamento: não se restaura um identity map como no controle A2.
+**Decommit.** The consumer first brings relevant execution and users to
+quiescence and invalidates derived references such as translated code. The
+service blocks new pins, refuses withdrawal while pins are live, removes the
+aliases, waits for MMU and TLB completion, and returns eligible raw units to
+TLSF. The native identity mapping of the donor allocations remains intact.
+The decommitted window interval becomes unmapped. The identity restoration
+used in A2 was specific to its physically backed control window.
 
-Falha normal deve preservar o mapa lógico anterior. Como os mappers atuais
-admitem falha parcial, isso demanda planejamento/registro de progresso e caminho
-de rollback, não apenas traduzir seu booleano. Se não se consegue desfazer uma
-mudança com segurança, o resultado é **objeto em quarentena**, mantendo posse VA
-e todos os tokens potencialmente referenciados. Não retornar NOMEM sugerindo
-estado intacto nem liberar RAM que talvez continue mapeada. Alocações de tabelas
-retidas podem permanecer cobradas mesmo após rollback; isso deve ser reportado.
+A recoverable failure preserves the previous logical map. The existing mappers
+can fail after partial progress, so the service needs preparation, progress
+tracking, and rollback. When safe rollback is impossible, report quarantine
+and retain VA ownership and every potentially referenced token. A plain
+out-of-memory status would incorrectly imply that the old state survived.
+Retained table allocations can remain charged after rollback and must be
+reported.
 
-A primeira versão deve operar em contexto de Task que possa aguardar, com
-interrupções habilitadas e fora de contextos em que o port só conclua o shootdown
-assincronamente. Isso é uma precondição verificável, não uma mudança silenciosa
-do contrato de KrnMapGlobal para todos os drivers. Chamadas inadequadas falham
-antes da mutação; não se adiciona uma fila de commits diferidos na versão mínima.
+Run the first version in a Task context that can wait, with interrupts enabled
+and outside contexts in which the port completes shootdown only asynchronously.
+Reject an unsuitable context before mutation. Keep the existing raw mapper
+contract for drivers. Deferred commit queues are outside the initial scope.
 
-Ordem de responsabilidades: lock curto do registro VA; transação serializada do
-objeto; alocação por Exec/TLSF sem spinlock de PTE preso; escrita de tabelas sob
-serialização arquitetural; shootdown sem prender um lock de que a outra CPU
-precise. Locks de dados não tornam seguro esperar IPI sob Disable/Forbid.
-O x86_64 já documenta esse cuidado e possui lock de PTEs; AArch64 precisa da
-qualificação/serialização correspondente. Barreira TLB não resolve sozinha a
-corrida entre dois escritores de tabelas.
+Take the VA registry lock briefly, serialize the object transaction, allocate
+through Exec and TLSF outside the PTE spinlock, serialize table writes through
+the architecture backend, and perform shootdown without holding a lock another
+CPU needs. Waiting for an IPI under Disable or Forbid remains unsafe. x86_64
+already documents this constraint and has a PTE lock. AArch64 needs equivalent
+serialization and qualification. TLB barriers do not serialize concurrent
+table writers.
 
-No AArch64, revisar as transições de descritores, em particular a troca de um
-descritor válido por outro e a divisão de blocos, para determinar onde o port
-precisa de break-before-make. Comprometer uma página vazia e descomprometer
-uma página válida são as únicas transições de payload do perfil inicial.
-O serviço publica o novo estado somente após a conclusão da transição exigida
-pelo backend. O teste A2 em TCG não certifica esse protocolo em hardware.
+On AArch64, review descriptor transitions, especially valid-to-valid
+replacement and block splitting, to determine where the port requires
+break-before-make. Initial payload transitions are limited to committing an
+empty page and decommitting a valid page. Publish the new state only after
+the backend completes its required transition. A2 in TCG did not qualify
+that protocol on hardware.
 
-Inicialmente, usar páginas pequenas nas regiões elásticas evita prometer split
-de superpáginas sem alocação durante retirada. Otimização para blocos de 2 MiB
-é posterior; regiões densas imutáveis podem ser tratadas separadamente se o
-backend garantir seus contratos. Não se desenha outro construtor de page tables.
+Start with small pages in elastic regions so withdrawal can avoid allocating
+a table to split a large mapping. Consider 2 MiB blocks later. Dense immutable
+regions can use a separate policy if the backend meets their contracts.
+Reuse the existing page table construction mechanisms.
 
-## 5. Contabilização e recuperação de metadados
+## 5. Accounting and metadata reclamation
 
-Uma reserva de capacidade C compromete **metadados de posse**, não C bytes de
-RAM. Ao comprometer U bytes lógicos, obtêm-se tokens nativos de cobrança A,
-possivelmente A > U por alinhamento/arredondamento. A cobrança real nunca é
-substituída por U para fabricar economia.
+Reserving capacity C allocates ownership metadata. Committing U logical bytes
+acquires native allocation tokens with total charge A, which may exceed U
+because of alignment and rounding. Report the actual native charge separately
+from logical committed bytes.
 
-O adaptador deve fornecer os tamanhos de alocação conhecidos e, para TLSF
-qualificado, a cobrança do próprio allocator sob sua disciplina de locking.
-Não se atribui a um objeto o delta de AvailMem medido antes/depois com outras
-CPUs concorrentes. Custos de allocator não observáveis ficam explícitos, não zero.
-O serviço não retira RAM fora de Exec nem a acrescenta virtualmente à MemList.
+The adapter should report known allocation sizes and, for qualified TLSF paths,
+allocator charges obtained under the appropriate locking. An `AvailMem()`
+delta observed while other CPUs allocate cannot be attributed exclusively to
+one object. Report unobservable allocator costs as such. Exec remains the
+source of RAM and the MemList continues to describe native resources.
 
-Tabelas globais podem ser compartilhadas por várias janelas. Manter um orçamento
-de page tables do **serviço/arena**, separado do backing privado, evita cobrar a
-mesma tabela duas vezes. Instrumentar a obtenção/uso/retensão de tabelas nos
-backends; uma Query por objeto não inventa atribuição exclusiva onde ela não existe.
+Global page tables can serve multiple windows. Track the service arena's page
+table budget separately from private backing to avoid double charging shared
+tables. Instrument table acquisition, use, and retention in the backends.
+Per-object queries should report only costs that can be assigned to that object.
 
-Há duas políticas possíveis, que precisam ser escolhidas antes de implementação:
+Two policies are available for review:
 
-- mínimo inicial: reusar tabelas vazias, contabilizar sua retenção e impor um
-  orçamento; ao atingir o limite, falhar em novos compromissos que exijam tabelas;
-- extensão posterior: recolher tabelas vazias mediante protocolo seguro de
-  walkers, referências e TLB, sem invalidar o esquema x86_64 que hoje as adiciona
-  permanentemente e usa essa propriedade em seu planejamento sem lock.
+- Initial policy. Reuse empty tables, account for retention, and cap table
+  consumption. Once the cap is reached, reject commits that need more tables.
+- Later extension. Reclaim empty tables with a protocol covering walkers,
+  references, and TLB completion. x86_64 currently assumes permanent table
+  insertion for parts of its lock-free planning, which would require review.
 
-Recomendo a primeira para limitar o escopo, **desde que exista uma arena VA finita,
-reutilização dos intervalos e limite aplicado antes de consumir metadados**.
-Sem esse teto, contextos pequenos em muitas regiões poderiam acumular o custo
-de 8 KiB observado por split. Release não pode prometer recuperar esse custo
-sem implementar a segunda política. Seu custo global continua no orçamento nativo.
+The first policy is the smaller scope, provided the arena is finite, intervals
+are reused, and the cap is enforced before consuming metadata. Otherwise small
+contexts scattered across many regions could accumulate the 8 KiB per split
+observed in A2. Under the initial policy, release returns private backing and
+the virtual interval while retained tables remain charged to the native budget.
 
-## 6. Tradução física, buffers e DMA
+## 6. Physical translation, buffers, and DMA
 
-O registro de backing pode resolver VA→PA **das regiões controladas pelo serviço**,
-sem exigir inicialmente um page-table walker universal. Isso só é correto porque
-outros mapeadores não podem alterar essas regiões. KrnVirtualToPhysical pode
-delegar essa classe ao novo registro, mantendo o caminho legado fora dela.
-Buraco/em preparação tem status distinto na nova interface; uma tradução
-instantânea nunca é uma garantia de lifetime.
+The backing registry can translate virtual to physical addresses **within
+service-owned regions**. This depends on keeping other mappers out. A universal
+page table walker is unnecessary for the initial scope. KrnVirtualToPhysical
+could delegate this class of addresses to the registry and retain its legacy
+path elsewhere. The new interface gives holes and ranges in preparation an
+explicit status. Use a lease to establish lifetime beyond an instantaneous
+translation.
 
-Perfil inicial recomendado: `CPU_SPANS`, com leases sobre bytes comprometidos.
-Não declarar DMA genérico automaticamente. Para um perfil `DMA_SPANS`, é preciso
-também adaptar e qualificar CachePreDMA/CachePostDMA nos ports selecionados:
-tradução correta, prefixo físico contíguo, direção/cache, alinhamentos e vida útil.
-Um prefixo pode terminar na primeira página mesmo quando o span CPU é contíguo.
+Start with the `CPU_SPANS` profile and leases on committed bytes. A future
+`DMA_SPANS` profile additionally requires adapting and qualifying CachePreDMA
+and CachePostDMA on selected ports, including correct translation, contiguous
+physical prefixes, direction and cache operations, alignment, and lifetime.
+A physically contiguous prefix can end at the first page of a span that is
+contiguous to the CPU.
 
-O chamador mantém seu lease até a conclusão real de I/O e do protocolo de cache;
-CachePostDMA não é, por si só, prova de que o hardware terminou. Endereços
-físicos de CPU não são automaticamente endereços de barramento: permanecem as
-responsabilidades de driver/HIDD, máscaras DMA e tradução específica da plataforma.
-Sem uma cadeia qualificada, usar um buffer convencional de cópia ou recusar a
-exportação. Não alterar silenciosamente todos os drivers para acreditar em aliases.
+The caller holds its lease until I/O and the cache protocol are complete.
+CachePostDMA alone does not establish hardware completion. CPU physical
+addresses still need platform bus translation, and drivers and HIDDs retain
+their responsibilities for DMA constraints and masks. Where that chain is
+unqualified, use a conventional copy buffer or reject the export.
 
-No m68kemu, spans enviados a APIs nativas exigem validação de toda a faixa e
-pins ligados ao ciclo já existente de IORequests, WaitIO/AbortIO, mensagens e
-destruição do contexto. Bytes guest continuam big-endian; estruturas tipadas
-continuam usando conversão/shadows. Um alias contíguo não corrige endianness,
-alinhamento de estruturas nem torna dispensáveis cópias de representação.
+In m68kemu, validate the full span and tie pins to the existing lifecycle of
+IORequests, WaitIO and AbortIO, messages, and context teardown. Guest bytes
+remain big-endian and typed structures retain their conversion and shadow
+handling. Contiguous aliases address the byte span. Endianness, alignment,
+and representation conversion still require their existing contracts.
 
-## 7. Chip RAM convencional e Fast RAM elástica
 
-A fonte fixada usa RGN_CHIP/RGN_FAST, limite baixo `M68KEMU_CHIP_END=0x200000`,
-reservas de vetores/bibliotecas e exclusões CIA/custom/ROM. Esse desenho é
-preservado semanticamente; o intervalo baixo inclui mais do que payload Chip RAM.
-Guest MEMF_CHIP não deve ser confundido automaticamente com uma exigência nativa
-MEMF_CHIP ou de DMA de uma máquina Amiga física.
+## 7. Conventional Chip RAM and elastic Fast RAM
 
-| Região guest | Tratamento proposto | Invariante |
+The pinned source uses RGN_CHIP and RGN_FAST, a low-memory boundary
+`M68KEMU_CHIP_END=0x200000`, vector and library reservations, and exclusions
+for CIA, custom registers, and ROM. Preserve these semantics. The low range
+includes more than Chip RAM payload. Guest MEMF_CHIP describes a guest
+allocation class. Native MEMF_CHIP and physical Amiga DMA requirements are
+separate contracts.
+
+| Guest region | Proposed treatment | Invariant |
 | --- | --- | --- |
-| Vetores, stubs/bibliotecas e região baixa/Chip existente | Backing denso, adquirido na criação e mantido até o último usuário do chipset/contexto | Mesmos endereços e capacidade; sem encolhimento ou paginação de Chip RAM |
-| ROM/reservas legíveis e stacks | Comprometer os intervalos necessários para conservar a semântica atual; inicialmente manter densa a reserva ROM compatível | Não transformar leituras antes válidas em faults nativos; stacks não são fixados no topo móvel da RAM física |
-| Fast RAM elegível | Capacidade lógica escolhida na criação; backing comprometido antes de uma alocação guest ter sucesso e retirado quando páginas/unidades inteiras ficarem livres | Endereços guest e base nativa de janela não mudam |
-| CIA/custom, handles e regiões excluídas | Mesma decodificação/representação e regras atuais | Não anunciar buracos de MMIO/handles como RAM livre |
+| Vectors, stubs, libraries, and the existing low-memory and Chip RAM region | Obtain dense backing at creation and hold it until the last chipset or context user is gone. | Preserve addresses and capacity. Chip RAM stays committed throughout its lifetime. |
+| ROM, readable reserved regions, and stacks | Commit intervals needed for current guest semantics. Initially keep the compatible ROM reservation densely backed. | Previously valid reads remain valid. Stack addresses stay independent of a changing physical RAM limit. |
+| Eligible Fast RAM | Choose logical capacity at creation. Commit backing before reporting guest allocation success and withdraw it once whole pages or units are free. | Guest addresses and the native window base stay stable. |
+| CIA, custom registers, handles, and excluded regions | Preserve decoding, representation, and existing rules. | MMIO and handle ranges remain excluded from free RAM. |
 
-Uma só janela `[G, G+C)` contém os offsets de todas essas regiões. Chip RAM pode
-ter backing nativo convencional distinto dos donors Fast e mesmo assim aparecer
-em `G+offset_chip`. O interpretador e o engine não precisam escolher outra base
-para acessar Chip versus Fast. Não se impõe contiguidade **física** à Fast RAM.
-O pedido de backing denso/contíguo para Chip é atendido ou falha, sem mudar para
-uma Chip RAM fragmentada quando o consumidor exigir essa propriedade.
+One window `[G, G+C)` contains the offsets for all regions. Chip RAM can use
+conventional native backing separate from the Fast RAM donors and still appear
+at `G+chip_offset`. The interpreter and engine can use the same base for both.
+Fast RAM can use nonadjacent physical pages. If a Chip RAM consumer requires
+dense or physically contiguous backing, honor that requirement or fail the
+request.
 
-Se um componente precisar manter um buffer Chip já existente, com páginas
-compartilhadas/desalinhadas ou lifetime externo, não é seguro aliasá-lo cegamente.
-A versão mínima usa backing pertencente ao serviço desde a criação do contexto.
-Importação futura exigiria contrato específico. Se não houver composição segura,
-o contexto usa o modo convencional, sem alterar outro repositório neste trabalho.
+An existing Chip RAM buffer with shared or misaligned pages or an external
+lifetime requires its own import contract. The initial design obtains
+service-owned backing at context creation. Where safe composition is unavailable,
+the context uses the conventional mode.
 
-Há um conflito real entre compatibilidade de ponteiros nativos baixos e capacidade:
-uma janela inteira de 4 GiB não cabe abaixo de 2 GiB. Para consumidores que
-ainda exijam ponteiros nativos de 31 bits, manter modo de capacidade limitada
-com reserva baixa qualificada. Uma janela maior/alta precisa de qualificação
-específica, não de remover a restrição e declarar compatibilidade.
+A full 4 GiB window cannot fit below 2 GiB. Consumers that still require
+31-bit native pointers need a limited-capacity mode with a qualified low
+reservation. A larger or higher window needs its own compatibility qualification.
 
-Outra opção é backing Chip físico baixo com alias alto na janela da CPU e vista
-convencional baixa exportada apenas ao consumidor Chip. Isso conserva bytes e
-DMA elegível, mas adiciona uma tradução reversa explícita: `host_to_guest` já não
-pode subtrair G de qualquer ponteiro exportado. Essa opção não é a base mínima
-recomendada e não foi demonstrada para Rigel. Um componente pode exigir uma
-vista CPU convencional sem exigir identidade física; cada contrato é qualificado
-separadamente, sem mudar semântica/capacidade de chipset para acomodar o provedor.
+Another option places Chip RAM backing in low physical memory, maps it high
+in the CPU window, and exports a conventional low view only to the Chip RAM
+consumer. This preserves the bytes and can preserve DMA eligibility where
+qualified. It also requires explicit reverse translation because
+`host_to_guest` cannot subtract G from every exported pointer. This option is
+outside the proposed minimum and remains untested with Rigel. A conventional
+CPU view and physical identity are separate consumer contracts. Preserve
+chipset semantics and capacity when qualifying either.
 
-### 7.1. O heap guest precisa participar
+### 7.1. Guest heap participation
 
-O TLSF nativo e o heap Amiga do m68kemu são allocators diferentes. Preservar o
-primeiro não dispensa modificar o segundo. O provedor guest deve comprometer
-payload, headers e páginas de metadados antes de tocar neles; só publica sucesso
-após a cobrança nativa. Free lists mantêm seus headers residentes. Uma página
-com um byte vivo, um header necessário ou pin não pode ser retirada.
+Native TLSF and the m68kemu Amiga heap are separate allocators. The guest
+provider must commit payload, headers, and metadata pages before touching them,
+then report success after native accounting. Free-list headers stay resident.
+A live byte, required header, or active pin keeps its page backed.
 
-O registro nativo de alocações guest existente pode ajudar, mas não substitui
-contagem de vida útil por página/unidade. Scans que percorrem todo mem_size,
-loaders, limpeza de segmentos, pools, stacks/Tasks compartilhadas e acessos a
-free-list precisam de auditoria. Não se percorrem páginas ausentes por ponteiro
-nativo. Handles/shadows mantêm sua precedência no mapa de endereços.
+The existing native record of guest allocations can help track lifetime.
+Per-page or per-unit tracking is still needed. Audit full-`mem_size` scans,
+loaders, segment clearing, pools, stacks shared by Tasks, and free-list
+accesses. Traversal must stay within backed pages. Handles and shadows retain
+their precedence in the address map.
 
-Guest AvailMem/LARGEST devem distinguir capacidade virtual compatível, Chip RAM
-densa livre e backing Fast realmente obtenível sob o orçamento nativo. Não basta
-anunciar C como RAM livre nem somar pools nativos sobrepostos. A resposta continua
-advisory sob concorrência; AllocMem pode falhar posteriormente. A política deve
-ser conservadora e compatível, não uma garantia de alocação futura por overcommit.
+Guest AvailMem and LARGEST need to distinguish compatible virtual capacity,
+free dense Chip RAM, and Fast RAM backing obtainable within the native
+budget. Exclude overlapping native pools from double counting. Results remain
+advisory under concurrency, and a subsequent AllocMem can fail. The reporting
+policy must preserve guest compatibility without promising future allocations
+through overcommit.
 
-## 8. Interpretador, JIT e preservação do caminho de tradução
+## 8. Interpreter and JIT address translation
 
-Escolher C e G uma vez evita redimensionar a base/size do domínio do engine a
-cada novo compromisso físico. Cresce o backing, não a identidade dos offsets.
-Porém **base+offset preservado não significa JIT/interpretador inalterados**:
+Choose C and G once so changing the physical backing leaves the engine
+domain's base, size, and guest offsets stable. Keeping base-plus-offset
+translation has the following implications:
 
-- acessos válidos já backed podem continuar usando a mesma soma, sem lookup de
-  ponteiro de segmento;
-- buracos dentro da capacidade exigem validação de backing nos helpers, fetch,
-  loads/stores e exportações; a política de acesso inválido deve conservar o
-  comportamento guest definido, sem converter um erro guest em fault do AROS;
-- o engine já tem flags por página para callbacks/código; reutilizar essa estrutura
-  para validade é uma hipótese de integração, não prova de custo desprezível;
-- antes de retirar/remapear código, todas as CPUs guest e execuções do engine
-  pertinentes ficam quiescentes e os caches são invalidados; o kernel não executa
-  callbacks do JIT sob lock nem conhece os objetos de contexto;
-- buffers nativos vivos continuam pinados até sua conclusão efetiva.
+- Valid accesses to backed bytes can continue using the same addition without
+  a segment pointer lookup.
+- Holes within capacity require checking backing in helpers, instruction fetch,
+  loads, stores, and native exports. Invalid accesses must preserve defined
+  guest behavior and avoid native AROS faults.
+- The engine already has per-page flags for callbacks and code. Using them to
+  track validity is an integration option whose cost needs measurement.
+- Before withdrawing or remapping code, bring the relevant guest CPUs and
+  engine execution to quiescence and invalidate the corresponding caches.
+  Keep JIT callbacks and context objects outside the kernel service.
+- Keep live native buffers pinned until their users have finished.
 
-Para reduzir a superfície inicial, comparar uma Fast RAM que cresce por extents
-e retira apenas a cauda livre com uma Fast RAM que também retira páginas no meio.
-A retirada pela cauda reduz buracos internos e churn de tabelas, mas pode reter
-memória se uma única alocação alta continuar viva. Ela tampouco elimina as
-exclusões CIA/custom/ROM ou a validação do limite comprometido. Medir esse
-compromisso antes de assumir que a retirada arbitrária compensa.
+Compare Fast RAM that grows by extents and withdraws only the free tail with
+Fast RAM that can also withdraw interior pages. Tail withdrawal reduces
+internal holes and table churn, but a single live high allocation can retain
+otherwise free backing. Both modes still need CIA, custom register, and ROM
+exclusions and committed-boundary checks. Measure that trade-off before
+adopting arbitrary withdrawal.
 
-Não recomendar um handler de page fault que faça AllocMem no primeiro acesso:
-isso introduziria reentrância, atribuição de fault, locks e OOM em um caminho
-novo. Compromisso explícito em guest AllocMem/loader é o recorte mínimo.
-O custo de checagem de validade é parte do futuro benchmark, não pode ser omitido.
+Commit explicitly during guest AllocMem or loading. A first-access fault handler
+that calls AllocMem would introduce reentrancy, fault attribution, locking, and
+out-of-memory behavior in a new path. Include the cost of validity checks in a
+future benchmark.
 
-Para C estritamente abaixo de 2^32, uma janela fixa pode conservar o formato
-base/size básico do engine, mas precisa negociar a nova semântica de validade.
-Para um espaço lógico completo de 4 GiB, `ctx->mem_size`, endpoints/stack e
-`M68KEngMap.size/ranges.hi` exigem capacidade exclusiva de 64 bits e interface
-versionada. Guest byte addresses continuam de 32 bits. Os tamanhos uint32_t dos
-mappers são atendidos por chamadas em chunks; não é obrigatório mudar esse ABI.
+For C strictly below 2^32, a fixed window can retain the engine's basic base
+and size format with negotiated validity semantics. A full 4 GiB logical space
+requires 64-bit exclusive limits for `ctx->mem_size`, endpoints, stacks, and
+`M68KEngMap.size/ranges.hi`, with a versioned interface. Guest byte addresses
+can stay 32-bit. The mappers' uint32_t lengths can be handled by splitting
+requests into chunks under the existing ABI.
 
-Nada disso permite tornar handles, MMIO ou reservas em RAM ordinária. Um programa
-guest pode ter restrições de endereços adicionais. O teste JIT alto da A2 sustenta
-somente seu domínio de 64 KiB, não a qualificação de todo m68kemu/Rigel em G alto.
+Handles, MMIO, and reserved addresses remain outside ordinary RAM. Some guest
+programs have additional address restrictions. A2's high-address JIT result
+covers its 64 KiB domain. Full m68kemu or Rigel integration at a high G still
+requires qualification.
 
-## 9. Componentes e interfaces afetados
+## 9. Components and interfaces affected
 
-Os caminhos são da revisão de fonte inspecionada, para orientar um trabalho
-futuro. A alocação de nomes/arquivos novos e o ABI final ainda requerem revisão.
+Paths refer to the pinned source revision. New file names and ABI details
+remain subject to review.
 
-| Componente | Mudança proposta | O que se reutiliza/preserva |
+| Component | Proposed change | Existing mechanisms retained |
 | --- | --- | --- |
-| `rom/kernel/kernel.conf`, header de recurso e geração SDK | Novos contratos VM, caps/status/versão e descritores | Vetores existentes e chamadores antigos |
-| Novo módulo interno de reserva/objetos em kernel.resource | Arena VA, registro de posse, transações, leases, extents e queries | Serviços Exec de sincronização e alocação de metadados |
-| Bootstrap/initialização MMU e mapa nativo de cada port | Publicar região VA elegível, excluída dos mapas de boot/dispositivos e acessos legados | Configuração de largura VA e tabelas nativas |
-| `rom/exec/memory_nommu.c`, `MemHeaderExt`, `rom/kernel/tlsf.c` | Adaptador interno alinhado/contabilizado e eventual query privada de cobrança; qualificar callback existente | MemList, locks, TLSF e unidades normais de free; sem redefinir os MemHeaders como páginas |
-| x86_64 `arch/x86_64-pc/kernel/{mapglobal,unmapglobal}.c` e proteção | Guardas de posse, preparação/lifecycle de tabelas e caminho síncrono restrito do serviço | PTPool, lock de tabelas e shootdown existentes |
-| AArch64 `arch/aarch64-native/kernel/{mapglobal,unmapglobal,mmu}.c` e boot | Guardas, preparação antes da região crítica, serialização SMP e completion/lifecycle qualificados | Walker, descritores e barreiras existentes |
-| `rom/kernel/virtualtophysical.c` e overrides aplicáveis | Delegar regiões geridas à tradução conhecida pelo serviço | Comportamento legado fora da nova arena |
-| Exec CachePreDMA/CachePostDMA e integração de drivers selecionados | Somente para perfil DMA: prefixos, cache, pins e falhas explícitas | Protocolo de I/O/cache e tradução de barramento da plataforma |
-| m68kemu memory/intern/runtime/engine/bridges | Provedor, validade, vida útil, endpoints, heap/stacks/scans e exportação de spans | Endereços guest, Chip/Fast, handles/shadows e soma base+offset quando válida |
-| m68kjit map/engine/translator/backends | Negociação de validade e invalidação; tamanho estendido quando necessário | Emissão base+offset e alocação de código/cache atuais onde compatíveis |
-| Rigel/chipset e demais consumidores | Primeiro revisar seus contratos; adaptador só se necessário e autorizado depois | Capacidade, endereços e semântica de Chip RAM/DMA atuais |
+| `rom/kernel/kernel.conf`, resource header, and SDK generation | Add VM contracts, capabilities, statuses, versioning, and descriptors. | Existing vectors and callers. |
+| Internal reservation and object module in kernel.resource | Manage the VA arena, ownership registry, transactions, leases, extents, and queries. | Exec synchronization and metadata allocation. |
+| Bootstrap, MMU initialization, and native map on each port | Declare an eligible VA region outside boot and device maps and protected from legacy mapping paths. | Native address width configuration and page tables. |
+| `rom/exec/memory_nommu.c`, `MemHeaderExt`, and `rom/kernel/tlsf.c` | Qualify the existing aligned callback through an internal accounted adapter, with a private charging query if needed. | MemList, locking, TLSF, and normal free units. |
+| x86_64 `arch/x86_64-pc/kernel/{mapglobal,unmapglobal}.c` and protection paths | Add ownership guards, table preparation and lifetime handling, and a restricted synchronous service path. | PTPool, table lock, and shootdown. |
+| AArch64 `arch/aarch64-native/kernel/{mapglobal,unmapglobal,mmu}.c` and boot | Add guards, prepare resources before entering critical sections, and qualify SMP serialization and completion. | Walker, descriptors, and barriers. |
+| `rom/kernel/virtualtophysical.c` and applicable overrides | Delegate service-owned regions to the service's known translations. | Legacy behavior outside the arena. |
+| Exec CachePreDMA and CachePostDMA, and selected driver integration | For the DMA profile, add physical prefixes, cache handling, pins, and explicit failures. | Platform I/O and cache protocol and bus translation. |
+| m68kemu memory, intern, runtime, engine, and bridges | Add backing provider, validity, lifetime, endpoint handling, heap and stack integration, scan changes, and span exports. | Guest addresses, Chip and Fast semantics, handles, shadows, and base-plus-offset where valid. |
+| m68kjit map, engine, translator, and backends | Negotiate validity and invalidation, and extend sizes where needed. | Base-plus-offset emission and compatible code and cache allocation. |
+| Rigel, chipset, and other consumers | Review their contracts first. Add an adapter only if needed and separately authorized. | Current Chip RAM and DMA capacity, addresses, and semantics. |
 
-## 10. Compatibilidade e manutenção
+## 10. Compatibility and maintenance
 
-O serviço novo é opt-in. Não se redireciona AllocMem/FreeMem de aplicações antigas
-para páginas esparsas nem se muda a regra de cobrança do TLSF. Plataformas sem
-backend suportado e consumidores não negociados continuam no modo atual. Uma
-falha nova de colisão de um raw mapper com a arena protegida é deliberada: não
-se preserva a possibilidade de destruir uma janela alheia para manter sucesso.
-Escolher uma arena sem colisões legítimas e testar drivers é parte da entrega.
+Consumers explicitly opt into the new service. Legacy AllocMem and FreeMem
+retain their allocation behavior and TLSF accounting. Unsupported ports and
+consumers that have not negotiated the service keep the current mode. Raw
+mapping calls that collide with the protected arena deliberately fail.
+Choosing an arena free of legitimate conflicts and testing drivers are part
+of delivering the service.
 
-Manter mecânica genérica no recurso e apenas detalhes de tabelas/cache/TLB no
-backend evita um allocator VM diferente por aplicação. Caps são reais por alvo,
-não um conjunto de stubs que retorna sucesso. Documentação, SDK, diagnósticos e
-regressões acompanham a versão do serviço. Não adicionar agora uma hierarquia
-de provedores, um VMM universal ou um processo daemon para fazer um mapa local.
+Keep shared logic in the resource and table, cache, and TLB details in the
+backends. Capability reporting reflects actual support per target. Version
+the documentation, SDK interfaces, diagnostics, and regression coverage
+together. The initial scope needs no provider hierarchy, universal VMM, or
+daemon.
 
-A retenção de tabelas merece atenção especial na manutenção: o x86_64 atual
-usa a propriedade de tabelas nunca retiradas em partes de seu planejamento.
-Reclamar essas tabelas não é uma otimização isolada; requer revisar walkers e
-sincronização dos dois ports. Um orçamento explícito/reutilização é menor em
-escopo, mas tem custo residente reconhecido e pode limitar novas reservas.
+x86_64 currently relies on tables staying in place during portions of its
+planning. Table reclamation would require reviewing walkers and synchronization
+on both ports. A retention cap and table reuse have a smaller scope and leave
+a measurable memory cost that can limit further growth.
 
-O desenho não depende da ordem de bytes do host para interpretar memória guest.
-Metadados internos usam ABI nativo; quaisquer estruturas públicas persistidas ou
-compartilhadas precisam de formato definido. Não há nova qualificação big-endian
-neste documento. Alterações futuras no ABI do engine não podem mover o prefixo
-de uma interface ainda suportada sem negociação/versionamento.
+Guest memory interpretation is independent of host byte order. Internal metadata
+uses the native ABI. Public persisted or shared structures need a defined
+format. Big-endian qualification remains outside this design study. Negotiate
+and version any change that affects a still-supported engine ABI prefix.
 
-## 11. Comparação com segmentação
+## 11. Comparison with segmentation
 
-| Propriedade | Janela nativa possuída e esparsa | Fast RAM segmentada/software | Chip densa + Fast: consequência |
+| Property | Owned sparse native window | Software-segmented Fast RAM | Implication for dense Chip RAM with elastic Fast RAM |
 | --- | --- | --- | --- |
-| Serviço genérico AROS | Exige o núcleo de posse/commit/lifetime; útil além do emulador, mas sem consumidores adicionais medidos | Não é exigência do allocator segmentado básico | Pode escolher qualquer um dos provedores Fast |
-| Endereço guest vivo | Offset estável | Número guest estável se segmentos nunca forem movidos/remapeados enquanto vivos | Preservado nos dois desenhos |
-| Cálculo do endereço nativo | Soma base+offset para acesso válido | Lookup de banco/página/extent e soma local | Chip pode conservar caminho denso; Fast muda conforme o provedor |
-| Validade de backing | Precisa validar buracos; não basta capacidade | Lookup pode fornecer presença e ponteiro juntos | Nenhum provedor torna acesso inválido automaticamente compatível |
-| Span CPU cruzando páginas | Contíguo virtualmente, se inteiro backed/pinado | Não é inerentemente contíguo; precisa dividir, copiar ou obter vista temporária | Buffers Chip densos reduzem a superfície desse problema, não a eliminam para Fast |
-| DMA | Nem contiguidade física nem tradução são automáticas; exige perfil qualificado/cópia | Bloco isolado convencional pode manter caminho identity; cruzar segmentos também precisa split/cópia | Sem promessa de zero-copy universal |
-| Interpretador/JIT | Preserva a soma comum; acrescenta validade/lifetime e eventual ABI | Modifica tradução e potencialmente emissão/cache dos backends | Custos devem ser medidos com os mesmos programas |
-| Falha/concorrência | Registro global, PTEs, rollback e shootdown | Menos mecanismos globais; sincronização de tabelas guest/spans continua necessária | Janela exige mais infraestrutura AROS; segmentação desloca trabalho ao consumidor |
-| Contabilização | Native backing + metadados VM/PTE/JIT | Native blocos + tabelas software/JIT/cópias | Ambos preservam TLSF e podem devolver unidades independentes |
-| Pressão/fragmentação | VA finita global; dados não precisam de contiguidade física | Não exige grande VA livre; segmentos e buffers maiores podem sofrer fragmentação/cópias | Chip densa mantém um piso físico fixo |
-| Portabilidade/manutenção | Backend MMU por alvo; contrato genérico evita duplicação entre aplicações | Menos dependência MMU, mais trabalho em interpretador/JIT/bridges de cada consumidor | Não há vencedor de manutenção demonstrado |
+| Generic AROS service | Requires ownership, commit, and lifetime support. Other applications may benefit, pending evidence. | Basic segmented allocation uses existing native blocks. | Either Fast RAM provider is possible. |
+| Live guest address | Stable offset. | Stable guest address while its segment stays in place. | Both preserve guest addresses. |
+| Native address calculation | Base plus offset for valid accesses. | Bank, page, or extent lookup plus local offset. | Chip RAM can keep a dense path. Fast RAM follows the chosen provider. |
+| Backing validity | Check for holes within the logical capacity. | Lookup can return presence and pointer together. | Both must define invalid guest accesses. |
+| CPU span crossing pages | Virtually contiguous if the entire span is backed and pinned. | May require splitting, copying, or a temporary view across segments. | Dense Chip RAM narrows this problem to the relevant Fast RAM paths. |
+| DMA | Needs qualified physical translation and continuity or a copy. | A conventional single block can keep its identity path. Cross-segment spans still need splitting or copying. | Evaluate zero-copy per buffer path. |
+| Interpreter and JIT | Preserves address addition and adds validity and lifetime checks, with ABI changes as needed. | Changes translation and can affect backend code generation and caches. | Compare costs using the same programs. |
+| Failure and concurrency | Needs a global registry, PTE changes, rollback, and shootdown. | Uses fewer global mechanisms. Guest tables and spans still need synchronization. | The window adds AROS work. Segmentation shifts work to the consumer. |
+| Accounting | Native backing plus VM, PTE, and JIT metadata. | Native blocks plus software tables, JIT metadata, and copies. | Both can preserve TLSF and release independent allocations. |
+| Pressure and fragmentation | Finite global VA. Data pages can be physically noncontiguous. | Avoids a large contiguous VA reservation. Large segments and buffers may face fragmentation and copying. | Dense Chip RAM sets a fixed physical floor. |
+| Portability and maintenance | MMU backend per target. A generic contract avoids duplicating reservation logic across applications. | Less MMU dependence and more work in each consumer's interpreter, JIT, and bridges. | Relative maintenance costs remain unmeasured. |
 
-A janela é atraente para conservar os acessos e spans existentes, mas custa
-infraestrutura e metadados globais. A segmentação é atraente para não depender
-dessa infraestrutura, mas seu lookup não é gratuito e pode exigir cópias. Uma
-Chip RAM fixa não resolve sozinha os acessos Fast dos engines nem os ponteiros
-nativos que cruzam segmentos. Nenhuma das duas teve seu provedor completo
-medido; esta proposta não seleciona um vencedor de desempenho.
+The window offers continuity for existing byte accesses and CPU spans at the
+cost of global infrastructure and metadata. Segmentation uses existing system
+allocation paths and can incur lookup and copy costs. Keeping Chip RAM fixed
+still leaves Fast RAM engine accesses and cross-segment native pointers to
+address. The A2 probes did not benchmark either full provider, so performance
+remains an open comparison.
 
-## 12. Modelo de custo e complexidade estimada
+## 12. Cost model and engineering estimates
 
-Separar custo fixo e proporcional ao uso:
+Track the consumer's fixed cost for low memory, Chip RAM, compatible reserved
+regions, required stacks, the window object, and initial engine state.
+Track variable cost for raw Fast RAM backing units, live headers and pins,
+extent metadata, and native or software tables actually needed. Report
+retained cache and tables after freeing payload, including caps and allocation
+of those costs.
 
-- fixo do consumidor: região baixa/Chip e reservas compatíveis, stacks necessárias,
-  objeto/janela e custo inicial de engine;
-- proporcional: unidades brutas de backing Fast, headers/pins vivos, metadados
-  de extents e tabelas nativas/software efetivamente necessárias;
-- retido: cache/tabelas mantidas após liberar payload, com teto e atribuição explícitos.
+In A2 the first split retained 8 KiB on both targets, and the JIT probe's
+executable cache grew from 1 to 2 MiB for a 64 KiB guest view. These are
+probe observations. Application benefits and hardware timing remain unmeasured.
+The following figures are **arithmetic models**.
 
-Em A2, a primeira divisão reteve 8 KiB em ambos os alvos e o cache executável do
-probe JIT passou de 1 a 2 MiB para uma vista guest de 64 KiB. Não usar esses
-probes como ganho de aplicação ou tempo de hardware. Os números abaixo são
-**modelos aritméticos**, não medições novas:
-
-| Modelo para 4 GiB lógicos, páginas de 4 KiB | Custo condicionado |
+| Model for 4 GiB of logical space with 4 KiB pages | Conditional cost |
 | --- | --- |
-| Vetor software plano com ponteiro de 8 bytes por página | 8 MiB antes de payload |
-| Diretório software 10/10/12 | 8 KiB de raiz + 8 KiB por região guest de 4 MiB populada, sem outros metadados |
-| Flags atuais do engine a um byte por página, se ABI estendido | 1 MiB por domínio; bitmaps extras podem acrescentar custo |
-| Tabelas nativas folhas se cada região de 2 MiB exigir tabela pequena | 2048 tabelas: 8 MiB de PTEs, ou 16 MiB de alocações brutas na política atual de 8 KiB/tabela, mais níveis superiores |
+| Flat software array with an 8-byte pointer per page | 8 MiB before payload. |
+| 10/10/12 software directory | 8 KiB root plus 8 KiB per populated 4 MiB guest region, excluding other metadata. |
+| Current engine flags at one byte per page, assuming an extended ABI | 1 MiB per domain, plus any additional bitmaps. |
+| Native leaf tables if each 2 MiB region requires a small-page table | 2,048 tables, or 8 MiB of PTEs. At the current raw allocation of 8 KiB per table, this is 16 MiB plus upper levels. |
 
-Reserva sozinha não deve construir todas essas folhas. Alocação sob demanda,
-compartilhamento de tabelas e blocos grandes mudam o custo; não prometer o melhor
-caso. Não é necessário estrear em 4 GiB: uma capacidade compatível menor reduz
-a superfície de auditoria, sem mudar a separação entre reserva e backing.
+Reservation should build none of these leaf tables in advance. On-demand
+allocation, table sharing, and large blocks affect the cost. Starting with a
+smaller compatible capacity reduces the scope of the audit while retaining
+the same reservation and backing separation.
 
-Estimativa preliminar de engenharia, **não medição nem compromisso de entrega**:
-um engenheiro experiente em Exec/MMU, ambientes e toolchains já existentes,
-sem drivers novos nem promoção de SDK. Faixas incluem implementação e revisão
-local; hardware, espera de revisão upstream e dependências imprevistas não estão
-incluídos. Uma prova monoalvo pequena não equivaleria a este contrato de sistema.
+The following are **preliminary engineering estimates** for one engineer
+experienced in Exec and MMU work, using existing environments and toolchains.
+Ranges include implementation and local review. They exclude new drivers, SDK
+promotion, hardware qualification, upstream review time, and unforeseen
+dependencies. A small single-target proof covers a narrower contract.
 
-| Frente futura | Complexidade | Dias de engenharia estimados | Principal incerteza |
+| Future work | Complexity | Estimated engineering days | Main uncertainty |
 | --- | --- | --- | --- |
-| Fechar contratos/ABI e política de arena | Média | 2–4 | Restrições dos ports e consumidores |
-| Registro VA e exclusão de mapeadores/boot | Alta | 5–9 | Caminhos internos/driver que escapem da guarda |
-| Adaptador TLSF alinhado/charge | Média | 2–4 | Bordas e locking do callback existente |
-| Objeto, extents, transações, pins e orçamento | Alta | 7–12 | Falha parcial e recuperação/quarentena |
-| Backend x86_64 | Média–alta | 4–7 | Preflight e completion sem violar regras IPI |
-| Backend AArch64 | Alta | 5–9 | Serialização, caches e SMP ainda não qualificados para este serviço |
-| Perfil DMA/interop legado selecionado | Alta | 4–8 | Drivers, lifetime e restrições de dispositivo |
-| Qualificação, injeção de falha, SDK/docs | Alta | 8–14 | Cobertura de concorrência e longas sequências |
+| Finalize contracts, ABI, and arena policy | Medium | 2–4 | Port and consumer constraints. |
+| VA registry and mapper and boot exclusions | High | 5–9 | Internal or driver paths that bypass the guard. |
+| Aligned, accounted TLSF adapter | Medium | 2–4 | Boundaries and locking of the existing callback. |
+| Objects, extents, transactions, pins, and budget | High | 7–12 | Partial failure, recovery, and quarantine. |
+| x86_64 backend | Medium to high | 4–7 | Preflight and completion within IPI constraints. |
+| AArch64 backend | High | 5–9 | Serialization, cache behavior, and SMP qualification for the service. |
+| DMA profile and selected legacy interoperability | High | 4–8 | Drivers, lifetime, and device constraints. |
+| Qualification, fault injection, SDK, and documentation | High | 8–14 | Concurrency coverage and long operation sequences. |
 
-Total aritmético dessas frentes: **37–67 dias de engenharia**; perfil CPU sem a
-frente DMA: **33–59**. Não são semanas corridas garantidas. Recuperação geral de
-page tables, swap ou processo VM não fazem parte dessa estimativa.
+The sum is **37–67 engineering days**. The CPU-only profile excluding DMA is
+**33–59 engineering days**. These are effort estimates rather than elapsed
+calendar commitments. General page table reclamation, swap, and per-process
+VM are outside the estimate.
 
-Integração do consumidor é adicional: estimativa de **16–31 dias** para heap/
-provider/endpoints (5–9), validade/invalidação/ABI de engine (4–8), spans/Chip/
-bridges (3–6) e regressões de integração (4–8), com incerteza alta. Ela não inclui
-qualificação de um espaço guest completo de 4 GiB nem todos os aplicativos ou
-hardware. A alternativa segmentada elimina parte da frente AROS, mas não possui
-estimativa equivalente confiável antes de fechar custos/contratos dos backends;
-não a declarar barata por omitir esse trabalho.
+Estimated consumer integration adds **16–31 engineering days**, with high
+uncertainty. This comprises heap, provider, and endpoints (5–9 days), engine
+validity, invalidation, and ABI (4–8), spans, Chip RAM, and bridges (3–6),
+and integration regressions (4–8). Qualification of a full 4 GiB guest space,
+all applications, and hardware falls outside this range. Segmentation removes
+some AROS work. A comparable estimate depends on defining its backend and
+buffer contracts.
 
-## 13. Qualificação futura e decisões para avaliação
+## 13. Future qualification and review decisions
 
-Não repetir a A2 para demonstrar novamente associação privada de duas páginas,
-retorno de donors ou execução básica do engine. Um futuro trabalho, **se
-autorizado**, deve testar apenas o novo contrato e regressões justificadas:
+Use the existing A2 evidence for private two-page mapping, donor return, and
+basic engine execution. Any separately authorized work should test the new
+contracts and targeted regressions:
 
-1. reserva de janela realmente sem payload, colisões/limites/canonicidade e guardas
-   contra raw maps; nova evidência que a A2 não podia obter;
-2. commit/zero/backing contabilizado e falhas em cada etapa, incluindo falta de
-   metadados e rollback; estado observável correto e orçamento retido explícito;
-3. leases concorrentes, decommit/release ocupado, completion e reutilização em
-   CPUs diferentes nos dois ports, porque a A2 tinha um chamador de aliases;
-4. muitas reservas distintas/criação/destruição para medir o teto de tabelas,
-   porque estabilidade dentro da mesma tabela não testa esse crescimento;
-5. regressões de mapas/proteção/BARs e allocator nos componentes efetivamente
-   alterados; alinhamento é nova entrada interna, não repetição do AllocMem comum;
-6. antes de m68kemu/JIT: fechar validade, pins e ABI; depois comparar o mesmo
-   conjunto de workloads/limites entre baseline, janela e segmentação, incluindo
-   código remapeado, buffers, Chip/Fast, falhas e custos de metadados;
-7. DMA somente com dispositivos/caminhos e conclusão/cache qualificados; demais
-   clientes usam cópia/modo convencional, sem claim de suporte genérico.
+1. Verify reservation without payload allocation, collisions, limits, address
+   canonicity, and guards against raw mapping calls. These answer questions
+   the A2 control could not test.
+2. Verify commit, zeroing, accounted backing, failures at each stage including
+   metadata exhaustion, rollback, observable state, and retained charges.
+3. Test concurrent leases, BUSY on decommit and release, completion, and
+   cross-CPU reuse on both ports. A2 used a single alias mapping caller.
+4. Create and destroy many distinct reservations to measure the table cap.
+   Repeated reuse of one table covered a different case.
+5. Check mapping, protection, BAR, and allocator regressions in the components
+   changed. Qualify the new aligned allocation path separately from ordinary
+   AllocMem.
+6. Before integrating m68kemu and JIT, finalize validity, pins, and ABI. Then
+   compare the same workloads and limits across the baseline, window, and
+   segmentation, including remapped code, buffers, Chip RAM, Fast RAM, failures,
+   and metadata costs.
+7. Qualify DMA only with covered devices and paths and verified completion and
+   cache behavior. Other clients use copies or conventional buffers.
 
-Decisões solicitadas ao proprietário, para avaliação posterior e não para
-execução nesta entrega: adequação de um serviço genérico opt-in; arena VA
-dedicada versus outro proprietário global revisado; perfil CPU inicial; política
-de retenção com teto; capacidade e modo de compatibilidade inicial do m68kemu;
-e qual comparação futura com segmentação justificaria seu custo.
+Owner review covers the generic opt-in service, the dedicated arena or another
+reviewed global ownership mechanism, the initial CPU profile, capped retention,
+the first m68kemu capacity and compatibility mode, and which comparison would
+justify further work on segmentation.
 
-**Ponto de parada:** documento e README atualizados, evidência antiga preservada.
-Nenhum kernel, TLSF, MMU, m68kemu, JIT ou Rigel foi modificado. Nenhum experimento
-foi repetido. Não há implementação R2, ABI aprovado ou PR upstream autorizado.
+The deliverable ends at design review. The README and proposal are updated
+and earlier evidence is preserved. Kernel, TLSF, MMU, m68kemu, JIT, and Rigel
+implementation, R2, ABI approval, and upstream PRs remain outside this stage.
